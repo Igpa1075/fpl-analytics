@@ -88,6 +88,12 @@ jobs:
       - name: Forecast next-GW team trends and uncertainty-aware ranking
         run: python fpl_forward_risk.py
 
+      - name: Test historical streak and rotation feature chronology
+        run: python -m unittest test_fpl_streak_rotation_audit.py
+
+      - name: Audit historical streaks, minutes and short-rest schedules
+        run: python fpl_streak_rotation_audit.py
+
       - name: Check deadline decision scenario tests
         run: python -m unittest test_fpl_deadline_decision.py
 
