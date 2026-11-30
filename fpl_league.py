@@ -37,7 +37,13 @@ def save(filename, obj):
 def main():
     bootstrap = json.loads((DATA / 'bootstrap.json').read_text(encoding='utf-8'))
     finished = [e['id'] for e in bootstrap.get('events', []) if e.get('finished')]
-    gw = max(finished) if finished else None
+    last_finished = max(finished) if finished else None
+    status_path = DATA / 'sync_status.json'
+    sync = json.loads(status_path.read_text(encoding='utf-8')) if status_path.exists() else {}
+    # Published team picks become available immediately after the deadline,
+    # even while match bonus and official event status remain unsettled.
+    published_gw = sync.get('latest_public_picks_gw')
+    gw = int(published_gw) if published_gw is not None else last_finished
     players = {p['id']: p['web_name'] for p in bootstrap.get('elements', [])}
     league_name = ''
     members = []
@@ -58,8 +64,8 @@ def main():
     mine = next((m for m in members if int(m.get('entry', -1)) == MY_ENTRY_ID), None)
     leader = members[0]
     print(f'FPL Classic mini-league: {league_name} | ID {LEAGUE_ID}')
-    print(f'Last finished GW: {gw} | Managers: {len(members)}')
-    print('Note: league totals and last completed GW picks; not live future transfers.\n')
+    print(f'Latest published picks GW: {gw} | Last officially finished GW: {last_finished} | Managers: {len(members)}')
+    print('Note: totals may be live/unfinalized; rival squads from latest publicly available GW picks.\\n')
     print(f'{"Rank":>4} {"Team":28} {"Points":>7} {"Gap to leader":>13} {"Gap to me":>10}')
     print('-' * 72)
     for m in members:
@@ -74,7 +80,8 @@ def main():
 
     # Save standings even if individual rival-picks requests fail.
     save('league_standings.json', {'league_id': LEAGUE_ID, 'league_name': league_name,
-                                  'last_finished_gw': gw, 'members': members})
+                                  'last_finished_gw': last_finished,
+                                  'latest_public_picks_gw': gw, 'members': members})
     if gw is None:
         return
     rivals = []
@@ -91,11 +98,12 @@ def main():
         except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError, KeyError) as exc:
             print(f'WARNING: Could not fetch picks for entry {entry_id}: {exc}')
         time.sleep(0.12)
-    save('league_rivals.json', {'league_id': LEAGUE_ID, 'gw': gw, 'rivals': rivals})
+    save('league_rivals.json', {'league_id': LEAGUE_ID, 'gw': gw,
+                                 'last_finished_gw': last_finished, 'rivals': rivals})
     own = next((r for r in rivals if r['entry'] == MY_ENTRY_ID), None)
     if own:
         own_ids = set(own['all_ids'])
-        print('\nRival comparison (latest completed GW):')
+        print('\nRival comparison (latest published GW):')
         for r in rivals:
             if r['entry'] == MY_ENTRY_ID:
                 continue
