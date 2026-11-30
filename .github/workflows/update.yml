@@ -100,6 +100,9 @@ jobs:
       - name: Analyze friends mini-league
         run: python fpl_league.py > data/league_analysis.txt
   
+      - name: Rank real ASG differential candidates using latest published rival picks
+        run: python fpl_rival_leverage.py
+
       - name: Save mini-league history
         run: python fpl_league_history.py
   
