@@ -13,6 +13,14 @@ I computed statistics for MID/FWD player-match records from three full completed
 - Controlling loosely for three-match xG bracket shows goal drought is not itself a sufficient indicator of rebound: for 0.35-0.80 prior xG, after three blanks 19.9% versus non-blank 20.7%; in high-xG bracket effect not stable.
 - This does **not** establish a causal 'hot-hand' effect: elite finishers are overrepresented among recent scorers; probabilities are conditioned on playing >=60 next game and are not probabilities of returning FPL points when rotation occurs.
 
+### Pre-deadline probabilities when the NEXT match may involve rotation
+The primary table above conditions on the **future** player playing >=60 and thus cannot be used directly as predeadline goal probabilities. With the prior three fixtures >=60 but the next match **any minutes (including 0)**, the comparable archive yields:
+- All eligible histories: 1,072 goals in 6,785 next fixtures, **15.8%**; 82.0% played 60+ next match.
+- Three previous goalless: 456 goals in 3,807 next fixtures, **12.0%**; 79.0% played 60+ next match.
+- Scored in prior two: 97 goals in 330 next fixtures, **29.4%**; 89.4% played 60+ next.
+- Three previous goalless with prior three-match xG>=1.20: 17/83 **20.5%**; with xG<0.35: 235/2,578 **9.1%**.
+This is a better *descriptive* predeadline denominator but still not causally calibrated for player identity, opposition strength, or team selection. The goalkeeper/defender risk model needs a separate sample.
+
 ### Same footballers, historical episodes
 - Bryan Mbeumo 2023/24: 9 goals in 25 PL appearances; 2024/25 20 in 38; 2025/26 11 in 33. After 3 goalless full appearances, he scored in next full match 2/5, 3/5, 2/6 respectively (7/16 combined). This is a small, highly selected sample, **not** a predictive 44% individual goal chance today.
 - Harvey Barnes 2023/24 5 goals in 21 PL appearances (6 matches with >=60 minutes); 2024/25 9 in 33 (18 with >=60); 2025/26 7 in 37 (18 with >=60). He was often a shorter-minute player then. Through GW12 2026/27, Opta reports **12 starts from 12**, 4 goals, 2 assists (FPL may count assists differently). Historical substitution prior likely no longer describes current role.
