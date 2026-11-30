@@ -106,6 +106,29 @@ def forecast(boot,fixtures,picks=None,recent_minutes=None):
         fixture_by_team.setdefault(int(f["team_h"]),[]).append((int(f["team_a"]),True))
         fixture_by_team.setdefault(int(f["team_a"]),[]).append((int(f["team_h"]),False))
     teams={int(t["id"]):t["short_name"] for t in boot["teams"]}
+    # Scheduled fixture gaps: flags only. Do not invent a causal point penalty
+    # or let results of the target or later games enter features.
+    schedule=defaultdict(list)
+    for ff in fixtures:
+        ev=ff.get("event")
+        stamp=ff.get("kickoff_time")
+        if not isinstance(ev,int) or not stamp: continue
+        try: dt=datetime.fromisoformat(stamp.replace("Z","+00:00"))
+        except ValueError: continue
+        schedule[int(ff["team_h"])].append((ev,dt))
+        schedule[int(ff["team_a"])].append((ev,dt))
+    rest={}
+    for tid,games in schedule.items():
+        current=sorted(dt for ev,dt in games if ev==target)
+        prior=sorted((dt for ev,dt in games if ev<target),reverse=True)
+        following=sorted(dt for ev,dt in games if ev>target)
+        if not current: continue
+        first=current[0]
+        before=round((first-prior[0]).total_seconds()/3600,1) if prior else None
+        after=round((following[0]-first).total_seconds()/3600,1) if following else None
+        rest[tid]={"rest_before_kickoff_hours":before,"next_kickoff_gap_hours":after,
+                   "short_rest_rotation_watch":bool((before is not None and before<96)
+                                                     or (after is not None and after<72))}
     rows=[]
     defensive_flags={int(t["id"]):defensive_availability(boot["elements"],int(t["id"])) for t in boot["teams"]}
     recent_minutes=recent_minutes or {}
@@ -175,6 +198,7 @@ def forecast(boot,fixtures,picks=None,recent_minutes=None):
         conservative=output-0.55*math.sqrt(max(1,output))-1.5*(1-play)-rotation_uncertainty
         rows.append({"id":p["id"],"name":p["web_name"],"club":teams.get(team),
                      "position":pos,"opponents":opponents,
+                     "fixture_rest":rest.get(team,{}),
                      "expected_points_proxy":round(output,2),
                      "conservative_score":round(conservative,2),
                      "availability_proxy":round(play,2),
@@ -199,7 +223,7 @@ def forecast(boot,fixtures,picks=None,recent_minutes=None):
     concentration=squad_defensive_concentration(picks,lookup)
     return {"status":"exploratory_unvalidated_forward_risk_model",
             "gw":target,"created_at_utc":datetime.now(timezone.utc).isoformat(),
-            "model_version":"forward-risk-0.4",
+            "model_version":"forward-risk-0.5",
             "provisional_pre_gw_results":len(provisional),
             "provisional_result_gameweeks":sorted(set(f["event"] for f in provisional)),
             "defensive_concentration":concentration,
@@ -210,6 +234,7 @@ def forecast(boot,fixtures,picks=None,recent_minutes=None):
                         "Do not treat public prior-gameweek picks as confirmed live squad.",
                         "Recent team trend uses goals scored, not team xG or causal news sentiment.",
                         "No allegation or legal news gets a penalty without validated incremental predictive evidence.",
+                        "Short-rest fixture warnings affect uncertainty only; no unvalidated xPts multiplier.",
                         "Conservative score is a heuristic ranking, not a probability or lower confidence bound.",
                         "Minutes-based 60+ proxy is not an actual starting lineup; substitutes and injuries are confounded.",
                         "Teammate absence factor is experimental, based on FPL status of six season-minute leaders, not validated causal impact.",
