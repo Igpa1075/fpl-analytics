@@ -1,15 +1,15 @@
 {
   "target_gw": 13,
-  "forecast_source": "data/contextual_forecasts/2026-11-29.json",
+  "forecast_source": "data/contextual_forecasts/2026-11-30.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 12,
   "bank_tenths_million_proxy": 1,
-  "baseline_expected_xi_with_captain": 54.362,
+  "baseline_expected_xi_with_captain": 57.009,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 54.362,
+        "projected_xi_with_captain": 57.009,
         "gross_gain_vs_hold": 0.0,
         "remaining_bank_proxy": 1
       }
@@ -24,9 +24,9 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 58.866,
-        "gross_gain_vs_hold": 4.504,
-        "remaining_bank_proxy": 3
+        "projected_xi_with_captain": 64.003,
+        "gross_gain_vs_hold": 6.994,
+        "remaining_bank_proxy": 2
       },
       {
         "transfers": [
@@ -37,8 +37,8 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 58.353,
-        "gross_gain_vs_hold": 3.991,
+        "projected_xi_with_captain": 63.381,
+        "gross_gain_vs_hold": 6.372,
         "remaining_bank_proxy": 22
       },
       {
@@ -50,35 +50,9 @@
             "in_name": "Van Hecke"
           }
         ],
-        "projected_xi_with_captain": 58.074,
-        "gross_gain_vs_hold": 3.712,
-        "remaining_bank_proxy": 8
-      },
-      {
-        "transfers": [
-          {
-            "out": 411,
-            "out_name": "Haaland",
-            "in": 249,
-            "in_name": "Barry"
-          }
-        ],
-        "projected_xi_with_captain": 57.185,
-        "gross_gain_vs_hold": 2.823,
-        "remaining_bank_proxy": 101
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 57.064,
-        "gross_gain_vs_hold": 2.702,
-        "remaining_bank_proxy": 15
+        "projected_xi_with_captain": 63.009,
+        "gross_gain_vs_hold": 6.0,
+        "remaining_bank_proxy": 7
       },
       {
         "transfers": [
@@ -89,9 +63,9 @@
             "in_name": "Van Hecke"
           }
         ],
-        "projected_xi_with_captain": 56.754,
-        "gross_gain_vs_hold": 2.392,
-        "remaining_bank_proxy": 3
+        "projected_xi_with_captain": 62.853,
+        "gross_gain_vs_hold": 5.844,
+        "remaining_bank_proxy": 2
       },
       {
         "transfers": [
@@ -102,35 +76,48 @@
             "in_name": "Van Hecke"
           }
         ],
-        "projected_xi_with_captain": 56.605,
-        "gross_gain_vs_hold": 2.243,
-        "remaining_bank_proxy": 5
+        "projected_xi_with_captain": 61.34,
+        "gross_gain_vs_hold": 4.331,
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
           {
-            "out": 427,
-            "out_name": "Mbeumo",
-            "in": 480,
-            "in_name": "Gibbs-White"
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 87,
+            "in_name": "Ajer"
           }
         ],
-        "projected_xi_with_captain": 56.234,
-        "gross_gain_vs_hold": 1.872,
-        "remaining_bank_proxy": 1
+        "projected_xi_with_captain": 59.763,
+        "gross_gain_vs_hold": 2.754,
+        "remaining_bank_proxy": 15
       },
       {
         "transfers": [
           {
-            "out": 427,
-            "out_name": "Mbeumo",
-            "in": 183,
-            "in_name": "Rudoni"
+            "out": 504,
+            "out_name": "Vuskovic",
+            "in": 87,
+            "in_name": "Ajer"
           }
         ],
-        "projected_xi_with_captain": 56.175,
-        "gross_gain_vs_hold": 1.813,
-        "remaining_bank_proxy": 29
+        "projected_xi_with_captain": 59.607,
+        "gross_gain_vs_hold": 2.598,
+        "remaining_bank_proxy": 10
+      },
+      {
+        "transfers": [
+          {
+            "out": 411,
+            "out_name": "Haaland",
+            "in": 295,
+            "in_name": "McBurnie"
+          }
+        ],
+        "projected_xi_with_captain": 59.357,
+        "gross_gain_vs_hold": 2.348,
+        "remaining_bank_proxy": 103
       },
       {
         "transfers": [
@@ -141,9 +128,22 @@
             "in_name": "Evanilson"
           }
         ],
-        "projected_xi_with_captain": 56.173,
-        "gross_gain_vs_hold": 1.811,
-        "remaining_bank_proxy": 92
+        "projected_xi_with_captain": 59.243,
+        "gross_gain_vs_hold": 2.234,
+        "remaining_bank_proxy": 91
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 60,
+            "in_name": "Hill"
+          }
+        ],
+        "projected_xi_with_captain": 59.123,
+        "gross_gain_vs_hold": 2.114,
+        "remaining_bank_proxy": 3
       }
     ],
     "2": [
@@ -162,142 +162,9 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 61.569,
-        "gross_gain_vs_hold": 7.207,
-        "remaining_bank_proxy": 10
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 112,
-            "in_name": "Van Hecke"
-          },
-          {
-            "out": 154,
-            "out_name": "Palmer",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 61.199,
-        "gross_gain_vs_hold": 6.837,
-        "remaining_bank_proxy": 29
-      },
-      {
-        "transfers": [
-          {
-            "out": 427,
-            "out_name": "Mbeumo",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 411,
-            "out_name": "Haaland",
-            "in": 249,
-            "in_name": "Barry"
-          }
-        ],
-        "projected_xi_with_captain": 61.196,
-        "gross_gain_vs_hold": 6.834,
-        "remaining_bank_proxy": 103
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
-          },
-          {
-            "out": 427,
-            "out_name": "Mbeumo",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 61.064,
-        "gross_gain_vs_hold": 6.702,
-        "remaining_bank_proxy": 17
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
-          },
-          {
-            "out": 154,
-            "out_name": "Palmer",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 60.694,
-        "gross_gain_vs_hold": 6.332,
-        "remaining_bank_proxy": 36
-      },
-      {
-        "transfers": [
-          {
-            "out": 154,
-            "out_name": "Palmer",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 411,
-            "out_name": "Haaland",
-            "in": 249,
-            "in_name": "Barry"
-          }
-        ],
-        "projected_xi_with_captain": 60.683,
-        "gross_gain_vs_hold": 6.321,
-        "remaining_bank_proxy": 122
-      },
-      {
-        "transfers": [
-          {
-            "out": 427,
-            "out_name": "Mbeumo",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 411,
-            "out_name": "Haaland",
-            "in": 79,
-            "in_name": "Evanilson"
-          }
-        ],
-        "projected_xi_with_captain": 60.677,
-        "gross_gain_vs_hold": 6.315,
-        "remaining_bank_proxy": 94
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 112,
-            "in_name": "Van Hecke"
-          },
-          {
-            "out": 411,
-            "out_name": "Haaland",
-            "in": 249,
-            "in_name": "Barry"
-          }
-        ],
-        "projected_xi_with_captain": 60.404,
-        "gross_gain_vs_hold": 6.042,
-        "remaining_bank_proxy": 108
+        "projected_xi_with_captain": 67.92,
+        "gross_gain_vs_hold": 10.911,
+        "remaining_bank_proxy": 8
       },
       {
         "transfers": [
@@ -314,28 +181,161 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 60.392,
-        "gross_gain_vs_hold": 6.03,
-        "remaining_bank_proxy": 5
+        "projected_xi_with_captain": 67.92,
+        "gross_gain_vs_hold": 10.911,
+        "remaining_bank_proxy": 3
       },
       {
         "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 112,
+            "in_name": "Van Hecke"
+          },
+          {
+            "out": 154,
+            "out_name": "Palmer",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 67.454,
+        "gross_gain_vs_hold": 10.445,
+        "remaining_bank_proxy": 28
+      },
+      {
+        "transfers": [
+          {
+            "out": 504,
+            "out_name": "Vuskovic",
+            "in": 112,
+            "in_name": "Van Hecke"
+          },
+          {
+            "out": 154,
+            "out_name": "Palmer",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 67.298,
+        "gross_gain_vs_hold": 10.289,
+        "remaining_bank_proxy": 23
+      },
+      {
+        "transfers": [
+          {
+            "out": 115,
+            "out_name": "De Cuyper",
+            "in": 112,
+            "in_name": "Van Hecke"
+          },
           {
             "out": 427,
             "out_name": "Mbeumo",
             "in": 366,
             "in_name": "Wirtz"
-          },
-          {
-            "out": 411,
-            "out_name": "Haaland",
-            "in": 379,
-            "in_name": "Isak"
           }
         ],
-        "projected_xi_with_captain": 60.327,
-        "gross_gain_vs_hold": 5.965,
-        "remaining_bank_proxy": 66
+        "projected_xi_with_captain": 66.407,
+        "gross_gain_vs_hold": 9.398,
+        "remaining_bank_proxy": 5
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 87,
+            "in_name": "Ajer"
+          },
+          {
+            "out": 427,
+            "out_name": "Mbeumo",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 66.297,
+        "gross_gain_vs_hold": 9.288,
+        "remaining_bank_proxy": 16
+      },
+      {
+        "transfers": [
+          {
+            "out": 504,
+            "out_name": "Vuskovic",
+            "in": 87,
+            "in_name": "Ajer"
+          },
+          {
+            "out": 427,
+            "out_name": "Mbeumo",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 66.297,
+        "gross_gain_vs_hold": 9.288,
+        "remaining_bank_proxy": 11
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 60,
+            "in_name": "Hill"
+          },
+          {
+            "out": 427,
+            "out_name": "Mbeumo",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 65.961,
+        "gross_gain_vs_hold": 8.952,
+        "remaining_bank_proxy": 4
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 87,
+            "in_name": "Ajer"
+          },
+          {
+            "out": 154,
+            "out_name": "Palmer",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 65.831,
+        "gross_gain_vs_hold": 8.822,
+        "remaining_bank_proxy": 36
+      },
+      {
+        "transfers": [
+          {
+            "out": 115,
+            "out_name": "De Cuyper",
+            "in": 112,
+            "in_name": "Van Hecke"
+          },
+          {
+            "out": 154,
+            "out_name": "Palmer",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 65.785,
+        "gross_gain_vs_hold": 8.776,
+        "remaining_bank_proxy": 25
       }
     ]
   },
