@@ -5,7 +5,7 @@
     {
       "entry": 1517924,
       "team_name": "Meatball",
-      "total": 753,
+      "total": 807,
       "rank": 1,
       "captain_id": 411,
       "starting_ids": [
@@ -42,7 +42,7 @@
     {
       "entry": 295337,
       "team_name": "⫷ GΛMBLΞR ⫸",
-      "total": 722,
+      "total": 752,
       "rank": 2,
       "captain_id": 166,
       "starting_ids": [
@@ -79,7 +79,7 @@
     {
       "entry": 715977,
       "team_name": "Maestroni",
-      "total": 689,
+      "total": 740,
       "rank": 3,
       "captain_id": 411,
       "starting_ids": [
@@ -116,7 +116,7 @@
     {
       "entry": 2639391,
       "team_name": "S.W.A.T. LA",
-      "total": 688,
+      "total": 730,
       "rank": 4,
       "captain_id": 411,
       "starting_ids": [
@@ -153,7 +153,7 @@
     {
       "entry": 1936456,
       "team_name": "Team_D",
-      "total": 676,
+      "total": 726,
       "rank": 5,
       "captain_id": 411,
       "starting_ids": [
@@ -188,47 +188,10 @@
       ]
     },
     {
-      "entry": 1653100,
-      "team_name": "Yerazzurri",
-      "total": 675,
-      "rank": 6,
-      "captain_id": 411,
-      "starting_ids": [
-        572,
-        115,
-        31,
-        8,
-        112,
-        40,
-        68,
-        124,
-        411,
-        379,
-        138
-      ],
-      "all_ids": [
-        572,
-        115,
-        31,
-        8,
-        112,
-        40,
-        68,
-        124,
-        411,
-        379,
-        138,
-        250,
-        427,
-        305,
-        453
-      ]
-    },
-    {
       "entry": 1347510,
       "team_name": "WΞΞKΞND WΛRRIOR",
-      "total": 649,
-      "rank": 7,
+      "total": 714,
+      "rank": 6,
       "captain_id": 79,
       "starting_ids": [
         1,
@@ -262,47 +225,47 @@
       ]
     },
     {
-      "entry": 3777468,
-      "team_name": "Atashka team",
-      "total": 646,
-      "rank": 8,
+      "entry": 1653100,
+      "team_name": "Yerazzurri",
+      "total": 713,
+      "rank": 7,
       "captain_id": 411,
       "starting_ids": [
-        109,
-        8,
-        31,
+        572,
         115,
-        68,
-        399,
+        31,
+        8,
+        112,
         40,
+        68,
         124,
         411,
         379,
-        166
+        138
       ],
       "all_ids": [
-        109,
-        8,
-        31,
+        572,
         115,
-        68,
-        399,
+        31,
+        8,
+        112,
         40,
+        68,
         124,
         411,
         379,
-        166,
-        572,
-        112,
-        286,
-        173
+        138,
+        250,
+        427,
+        305,
+        453
       ]
     },
     {
       "entry": 2498334,
       "team_name": "Kananir",
-      "total": 645,
-      "rank": 9,
+      "total": 683,
+      "rank": 8,
       "captain_id": 411,
       "starting_ids": [
         109,
@@ -336,47 +299,47 @@
       ]
     },
     {
-      "entry": 7057301,
-      "team_name": "Team Ansar",
-      "total": 616,
-      "rank": 10,
+      "entry": 3777468,
+      "team_name": "Atashka team",
+      "total": 677,
+      "rank": 9,
       "captain_id": 411,
       "starting_ids": [
-        351,
-        502,
-        4,
-        115,
+        109,
+        8,
         31,
+        115,
+        68,
+        399,
         40,
-        15,
         124,
         411,
-        138,
+        379,
         166
       ],
       "all_ids": [
-        351,
-        502,
-        4,
-        115,
+        109,
+        8,
         31,
+        115,
+        68,
+        399,
         40,
-        15,
         124,
         411,
-        138,
+        379,
         166,
-        199,
-        259,
-        212,
-        400
+        572,
+        112,
+        286,
+        173
       ]
     },
     {
       "entry": 478722,
       "team_name": "FC Barcelona SD",
-      "total": 615,
-      "rank": 11,
+      "total": 659,
+      "rank": 10,
       "captain_id": 411,
       "starting_ids": [
         226,
@@ -410,9 +373,46 @@
       ]
     },
     {
+      "entry": 7057301,
+      "team_name": "Team Ansar",
+      "total": 654,
+      "rank": 11,
+      "captain_id": 411,
+      "starting_ids": [
+        351,
+        502,
+        4,
+        115,
+        31,
+        40,
+        15,
+        124,
+        411,
+        138,
+        166
+      ],
+      "all_ids": [
+        351,
+        502,
+        4,
+        115,
+        31,
+        40,
+        15,
+        124,
+        411,
+        138,
+        166,
+        199,
+        259,
+        212,
+        400
+      ]
+    },
+    {
       "entry": 2568108,
       "team_name": "NotLastTeam",
-      "total": 577,
+      "total": 627,
       "rank": 12,
       "captain_id": 166,
       "starting_ids": [
@@ -449,7 +449,7 @@
     {
       "entry": 5150250,
       "team_name": "Chubais",
-      "total": 554,
+      "total": 590,
       "rank": 13,
       "captain_id": 411,
       "starting_ids": [
