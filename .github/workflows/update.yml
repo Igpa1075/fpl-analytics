@@ -85,6 +85,12 @@ jobs:
       - name: Forecast next-GW team trends and uncertainty-aware ranking
         run: python fpl_forward_risk.py
 
+      - name: Check deadline decision scenario tests
+        run: python -m unittest test_fpl_deadline_decision.py
+
+      - name: Compare all legal next-GW XI and transfer research alternatives
+        run: python fpl_deadline_decision.py
+
       - name: Generate FPL analysis
         run: python fpl_analysis.py > data/analysis.txt
   
