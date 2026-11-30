@@ -14,9 +14,28 @@ def num(x):
     try: return float(x or 0)
     except (TypeError,ValueError): return 0.0
 
-def team_form(fixtures, target):
-    past=[f for f in fixtures if isinstance(f.get("event"),int) and f["event"]<target
-          and f.get("finished") and f.get("team_h_score") is not None and f.get("team_a_score") is not None]
+def past_fixtures(fixtures, target, as_of=None):
+    """Pre-target results; non-final scores require kickoff + 3 hours."""
+    as_of=as_of or datetime.now(timezone.utc)
+    eligible=[];provisional=[]
+    for f in fixtures:
+        gw=f.get("event")
+        if not isinstance(gw,int) or gw>=target: continue
+        if f.get("team_h_score") is None or f.get("team_a_score") is None: continue
+        if f.get("finished"):
+            eligible.append(f)
+            continue
+        kickoff=f.get("kickoff_time")
+        if not kickoff: continue
+        try: kick=datetime.fromisoformat(kickoff.replace("Z","+00:00"))
+        except ValueError: continue
+        if (as_of-kick).total_seconds()>=3*3600:
+            eligible.append(f)
+            provisional.append(f)
+    return eligible,provisional
+
+def team_form(fixtures, target,as_of=None):
+    past,_=past_fixtures(fixtures,target,as_of)
     league=(sum(num(f["team_h_score"])+num(f["team_a_score"]) for f in past)/(2*len(past))) if past else 1.4
     league=max(.4,league)
     gf=defaultdict(list);ga=defaultdict(list);results=defaultdict(list)
@@ -80,6 +99,7 @@ def forecast(boot,fixtures,picks=None,recent_minutes=None):
         if not unfinished:return {"status":"no_upcoming_gameweek"}
         target=min(unfinished)
     league,form=team_form(fixtures,target)
+    _,provisional=past_fixtures(fixtures,target)
     fixture_by_team={}
     for f in fixtures:
         if f.get("event")!=target:continue
@@ -179,11 +199,14 @@ def forecast(boot,fixtures,picks=None,recent_minutes=None):
     concentration=squad_defensive_concentration(picks,lookup)
     return {"status":"exploratory_unvalidated_forward_risk_model",
             "gw":target,"created_at_utc":datetime.now(timezone.utc).isoformat(),
-            "model_version":"forward-risk-0.3",
+            "model_version":"forward-risk-0.4",
+            "provisional_pre_gw_results":len(provisional),
+            "provisional_result_gameweeks":sorted(set(f["event"] for f in provisional)),
             "defensive_concentration":concentration,
             "recent_minutes_completed_gws":minute_weeks if valid_archive else [],
             "ranking":rows,"published_prior_gw_squad_candidates":squad,
             "warnings":["Results are structural proxies, not calibrated xPts or confidence intervals.",
+                        "Lagged pre-GW scores can be provisional if official finished flag is delayed.",
                         "Do not treat public prior-gameweek picks as confirmed live squad.",
                         "Recent team trend uses goals scored, not team xG or causal news sentiment.",
                         "No allegation or legal news gets a penalty without validated incremental predictive evidence.",
