@@ -1,7 +1,8 @@
 {
   "league_id": 492197,
   "league_name": "ASG",
-  "last_finished_gw": 11,
+  "last_finished_gw": 12,
+  "latest_public_picks_gw": 12,
   "members": [
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1517924/2139a53f-576c-421f-8fe3-822b9a8768f8.png",
@@ -81,26 +82,26 @@
       "total": 713
     },
     {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1497937/6eaba77f-4629-420d-a5f5-da805c7a09c7.png",
+      "entry": 3777468,
+      "entry_name": "Atashka team",
+      "event_total": 40,
+      "last_rank": 8,
+      "player_name": "Atashka Astana",
+      "rank": 8,
+      "rank_sort": 8,
+      "total": 684
+    },
+    {
       "club_badge_src": null,
       "entry": 2498334,
       "entry_name": "Kananir",
       "event_total": 40,
       "last_rank": 9,
       "player_name": "Kanat Zhunussov",
-      "rank": 8,
-      "rank_sort": 8,
-      "total": 683
-    },
-    {
-      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1497937/6eaba77f-4629-420d-a5f5-da805c7a09c7.png",
-      "entry": 3777468,
-      "entry_name": "Atashka team",
-      "event_total": 33,
-      "last_rank": 8,
-      "player_name": "Atashka Astana",
       "rank": 9,
       "rank_sort": 9,
-      "total": 677
+      "total": 683
     },
     {
       "club_badge_src": null,

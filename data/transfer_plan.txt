@@ -6,58 +6,61 @@ Your current squad, bank, free transfers, selling prices, and
 injury news MUST be confirmed before any real transfer.
 Scores are heuristics, NOT predicted points or rank probabilities.
 
-OUT? Leno (GKP, FUL) | heuristic 2.53 | estimated budget ceiling £4.6m
-  -> Kinsky               TOT £4.5m | FDR 2.7 | rivals 0/12 | score +2.21
-  -> Petrović             BOU £4.5m | FDR 3.7 | rivals 0/12 | score +0.79
-OUT? Calafiori (DEF, ARS) | heuristic 3.45 | estimated budget ceiling £6.0m
-  -> Van Hecke            TOT £5.3m | FDR 2.7 | rivals 8/12 | score +3.52
-  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +2.53
-  -> Hill                 BOU £5.7m | FDR 3.7 | rivals 0/12 | score +2.18
-OUT? De Cuyper (DEF, BHA) | heuristic 4.89 | estimated budget ceiling £5.7m
-  -> Van Hecke            TOT £5.3m | FDR 2.7 | rivals 8/12 | score +2.08
-  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +1.09
-  -> Hill                 BOU £5.7m | FDR 3.7 | rivals 0/12 | score +0.74
+OUT? Leno (GKP, FUL) | heuristic 2.59 | estimated budget ceiling £4.6m
+  -> Kinsky               TOT £4.5m | FDR 2.7 | rivals 0/12 | score +2.02
+  -> Petrović             BOU £4.5m | FDR 3.7 | rivals 0/12 | score +0.33
+OUT? Verbruggen (GKP, BHA) | heuristic 3.69 | estimated budget ceiling £4.9m
+  -> Roefs                SUN £4.8m | FDR 3.3 | rivals 0/12 | score +1.70
+  -> Tzolakis             HUL £4.7m | FDR 3.3 | rivals 5/12 | score +1.31
+  -> Kinsky               TOT £4.5m | FDR 2.7 | rivals 0/12 | score +0.92
+OUT? Calafiori (DEF, ARS) | heuristic 3.45 | estimated budget ceiling £5.9m
+  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +2.42
+  -> Hill                 BOU £5.7m | FDR 3.7 | rivals 1/12 | score +2.36
+  -> Muharemović          LEE £5.2m | FDR 3.7 | rivals 1/12 | score +2.16
+OUT? De Cuyper (DEF, BHA) | heuristic 3.97 | estimated budget ceiling £5.7m
+  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +1.89
+  -> Hill                 BOU £5.7m | FDR 3.7 | rivals 1/12 | score +1.83
+  -> Muharemović          LEE £5.2m | FDR 3.7 | rivals 1/12 | score +1.64
 OUT? Konsa (DEF, ARS) | heuristic 4.71 | estimated budget ceiling £5.0m
-  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +1.27
-  -> Robertson            TOT £4.3m | FDR 2.7 | rivals 1/12 | score +0.25
-  -> Van den Berg         BRE £4.9m | FDR 3.7 | rivals 0/12 | score +0.18
-OUT? Ouattara (DEF, IPS) | heuristic 2.22 | estimated budget ceiling £4.1m
-  -> O'Nien               SUN £3.9m | FDR 3.3 | rivals 0/12 | score +1.78
-  -> Mendy                HUL £4.1m | FDR 3.3 | rivals 1/12 | score +0.83
-  -> Mfuni                COV £4.0m | FDR 2.7 | rivals 0/12 | score +0.75
-OUT? Vuskovic (DEF, BHA) | heuristic 4.65 | estimated budget ceiling £5.5m
-  -> Van Hecke            TOT £5.3m | FDR 2.7 | rivals 8/12 | score +2.32
-  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +1.33
-  -> Muharemović          LEE £5.2m | FDR 3.7 | rivals 1/12 | score +0.44
+  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +1.15
+  -> Justin               LEE £4.6m | FDR 3.7 | rivals 0/12 | score +0.54
+  -> Elvedi               LEE £4.5m | FDR 3.7 | rivals 0/12 | score +0.37
+OUT? Ouattara (DEF, IPS) | heuristic 1.91 | estimated budget ceiling £4.1m
+  -> O'Nien               SUN £3.9m | FDR 3.3 | rivals 0/12 | score +2.21
+  -> Hume                 SUN £4.1m | FDR 3.3 | rivals 1/12 | score +1.23
+  -> Mendy                HUL £4.1m | FDR 3.3 | rivals 1/12 | score +1.08
+OUT? Vuskovic (DEF, BHA) | heuristic 4.36 | estimated budget ceiling £5.5m
+  -> Ajer                 BRE £4.5m | FDR 3.7 | rivals 0/12 | score +1.50
+  -> Muharemović          LEE £5.2m | FDR 3.7 | rivals 1/12 | score +1.25
+  -> Van Hecke            TOT £5.3m | FDR 2.7 | rivals 9/12 | score +1.16
 OUT? Dewsbury-Hall (MID, EVE) | heuristic 4.76 | estimated budget ceiling £6.8m
+  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +2.03
+  -> Okafor               LEE £5.8m | FDR 3.7 | rivals 1/12 | score +1.03
   -> Szoboszlai           LIV £6.8m | FDR 3.0 | rivals 0/12 | score +0.98
-  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +0.94
-  -> Rudoni               COV £5.0m | FDR 2.7 | rivals 1/12 | score +0.29
-OUT? Mbeumo (MID, MUN) | heuristic 2.15 | estimated budget ceiling £7.8m
-  -> Wirtz                LIV £7.6m | FDR 3.0 | rivals 0/12 | score +5.19
-  -> Szoboszlai           LIV £6.8m | FDR 3.0 | rivals 0/12 | score +3.58
-  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +3.55
-OUT? Neto (MID, CHE) | heuristic 3.35 | estimated budget ceiling £6.7m
-  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +2.35
-  -> Rudoni               COV £5.0m | FDR 2.7 | rivals 1/12 | score +1.70
-  -> Manzambi             AVL £6.2m | FDR 2.3 | rivals 2/12 | score +1.67
-OUT? Palmer (MID, CHE) | heuristic 3.35 | estimated budget ceiling £9.8m
-  -> Wirtz                LIV £7.6m | FDR 3.0 | rivals 0/12 | score +4.00
-  -> Szoboszlai           LIV £6.8m | FDR 3.0 | rivals 0/12 | score +2.39
-  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +2.35
-OUT? Tavernier (MID, BOU) | heuristic 5.45 | estimated budget ceiling £6.9m
-  -> Szoboszlai           LIV £6.8m | FDR 3.0 | rivals 0/12 | score +0.28
-  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +0.24
-OUT? Cherif (FWD, COV) | heuristic 1.63 | estimated budget ceiling £5.1m
-  -> Thomas-Asante        COV £5.0m | FDR 2.7 | rivals 0/12 | score +0.27
-OUT? Haaland (FWD, MCI) | heuristic 4.33 | estimated budget ceiling £15.8m
-  -> McBurnie             HUL £5.5m | FDR 3.3 | rivals 0/12 | score +3.17
-  -> Evanilson            BOU £6.7m | FDR 3.7 | rivals 4/12 | score +2.14
-  -> Barry                EVE £5.7m | FDR 3.0 | rivals 2/12 | score +1.68
-OUT? N.Jackson (FWD, AVL) | heuristic 5.68 | estimated budget ceiling £7.4m
-  -> McBurnie             HUL £5.5m | FDR 3.3 | rivals 0/12 | score +1.83
-  -> Evanilson            BOU £6.7m | FDR 3.7 | rivals 4/12 | score +0.79
-  -> Barry                EVE £5.7m | FDR 3.0 | rivals 2/12 | score +0.33
+OUT? Mbeumo (MID, MUN) | heuristic 2.22 | estimated budget ceiling £7.8m
+  -> Wirtz                LIV £7.7m | FDR 3.0 | rivals 3/12 | score +5.13
+  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +4.57
+  -> Okafor               LEE £5.8m | FDR 3.7 | rivals 1/12 | score +3.57
+OUT? Neto (MID, CHE) | heuristic 3.46 | estimated budget ceiling £6.7m
+  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +3.33
+  -> Okafor               LEE £5.8m | FDR 3.7 | rivals 1/12 | score +2.32
+  -> Lewis-Potter         BRE £5.5m | FDR 3.7 | rivals 0/12 | score +1.93
+OUT? Palmer (MID, CHE) | heuristic 2.47 | estimated budget ceiling £9.8m
+  -> Wirtz                LIV £7.7m | FDR 3.0 | rivals 3/12 | score +4.87
+  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +4.31
+  -> Okafor               LEE £5.8m | FDR 3.7 | rivals 1/12 | score +3.31
+OUT? Tavernier (MID, BOU) | heuristic 6.03 | estimated budget ceiling £7.0m
+  -> Alysson              AVL £4.9m | FDR 2.3 | rivals 0/12 | score +0.75
+OUT? Cherif (FWD, COV) | heuristic 1.69 | estimated budget ceiling £5.1m
+  -> Thomas-Asante        COV £5.0m | FDR 2.7 | rivals 0/12 | score +0.34
+OUT? Haaland (FWD, MCI) | heuristic 4.62 | estimated budget ceiling £15.8m
+  -> McBurnie             HUL £5.6m | FDR 3.3 | rivals 0/12 | score +2.41
+  -> Evanilson            BOU £6.7m | FDR 3.7 | rivals 4/12 | score +1.55
+  -> Barry                EVE £5.7m | FDR 3.0 | rivals 1/12 | score +1.39
+OUT? N.Jackson (FWD, AVL) | heuristic 5.04 | estimated budget ceiling £7.4m
+  -> McBurnie             HUL £5.6m | FDR 3.3 | rivals 0/12 | score +1.99
+  -> Evanilson            BOU £6.7m | FDR 3.7 | rivals 4/12 | score +1.14
+  -> Barry                EVE £5.7m | FDR 3.0 | rivals 1/12 | score +0.97
 
 These are research candidates only. Do not execute without checking
 actual sale price, available free transfers, current squad and fixtures.

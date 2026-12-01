@@ -5,35 +5,35 @@ Score is a simple heuristic, NOT a calibrated points prediction.
 
 Slot Player                 Club  Pos     £m  Form   PPG  Score Status
 ---------------------------------------------------------------------------------
-   1 Verbruggen             BHA   GKP    4.8   5.2   5.1   5.17 a
-   2 De Cuyper              BHA   DEF    5.6   4.5   6.5   5.10 a
-   3 Vuskovic               BHA   DEF    5.4   4.8   5.9   4.89 d
+   1 Verbruggen             BHA   GKP    4.8   3.3   5.1   3.84 a
+   2 De Cuyper              BHA   DEF    5.6   3.0   6.5   4.05 a
+   3 Vuskovic               BHA   DEF    5.4   4.3   5.9   4.56 d
    4 Konsa                  ARS   DEF    4.9   5.0   5.4   5.12 a
-   5 Calafiori              ARS   DEF    5.9   3.2   4.8   3.68 a
-   6 Mbeumo                 MUN   MID    7.7   1.2   4.0   2.04 a
-   7 Palmer                 CHE   MID    9.7   3.5   4.2   3.71 a
+   5 Calafiori              ARS   DEF    5.8   3.2   4.8   3.68 a
+   6 Mbeumo                 MUN   MID    7.7   1.3   4.0   2.11 a
+   7 Palmer                 CHE   MID    9.7   2.0   4.2   2.66 a
    8 Dewsbury-Hall          EVE   MID    6.7   5.2   4.8   5.08 a
-   9 Tavernier (VC)         BOU   MID    6.8   6.0   6.3   6.09 a
-  10 Haaland                MCI   FWD   15.7   3.8   6.8   4.70 a
-  11 N.Jackson (C)          AVL   FWD    7.3   6.0   5.3   5.79 a
-  12 Leno                   FUL   GKP    4.5   2.2   3.6   2.62 a
-  13 Neto                   CHE   MID    6.6   3.5   4.2   3.71 a
-  14 Ouattara               IPS   DEF    4.0   2.2   2.5   2.29 a
-  15 Cherif                 COV   FWD    5.0   1.2   2.6   1.62 a
+   9 Tavernier (VC)         BOU   MID    6.9   7.0   6.3   6.79 a
+  10 Haaland                MCI   FWD   15.7   4.3   6.8   5.05 a
+  11 N.Jackson (C)          AVL   FWD    7.3   5.0   5.3   5.09 a
+  12 Leno                   FUL   GKP    4.5   2.3   3.6   2.69 a
+  13 Neto                   CHE   MID    6.6   3.7   4.2   3.85 a
+  14 Ouattara               IPS   DEF    4.0   1.7   2.5   1.94 a
+  15 Cherif                 COV   FWD    5.0   1.3   2.6   1.69 a
 
 Suggested XI based on the heuristic (review injury/news before deadline):
 Formation: 4-4-2
-  GKP Verbruggen             BHA  score 5.17
+  GKP Verbruggen             BHA  score 3.84
   DEF Konsa                  ARS  score 5.12
-  DEF De Cuyper              BHA  score 5.10
-  DEF Vuskovic               BHA  score 4.89
+  DEF Vuskovic               BHA  score 4.56
+  DEF De Cuyper              BHA  score 4.05
   DEF Calafiori              ARS  score 3.68
-  MID Tavernier              BOU  score 6.09
+  MID Tavernier              BOU  score 6.79
   MID Dewsbury-Hall          EVE  score 5.08
-  MID Palmer                 CHE  score 3.71
-  MID Neto                   CHE  score 3.71
-  FWD N.Jackson              AVL  score 5.79
-  FWD Haaland                MCI  score 4.70
+  MID Neto                   CHE  score 3.85
+  MID Palmer                 CHE  score 2.66
+  FWD N.Jackson              AVL  score 5.09
+  FWD Haaland                MCI  score 5.05
 Heuristic captain candidate: Tavernier (verify minutes and fixture)
 Bench: Mbeumo, Leno, Ouattara, Cherif
 

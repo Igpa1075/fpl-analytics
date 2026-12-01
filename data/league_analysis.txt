@@ -1,7 +1,6 @@
 FPL Classic mini-league: ASG | ID 492197
-Last finished GW: 11 | Managers: 13
-Note: league totals and last completed GW picks; not live future transfers.
-
+Latest published picks GW: 12 | Last officially finished GW: 12 | Managers: 13
+Note: totals may be live/unfinalized; rival squads from latest publicly available GW picks.\n
 Rank Team                          Points Gap to leader  Gap to me
 ------------------------------------------------------------------------
    1 Meatball                         807             0        217
@@ -11,8 +10,8 @@ Rank Team                          Points Gap to leader  Gap to me
    5 Team_D                           726            81        136
    6 WΞΞKΞND WΛRRIOR                  714            93        124
    7 Yerazzurri                       713            94        123
-   8 Kananir                          683           124         93
-   9 Atashka team                     677           130         87
+   8 Atashka team                     684           123         94
+   9 Kananir                          683           124         93
   10 FC Barcelona SD                  659           148         69
   11 Team Ansar                       654           153         64
   12 NotLastTeam                      627           180         37
@@ -21,18 +20,18 @@ Rank Team                          Points Gap to leader  Gap to me
 My team: Chubais | rank 13 | 590 pts
 Points behind leader: 217
 
-Rival comparison (latest completed GW):
-  Meatball: 6/15 shared players; captain Haaland
-  ⫷ GΛMBLΞR ⫸: 7/15 shared players; captain N.Jackson
-  Maestroni: 4/15 shared players; captain Haaland
-  S.W.A.T. LA: 5/15 shared players; captain Haaland
-  Team_D: 7/15 shared players; captain Haaland
-  WΞΞKΞND WΛRRIOR: 3/15 shared players; captain Evanilson
-  Yerazzurri: 7/15 shared players; captain Haaland
-  Kananir: 7/15 shared players; captain Haaland
-  Atashka team: 7/15 shared players; captain Haaland
-  FC Barcelona SD: 6/15 shared players; captain Haaland
+Rival comparison (latest published GW):
+  Meatball: 6/15 shared players; captain N.Jackson
+  ⫷ GΛMBLΞR ⫸: 7/15 shared players; captain Palmer
+  Maestroni: 4/15 shared players; captain N.Jackson
+  S.W.A.T. LA: 5/15 shared players; captain N.Jackson
+  Team_D: 7/15 shared players; captain N.Jackson
+  WΞΞKΞND WΛRRIOR: 3/15 shared players; captain Calvert-Lewin
+  Yerazzurri: 8/15 shared players; captain Isak
+  Atashka team: 7/15 shared players; captain Isak
+  Kananir: 7/15 shared players; captain N.Jackson
+  FC Barcelona SD: 6/15 shared players; captain N.Jackson
   Team Ansar: 4/15 shared players; captain Haaland
-  NotLastTeam: 6/15 shared players; captain N.Jackson
+  NotLastTeam: 6/15 shared players; captain Wirtz
 
 Caution: A low-owned player is not automatically a good transfer. Evaluate expected points first.
