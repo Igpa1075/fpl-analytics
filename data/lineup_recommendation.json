@@ -1,14 +1,14 @@
 {
-  "target_gw": 13,
-  "forecast_captured_at_utc": "2026-12-01T05:33:54.322574+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-01.json",
+  "target_gw": 14,
+  "forecast_captured_at_utc": "2026-12-02T05:35:10.058642+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-02.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
-  "squad_event": 12,
-  "expected_xi_points_with_captain": 54.984,
+  "squad_event": 13,
+  "expected_xi_points_with_captain": 56.256,
   "formation": {
-    "defenders": 4,
+    "defenders": 3,
     "midfielders": 4,
-    "forwards": 2
+    "forwards": 3
   },
   "starting_xi": [
     {
@@ -20,34 +20,22 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 3,
+          "opponent": 18,
           "home": false,
-          "difficulty": 4
+          "difficulty": 2
         }
       ],
-      "expected_points": 3.781,
-      "baseline_expected_points": 3.781,
+      "expected_points": 3.964,
+      "baseline_expected_points": 3.964,
       "context_factor": 1.0,
-      "context_signals": []
-    },
-    {
-      "player_id": 31,
-      "name": "Konsa",
-      "team_id": 1,
-      "position_id": 2,
-      "price_tenths_million": 49,
-      "availability": 1.0,
-      "fixtures": [
+      "context_signals": [
         {
-          "opponent": 4,
-          "home": false,
-          "difficulty": 4
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
         }
-      ],
-      "expected_points": 4.766,
-      "baseline_expected_points": 4.766,
-      "context_factor": 1.0,
-      "context_signals": []
+      ]
     },
     {
       "player_id": 115,
@@ -58,53 +46,78 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 3,
+          "opponent": 18,
           "home": false,
-          "difficulty": 4
+          "difficulty": 2
         }
       ],
-      "expected_points": 4.209,
-      "baseline_expected_points": 4.209,
-      "context_factor": 1.0,
-      "context_signals": []
+      "expected_points": 4.645,
+      "baseline_expected_points": 4.466,
+      "context_factor": 1.04,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        },
+        {
+          "kind": "advanced_defender_slot_proxy",
+          "factor": 1.04
+        }
+      ]
     },
     {
-      "player_id": 8,
-      "name": "Calafiori",
-      "team_id": 1,
+      "player_id": 112,
+      "name": "Van Hecke",
+      "team_id": 19,
       "position_id": 2,
-      "price_tenths_million": 58,
+      "price_tenths_million": 53,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 4,
-          "home": false,
+          "opponent": 1,
+          "home": true,
           "difficulty": 4
         }
       ],
-      "expected_points": 3.606,
-      "baseline_expected_points": 3.606,
+      "expected_points": 4.526,
+      "baseline_expected_points": 4.526,
       "context_factor": 1.0,
-      "context_signals": []
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
     },
     {
-      "player_id": 504,
-      "name": "Vuskovic",
-      "team_id": 5,
+      "player_id": 31,
+      "name": "Konsa",
+      "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 54,
-      "availability": 0.75,
+      "price_tenths_million": 49,
+      "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 3,
+          "opponent": 19,
           "home": false,
-          "difficulty": 4
+          "difficulty": 3
         }
       ],
-      "expected_points": 3.464,
-      "baseline_expected_points": 3.464,
+      "expected_points": 3.805,
+      "baseline_expected_points": 3.805,
       "context_factor": 1.0,
-      "context_signals": []
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
     },
     {
       "player_id": 68,
@@ -115,15 +128,48 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 5,
+          "opponent": 11,
           "home": true,
-          "difficulty": 4
+          "difficulty": 2
         }
       ],
-      "expected_points": 6.15,
-      "baseline_expected_points": 6.15,
+      "expected_points": 6.151,
+      "baseline_expected_points": 6.151,
       "context_factor": 1.0,
-      "context_signals": []
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 183,
+      "name": "Rudoni",
+      "team_id": 7,
+      "position_id": 3,
+      "price_tenths_million": 50,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 16,
+          "home": false,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 5.415,
+      "baseline_expected_points": 5.415,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
     },
     {
       "player_id": 236,
@@ -134,15 +180,22 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 2,
-          "home": false,
-          "difficulty": 3
+          "opponent": 10,
+          "home": true,
+          "difficulty": 2
         }
       ],
-      "expected_points": 5.02,
-      "baseline_expected_points": 5.02,
+      "expected_points": 4.828,
+      "baseline_expected_points": 4.828,
       "context_factor": 1.0,
-      "context_signals": []
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
     },
     {
       "player_id": 156,
@@ -153,53 +206,26 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 8,
+          "opponent": 14,
           "home": true,
-          "difficulty": 2
+          "difficulty": 4
         }
       ],
-      "expected_points": 4.133,
-      "baseline_expected_points": 4.133,
-      "context_factor": 1.0,
-      "context_signals": []
-    },
-    {
-      "player_id": 154,
-      "name": "Palmer",
-      "team_id": 6,
-      "position_id": 3,
-      "price_tenths_million": 97,
-      "availability": 1.0,
-      "fixtures": [
+      "expected_points": 3.085,
+      "baseline_expected_points": 3.088,
+      "context_factor": 0.9991,
+      "context_signals": [
         {
-          "opponent": 8,
-          "home": true,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 3.229,
-      "baseline_expected_points": 3.229,
-      "context_factor": 1.0,
-      "context_signals": []
-    },
-    {
-      "player_id": 411,
-      "name": "Haaland",
-      "team_id": 15,
-      "position_id": 4,
-      "price_tenths_million": 157,
-      "availability": 1.0,
-      "fixtures": [
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        },
         {
-          "opponent": 13,
-          "home": true,
-          "difficulty": 3
+          "kind": "forward_midfielder_slot_proxy",
+          "factor": 1.03
         }
-      ],
-      "expected_points": 5.425,
-      "baseline_expected_points": 5.425,
-      "context_factor": 1.0,
-      "context_signals": []
+      ]
     },
     {
       "player_id": 166,
@@ -210,15 +236,74 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 9,
+          "opponent": 8,
           "home": true,
-          "difficulty": 3
+          "difficulty": 2
         }
       ],
-      "expected_points": 5.051,
-      "baseline_expected_points": 5.051,
+      "expected_points": 4.762,
+      "baseline_expected_points": 4.762,
       "context_factor": 1.0,
-      "context_signals": []
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 379,
+      "name": "Isak",
+      "team_id": 14,
+      "position_id": 4,
+      "price_tenths_million": 95,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 6,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 4.49,
+      "baseline_expected_points": 4.49,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 411,
+      "name": "Haaland",
+      "team_id": 15,
+      "position_id": 4,
+      "price_tenths_million": 157,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 4,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 4.434,
+      "baseline_expected_points": 4.434,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
     }
   ],
   "captain": {
@@ -230,34 +315,48 @@
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 5,
+        "opponent": 11,
         "home": true,
-        "difficulty": 4
+        "difficulty": 2
       }
     ],
-    "expected_points": 6.15,
-    "baseline_expected_points": 6.15,
+    "expected_points": 6.151,
+    "baseline_expected_points": 6.151,
     "context_factor": 1.0,
-    "context_signals": []
+    "context_signals": [
+      {
+        "kind": "verified_espn_starts",
+        "starts": 5,
+        "matches": 5,
+        "factor": 1.0
+      }
+    ]
   },
   "vice_captain": {
-    "player_id": 411,
-    "name": "Haaland",
-    "team_id": 15,
-    "position_id": 4,
-    "price_tenths_million": 157,
+    "player_id": 183,
+    "name": "Rudoni",
+    "team_id": 7,
+    "position_id": 3,
+    "price_tenths_million": 50,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 13,
-        "home": true,
+        "opponent": 16,
+        "home": false,
         "difficulty": 3
       }
     ],
-    "expected_points": 5.425,
-    "baseline_expected_points": 5.425,
+    "expected_points": 5.415,
+    "baseline_expected_points": 5.415,
     "context_factor": 1.0,
-    "context_signals": []
+    "context_signals": [
+      {
+        "kind": "verified_espn_starts",
+        "starts": 5,
+        "matches": 5,
+        "factor": 1.0
+      }
+    ]
   },
   "bench_goalkeeper": [
     {
@@ -269,18 +368,51 @@
       "availability": 1.0,
       "fixtures": [
         {
+          "opponent": 9,
+          "home": false,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 2.61,
+      "baseline_expected_points": 2.61,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    }
+  ],
+  "bench_outfield_order": [
+    {
+      "player_id": 8,
+      "name": "Calafiori",
+      "team_id": 1,
+      "position_id": 2,
+      "price_tenths_million": 58,
+      "availability": 1.0,
+      "fixtures": [
+        {
           "opponent": 19,
           "home": false,
           "difficulty": 3
         }
       ],
-      "expected_points": 2.885,
-      "baseline_expected_points": 2.885,
-      "context_factor": 1.0,
-      "context_signals": []
-    }
-  ],
-  "bench_outfield_order": [
+      "expected_points": 3.055,
+      "baseline_expected_points": 3.15,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
     {
       "player_id": 427,
       "name": "Mbeumo",
@@ -290,15 +422,26 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 17,
-          "home": false,
-          "difficulty": 3
+          "opponent": 7,
+          "home": true,
+          "difficulty": 2
         }
       ],
-      "expected_points": 2.515,
-      "baseline_expected_points": 2.515,
-      "context_factor": 1.0,
-      "context_signals": []
+      "expected_points": 2.536,
+      "baseline_expected_points": 2.538,
+      "context_factor": 0.9991,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        },
+        {
+          "kind": "forward_midfielder_slot_proxy",
+          "factor": 1.03
+        }
+      ]
     },
     {
       "player_id": 592,
@@ -309,34 +452,22 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 7,
+          "opponent": 13,
           "home": false,
-          "difficulty": 2
+          "difficulty": 3
         }
       ],
-      "expected_points": 2.212,
-      "baseline_expected_points": 2.212,
+      "expected_points": 2.342,
+      "baseline_expected_points": 2.342,
       "context_factor": 1.0,
-      "context_signals": []
-    },
-    {
-      "player_id": 599,
-      "name": "Cherif",
-      "team_id": 7,
-      "position_id": 4,
-      "price_tenths_million": 50,
-      "availability": 1.0,
-      "fixtures": [
+      "context_signals": [
         {
-          "opponent": 12,
-          "home": true,
-          "difficulty": 2
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
         }
-      ],
-      "expected_points": 2.11,
-      "baseline_expected_points": 2.11,
-      "context_factor": 1.0,
-      "context_signals": []
+      ]
     }
   ],
   "warnings": [
