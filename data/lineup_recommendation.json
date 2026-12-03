@@ -1,10 +1,10 @@
 {
   "target_gw": 14,
-  "forecast_captured_at_utc": "2026-12-02T05:35:10.058642+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-02.json",
+  "forecast_captured_at_utc": "2026-12-03T05:45:03.247815+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-03.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 13,
-  "expected_xi_points_with_captain": 56.256,
+  "expected_xi_points_with_captain": 60.47,
   "formation": {
     "defenders": 3,
     "midfielders": 4,
@@ -25,8 +25,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 3.964,
-      "baseline_expected_points": 3.964,
+      "expected_points": 5.643,
+      "baseline_expected_points": 5.643,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -51,8 +51,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.645,
-      "baseline_expected_points": 4.466,
+      "expected_points": 5.397,
+      "baseline_expected_points": 5.189,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -133,8 +133,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 6.151,
-      "baseline_expected_points": 6.151,
+      "expected_points": 6.134,
+      "baseline_expected_points": 6.134,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -185,8 +185,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.828,
-      "baseline_expected_points": 4.828,
+      "expected_points": 4.86,
+      "baseline_expected_points": 4.86,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -202,7 +202,7 @@
       "name": "Neto",
       "team_id": 6,
       "position_id": 3,
-      "price_tenths_million": 66,
+      "price_tenths_million": 65,
       "availability": 1.0,
       "fixtures": [
         {
@@ -211,8 +211,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 3.085,
-      "baseline_expected_points": 3.088,
+      "expected_points": 3.659,
+      "baseline_expected_points": 3.662,
       "context_factor": 0.9991,
       "context_signals": [
         {
@@ -228,11 +228,37 @@
       ]
     },
     {
+      "player_id": 411,
+      "name": "Haaland",
+      "team_id": 15,
+      "position_id": 4,
+      "price_tenths_million": 157,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 4,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 5.446,
+      "baseline_expected_points": 5.446,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
       "player_id": 166,
       "name": "N.Jackson",
       "team_id": 2,
       "position_id": 4,
-      "price_tenths_million": 73,
+      "price_tenths_million": 72,
       "availability": 1.0,
       "fixtures": [
         {
@@ -241,8 +267,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.762,
-      "baseline_expected_points": 4.762,
+      "expected_points": 4.925,
+      "baseline_expected_points": 4.925,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -267,34 +293,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 4.49,
-      "baseline_expected_points": 4.49,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 411,
-      "name": "Haaland",
-      "team_id": 15,
-      "position_id": 4,
-      "price_tenths_million": 157,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 4,
-          "home": false,
-          "difficulty": 4
-        }
-      ],
-      "expected_points": 4.434,
-      "baseline_expected_points": 4.434,
+      "expected_points": 4.526,
+      "baseline_expected_points": 4.526,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -320,8 +320,8 @@
         "difficulty": 2
       }
     ],
-    "expected_points": 6.151,
-    "baseline_expected_points": 6.151,
+    "expected_points": 6.134,
+    "baseline_expected_points": 6.134,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -333,21 +333,21 @@
     ]
   },
   "vice_captain": {
-    "player_id": 183,
-    "name": "Rudoni",
-    "team_id": 7,
-    "position_id": 3,
-    "price_tenths_million": 50,
+    "player_id": 109,
+    "name": "Verbruggen",
+    "team_id": 5,
+    "position_id": 1,
+    "price_tenths_million": 48,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 16,
+        "opponent": 18,
         "home": false,
-        "difficulty": 3
+        "difficulty": 2
       }
     ],
-    "expected_points": 5.415,
-    "baseline_expected_points": 5.415,
+    "expected_points": 5.643,
+    "baseline_expected_points": 5.643,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -388,6 +388,36 @@
   ],
   "bench_outfield_order": [
     {
+      "player_id": 427,
+      "name": "Mbeumo",
+      "team_id": 16,
+      "position_id": 3,
+      "price_tenths_million": 77,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 7,
+          "home": true,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 3.129,
+      "baseline_expected_points": 3.132,
+      "context_factor": 0.9991,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        },
+        {
+          "kind": "forward_midfielder_slot_proxy",
+          "factor": 1.03
+        }
+      ]
+    },
+    {
       "player_id": 8,
       "name": "Calafiori",
       "team_id": 1,
@@ -410,36 +440,6 @@
           "starts": 4,
           "matches": 5,
           "factor": 0.97
-        }
-      ]
-    },
-    {
-      "player_id": 427,
-      "name": "Mbeumo",
-      "team_id": 16,
-      "position_id": 3,
-      "price_tenths_million": 77,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 7,
-          "home": true,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 2.536,
-      "baseline_expected_points": 2.538,
-      "context_factor": 0.9991,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 4,
-          "matches": 5,
-          "factor": 0.97
-        },
-        {
-          "kind": "forward_midfielder_slot_proxy",
-          "factor": 1.03
         }
       ]
     },
