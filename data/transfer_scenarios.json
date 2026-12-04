@@ -1,15 +1,15 @@
 {
   "target_gw": 14,
-  "forecast_source": "data/contextual_forecasts/2026-12-03.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-04.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 13,
   "bank_tenths_million_proxy": 2,
-  "baseline_expected_xi_with_captain": 60.47,
+  "baseline_expected_xi_with_captain": 60.305,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 60.47,
+        "projected_xi_with_captain": 60.305,
         "gross_gain_vs_hold": 0.0,
         "remaining_bank_proxy": 2
       }
@@ -24,7 +24,7 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 66.695,
+        "projected_xi_with_captain": 66.53,
         "gross_gain_vs_hold": 6.225,
         "remaining_bank_proxy": 1
       },
@@ -37,7 +37,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 66.057,
+        "projected_xi_with_captain": 65.892,
         "gross_gain_vs_hold": 5.587,
         "remaining_bank_proxy": 17
       },
@@ -50,7 +50,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 66.057,
+        "projected_xi_with_captain": 65.892,
         "gross_gain_vs_hold": 5.587,
         "remaining_bank_proxy": 5
       },
@@ -63,7 +63,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 64.856,
+        "projected_xi_with_captain": 64.691,
         "gross_gain_vs_hold": 4.386,
         "remaining_bank_proxy": 7
       },
@@ -76,9 +76,9 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 64.641,
+        "projected_xi_with_captain": 64.476,
         "gross_gain_vs_hold": 4.171,
-        "remaining_bank_proxy": 2
+        "remaining_bank_proxy": 1
       },
       {
         "transfers": [
@@ -89,7 +89,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 63.582,
+        "projected_xi_with_captain": 63.417,
         "gross_gain_vs_hold": 3.112,
         "remaining_bank_proxy": 9
       },
@@ -102,7 +102,7 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 62.903,
+        "projected_xi_with_captain": 62.738,
         "gross_gain_vs_hold": 2.433,
         "remaining_bank_proxy": 0
       },
@@ -115,9 +115,9 @@
             "in_name": "Silva"
           }
         ],
-        "projected_xi_with_captain": 62.659,
+        "projected_xi_with_captain": 62.494,
         "gross_gain_vs_hold": 2.189,
-        "remaining_bank_proxy": 9
+        "remaining_bank_proxy": 7
       },
       {
         "transfers": [
@@ -128,21 +128,21 @@
             "in_name": "Evanilson"
           }
         ],
-        "projected_xi_with_captain": 62.576,
+        "projected_xi_with_captain": 62.411,
         "gross_gain_vs_hold": 2.106,
         "remaining_bank_proxy": 30
       },
       {
         "transfers": [
           {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 566,
-            "in_name": "Silva"
+            "out": 427,
+            "out_name": "Mbeumo",
+            "in": 480,
+            "in_name": "Gibbs-White"
           }
         ],
-        "projected_xi_with_captain": 62.513,
-        "gross_gain_vs_hold": 2.043,
+        "projected_xi_with_captain": 62.341,
+        "gross_gain_vs_hold": 2.036,
         "remaining_bank_proxy": 0
       }
     ],
@@ -162,9 +162,9 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 69.872,
+        "projected_xi_with_captain": 69.707,
         "gross_gain_vs_hold": 9.402,
-        "remaining_bank_proxy": 1
+        "remaining_bank_proxy": 0
       },
       {
         "transfers": [
@@ -181,7 +181,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 69.859,
+        "projected_xi_with_captain": 69.694,
         "gross_gain_vs_hold": 9.389,
         "remaining_bank_proxy": 4
       },
@@ -200,7 +200,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 69.525,
+        "projected_xi_with_captain": 69.36,
         "gross_gain_vs_hold": 9.055,
         "remaining_bank_proxy": 6
       },
@@ -219,9 +219,9 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 69.234,
+        "projected_xi_with_captain": 69.069,
         "gross_gain_vs_hold": 8.764,
-        "remaining_bank_proxy": 17
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
@@ -238,9 +238,9 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 69.234,
+        "projected_xi_with_captain": 69.069,
         "gross_gain_vs_hold": 8.764,
-        "remaining_bank_proxy": 5
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -257,9 +257,9 @@
             "in_name": "Silva"
           }
         ],
-        "projected_xi_with_captain": 68.738,
+        "projected_xi_with_captain": 68.573,
         "gross_gain_vs_hold": 8.268,
-        "remaining_bank_proxy": 8
+        "remaining_bank_proxy": 6
       },
       {
         "transfers": [
@@ -276,7 +276,7 @@
             "in_name": "Evanilson"
           }
         ],
-        "projected_xi_with_captain": 68.552,
+        "projected_xi_with_captain": 68.387,
         "gross_gain_vs_hold": 8.082,
         "remaining_bank_proxy": 29
       },
@@ -295,9 +295,9 @@
             "in_name": "Muharemović"
           }
         ],
-        "projected_xi_with_captain": 68.506,
+        "projected_xi_with_captain": 68.341,
         "gross_gain_vs_hold": 8.036,
-        "remaining_bank_proxy": 7
+        "remaining_bank_proxy": 5
       },
       {
         "transfers": [
@@ -314,9 +314,9 @@
             "in_name": "Vuskovic"
           }
         ],
-        "projected_xi_with_captain": 68.382,
+        "projected_xi_with_captain": 68.217,
         "gross_gain_vs_hold": 7.912,
-        "remaining_bank_proxy": 5
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -333,7 +333,7 @@
             "in_name": "Barnes"
           }
         ],
-        "projected_xi_with_captain": 68.251,
+        "projected_xi_with_captain": 68.086,
         "gross_gain_vs_hold": 7.781,
         "remaining_bank_proxy": 8
       }

@@ -1,10 +1,10 @@
 {
   "target_gw": 14,
-  "forecast_captured_at_utc": "2026-12-03T05:45:03.247815+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-03.json",
+  "forecast_captured_at_utc": "2026-12-04T04:43:19.683782+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-04.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 13,
-  "expected_xi_points_with_captain": 60.47,
+  "expected_xi_points_with_captain": 60.305,
   "formation": {
     "defenders": 3,
     "midfielders": 4,
@@ -81,8 +81,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 4.526,
-      "baseline_expected_points": 4.526,
+      "expected_points": 4.361,
+      "baseline_expected_points": 4.361,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -98,7 +98,7 @@
       "name": "Konsa",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 49,
+      "price_tenths_million": 48,
       "availability": 1.0,
       "fixtures": [
         {
@@ -373,8 +373,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.61,
-      "baseline_expected_points": 2.61,
+      "expected_points": 2.63,
+      "baseline_expected_points": 2.63,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -422,7 +422,7 @@
       "name": "Calafiori",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 58,
+      "price_tenths_million": 57,
       "availability": 1.0,
       "fixtures": [
         {
