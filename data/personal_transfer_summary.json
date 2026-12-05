@@ -1,25 +1,25 @@
 {
-  "saved_squad_gw": 12,
+  "saved_squad_gw": 13,
   "future_gws": [
-    13,
     14,
-    15
+    15,
+    16
   ],
-  "saved_bank_m": 0.1,
-  "baseline_3gw_proxy": 147.79,
-  "positive_candidates": 73,
-  "outgoing_players_with_options": 14,
+  "saved_bank_m": 0.2,
+  "baseline_3gw_proxy": 157.21,
+  "positive_candidates": 67,
+  "outgoing_players_with_options": 11,
   "best_candidate": {
-    "out": "Palmer",
-    "out_id": 154,
-    "out_team": "CHE",
-    "in": "Alysson",
-    "in_id": 52,
-    "in_team": "AVL",
+    "out": "Mbeumo",
+    "out_id": 427,
+    "out_team": "MUN",
+    "in": "Wirtz",
+    "in_id": 366,
+    "in_team": "LIV",
     "position": "MID",
-    "out_market_price": 9.7,
-    "in_price": 4.9,
-    "gain_3gw_proxy": 12.58,
+    "out_market_price": 7.7,
+    "in_price": 7.9,
+    "gain_3gw_proxy": 11.7,
     "budget_status": "UNVERIFIED"
   },
   "limitations": [

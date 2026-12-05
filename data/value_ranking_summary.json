@@ -1,11 +1,11 @@
 {
-  "players": 675,
-  "eligible_players": 224,
+  "players": 677,
+  "eligible_players": 236,
   "my_players": 15,
   "future_gameweeks": [
-    13,
     14,
-    15
+    15,
+    16
   ],
   "ranking_type": "heuristic",
   "notes": [

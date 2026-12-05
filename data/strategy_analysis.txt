@@ -1,69 +1,67 @@
-ASG rival-aware shortlist | completed GW12 | 12 rivals
+ASG rival-aware shortlist | completed GW13 | 12 rivals
 CAUTION: rival squads and your own squad are from the last COMPLETED GW.
 Ownership is based on these rivals, not worldwide FPL ownership.
 Scores are ranking HEURISTICS, not projected points or probabilities.
 No automatic transfer advice: current squad, sale prices, free transfers,
 and future fixtures must be checked before a decision.\n
 Rival captain choices in the completed GW:
-  N.Jackson: 6/12
+  Haaland: 8/12
   Isak: 2/12
-  Palmer: 1/12
-  Calvert-Lewin: 1/12
-  Haaland: 1/12
+  Rogers: 1/12
   Wirtz: 1/12
 \nYour owned players: rival ownership and heuristic
-  Ouattara               DEF rivals  0/12 | score  1.98
-  Cherif                 FWD rivals  0/12 | score  1.76
-  Neto                   MID rivals  0/12 | score  3.88
-  Dewsbury-Hall          MID rivals  1/12 | score  5.06
-  Palmer                 MID rivals  1/12 | score  2.77
-  Leno                   GKP rivals  2/12 | score  2.75
-  Mbeumo                 MID rivals  2/12 | score  2.25
-  Vuskovic               DEF rivals  2/12 | score  4.64
-  Verbruggen             GKP rivals  6/12 | score  3.93
-  Calafiori              DEF rivals  7/12 | score  3.76
-  Konsa                  DEF rivals  7/12 | score  5.14
-  Tavernier              MID rivals 10/12 | score  6.75
-  De Cuyper              DEF rivals 10/12 | score  4.22
-  N.Jackson              FWD rivals 11/12 | score  5.10
-  Haaland                FWD rivals 11/12 | score  5.17
+  Ouattara               DEF rivals  0/12 | score  2.34
+  Neto                   MID rivals  0/12 | score  3.94
+  Mbeumo                 MID rivals  1/12 | score  2.70
+  Dewsbury-Hall          MID rivals  1/12 | score  4.50
+  Rudoni                 MID rivals  1/12 | score  5.55
+  Leno                   GKP rivals  2/12 | score  2.49
+  Calafiori              DEF rivals  6/12 | score  2.85
+  Verbruggen             GKP rivals  6/12 | score  5.17
+  Isak                   FWD rivals  6/12 | score  4.76
+  Konsa                  DEF rivals  7/12 | score  3.51
+  Van Hecke              DEF rivals  9/12 | score  4.62
+  De Cuyper              DEF rivals 10/12 | score  4.51
+  Tavernier              MID rivals 11/12 | score  5.64
+  N.Jackson              FWD rivals 11/12 | score  4.48
+  Haaland                FWD rivals 11/12 | score  5.76
 \nPotential DIFFERENTIALS (not purchase recommendations):
 Only players with >=180 season minutes and non-unavailable status.
   DEF:
-    Ajer                BRE £4.5m | rivals  0/12 | score 6.57
-    Hill                BOU £5.7m | rivals  1/12 | score 6.50
-    Muharemović         LEE £5.2m | rivals  1/12 | score 6.28
-    Justin              LEE £4.6m | rivals  0/12 | score 5.88
-    Van Hecke           TOT £5.3m | rivals  9/12 | score 5.73
-    Elvedi              LEE £4.5m | rivals  0/12 | score 5.68
-    Mukiele             SUN £5.3m | rivals  0/12 | score 5.23
-    Kayode              BRE £4.5m | rivals  0/12 | score 4.88
+    Hill                BOU £5.8m | rivals  1/12 | score 6.70
+    Ajer                BRE £4.6m | rivals  0/12 | score 5.62
+    Silva               BOU £5.2m | rivals  3/12 | score 5.55
+    Muharemović         LEE £5.3m | rivals  1/12 | score 5.20
+    Vuskovic            BHA £5.4m | rivals  2/12 | score 4.96
+    Justin              LEE £4.6m | rivals  0/12 | score 4.77
+    Thiaw               NEW £4.9m | rivals  1/12 | score 4.70
+    Mukiele             SUN £5.3m | rivals  0/12 | score 4.62
   MID:
-    Wirtz               LIV £7.7m | rivals  3/12 | score 7.81
-    Alysson             AVL £4.9m | rivals  0/12 | score 6.88
-    Okafor              LEE £5.8m | rivals  1/12 | score 6.48
-    Szoboszlai          LIV £6.8m | rivals  0/12 | score 6.10
-    Gibbs-White         NFO £7.8m | rivals  2/12 | score 6.07
-    Lewis-Potter        BRE £5.5m | rivals  0/12 | score 6.04
-    Longstaff           LEE £4.8m | rivals  0/12 | score 5.93
-    Groß                BHA £6.4m | rivals 11/12 | score 5.65
+    Wirtz               LIV £7.9m | rivals 10/12 | score 9.21
+    Barnes              NEW £6.3m | rivals  3/12 | score 7.36
+    Gibbs-White         NFO £7.9m | rivals  2/12 | score 6.37
+    Szoboszlai          LIV £6.8m | rivals  0/12 | score 6.12
+    O.Dango             BRE £6.2m | rivals  0/12 | score 5.99
+    Alysson             AVL £5.0m | rivals  0/12 | score 5.54
+    Okafor              LEE £5.8m | rivals  1/12 | score 5.43
+    Groß                BHA £6.4m | rivals 11/12 | score 5.25
   FWD:
-    McBurnie            HUL £5.6m | rivals  0/12 | score 7.67
-    Evanilson           BOU £6.7m | rivals  4/12 | score 6.92
-    Barry               EVE £5.7m | rivals  1/12 | score 6.40
-    Calvert-Lewin       LEE £6.1m | rivals  1/12 | score 5.51
-    Muniz               FUL £5.3m | rivals  0/12 | score 5.50
-    Havertz             ARS £7.4m | rivals  0/12 | score 5.30
-    Strand Larsen       CRY £5.9m | rivals  0/12 | score 5.27
-    Delap               NFO £5.3m | rivals  0/12 | score 5.02
+    Muniz               FUL £5.3m | rivals  0/12 | score 6.03
+    Evanilson           BOU £6.8m | rivals  5/12 | score 5.93
+    Emegha              CHE £4.9m | rivals  0/12 | score 5.80
+    Barry               EVE £5.7m | rivals  1/12 | score 5.75
+    Calvert-Lewin       LEE £6.2m | rivals  1/12 | score 4.79
+    Thomas-Asante       COV £5.0m | rivals  0/12 | score 4.24
+    Strand Larsen       CRY £5.9m | rivals  0/12 | score 4.15
+    Havertz             ARS £7.4m | rivals  0/12 | score 3.93
   GKP:
-    Trafford            LEE £5.1m | rivals  0/12 | score 5.91
-    Roefs               SUN £4.8m | rivals  0/12 | score 5.88
-    Tzolakis            HUL £4.7m | rivals  5/12 | score 5.46
-    Kinsky              TOT £4.5m | rivals  0/12 | score 4.79
-    Kelleher            BRE £5.0m | rivals  0/12 | score 4.65
-    Horníček            NEW £5.0m | rivals  1/12 | score 4.15
-    A.Becker            LIV £5.5m | rivals  1/12 | score 4.10
-    Raya                ARS £6.2m | rivals  2/12 | score 4.09
+    Roefs               SUN £4.8m | rivals  0/12 | score 5.03
+    Trafford            LEE £5.2m | rivals  0/12 | score 4.96
+    Tzolakis            HUL £4.7m | rivals  5/12 | score 4.93
+    Kinsky              TOT £4.5m | rivals  0/12 | score 4.43
+    Kelleher            BRE £5.0m | rivals  0/12 | score 4.29
+    A.Becker            LIV £5.5m | rivals  1/12 | score 4.07
+    Petrović            BOU £4.5m | rivals  0/12 | score 3.96
+    Horníček            NEW £5.0m | rivals  1/12 | score 3.92
 \nNEXT: model transfers with current selling prices, free transfers,
 future fixtures, minutes risk, and uncertainty before estimating rank gains.
