@@ -1,7 +1,7 @@
 {
   "target_gw": 14,
-  "forecast_captured_at_utc": "2026-12-04T04:43:19.683782+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-04.json",
+  "forecast_captured_at_utc": "2026-12-05T04:29:23.812207+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-05.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 13,
   "expected_xi_points_with_captain": 60.305,
@@ -124,7 +124,7 @@
       "name": "Tavernier",
       "team_id": 3,
       "position_id": 3,
-      "price_tenths_million": 69,
+      "price_tenths_million": 70,
       "availability": 1.0,
       "fixtures": [
         {
@@ -311,7 +311,7 @@
     "name": "Tavernier",
     "team_id": 3,
     "position_id": 3,
-    "price_tenths_million": 69,
+    "price_tenths_million": 70,
     "availability": 1.0,
     "fixtures": [
       {

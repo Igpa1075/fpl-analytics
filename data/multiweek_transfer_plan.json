@@ -1,9 +1,9 @@
 {
   "target_gw": 14,
   "last_gw": 18,
-  "captured_at_utc": "2026-12-04T04:43:18.970463+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-04.json",
-  "snapshot_source": "data/snapshots/2026-12-04.json",
+  "captured_at_utc": "2026-12-05T04:29:23.394184+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-05.json",
+  "snapshot_source": "data/snapshots/2026-12-05.json",
   "hold_five_gw_expected_points": 299.057,
   "verified_private_inputs_used": false,
   "user_confirmed_bank_and_free_transfers": false,
@@ -24,7 +24,7 @@
           "in_name": "Barnes"
         }
       ],
-      "remaining_bank_proxy": 4,
+      "remaining_bank_proxy": 2,
       "weekly": [
         {
           "gw": 14,
@@ -61,56 +61,13 @@
           "in_name": "Wirtz"
         },
         {
-          "out": 8,
-          "out_name": "Calafiori",
-          "in": 60,
-          "in_name": "Hill"
-        }
-      ],
-      "remaining_bank_proxy": 0,
-      "weekly": [
-        {
-          "gw": 14,
-          "expected_xi_with_captain": 69.707
-        },
-        {
-          "gw": 15,
-          "expected_xi_with_captain": 67.799
-        },
-        {
-          "gw": 16,
-          "expected_xi_with_captain": 71.278
-        },
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 71.545
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 69.855
-        }
-      ],
-      "five_gw_gross_points": 350.184,
-      "gross_gain_vs_hold": 51.127,
-      "net_gain_if_all_transfers_cost_4": 43.127
-    },
-    {
-      "transfer_count": 2,
-      "transfers": [
-        {
-          "out": 427,
-          "out_name": "Mbeumo",
-          "in": 366,
-          "in_name": "Wirtz"
-        },
-        {
           "out": 236,
           "out_name": "Dewsbury-Hall",
           "in": 453,
           "in_name": "Barnes"
         }
       ],
-      "remaining_bank_proxy": 6,
+      "remaining_bank_proxy": 4,
       "weekly": [
         {
           "gw": 14,
@@ -153,7 +110,7 @@
           "in_name": "Silva"
         }
       ],
-      "remaining_bank_proxy": 6,
+      "remaining_bank_proxy": 5,
       "weekly": [
         {
           "gw": 14,
@@ -196,7 +153,7 @@
           "in_name": "Muharemović"
         }
       ],
-      "remaining_bank_proxy": 5,
+      "remaining_bank_proxy": 4,
       "weekly": [
         {
           "gw": 14,
@@ -239,7 +196,7 @@
           "in_name": "Vuskovic"
         }
       ],
-      "remaining_bank_proxy": 4,
+      "remaining_bank_proxy": 3,
       "weekly": [
         {
           "gw": 14,
@@ -282,7 +239,7 @@
           "in_name": "Barnes"
         }
       ],
-      "remaining_bank_proxy": 8,
+      "remaining_bank_proxy": 7,
       "weekly": [
         {
           "gw": 14,
@@ -325,7 +282,7 @@
           "in_name": "Evanilson"
         }
       ],
-      "remaining_bank_proxy": 29,
+      "remaining_bank_proxy": 27,
       "weekly": [
         {
           "gw": 14,
@@ -353,6 +310,49 @@
       "net_gain_if_all_transfers_cost_4": 35.041
     },
     {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 427,
+          "out_name": "Mbeumo",
+          "in": 366,
+          "in_name": "Wirtz"
+        },
+        {
+          "out": 379,
+          "out_name": "Isak",
+          "in": 249,
+          "in_name": "Barry"
+        }
+      ],
+      "remaining_bank_proxy": 38,
+      "weekly": [
+        {
+          "gw": 14,
+          "expected_xi_with_captain": 68.068
+        },
+        {
+          "gw": 15,
+          "expected_xi_with_captain": 66.42
+        },
+        {
+          "gw": 16,
+          "expected_xi_with_captain": 69.245
+        },
+        {
+          "gw": 17,
+          "expected_xi_with_captain": 69.941
+        },
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 66.924
+        }
+      ],
+      "five_gw_gross_points": 340.598,
+      "gross_gain_vs_hold": 41.541,
+      "net_gain_if_all_transfers_cost_4": 33.541
+    },
+    {
       "transfer_count": 1,
       "transfers": [
         {
@@ -362,7 +362,7 @@
           "in_name": "Wirtz"
         }
       ],
-      "remaining_bank_proxy": 1,
+      "remaining_bank_proxy": 0,
       "weekly": [
         {
           "gw": 14,
@@ -405,7 +405,7 @@
           "in_name": "Hill"
         }
       ],
-      "remaining_bank_proxy": 16,
+      "remaining_bank_proxy": 15,
       "weekly": [
         {
           "gw": 14,
@@ -448,7 +448,7 @@
           "in_name": "Hill"
         }
       ],
-      "remaining_bank_proxy": 4,
+      "remaining_bank_proxy": 3,
       "weekly": [
         {
           "gw": 14,
@@ -485,7 +485,7 @@
           "in_name": "Barnes"
         }
       ],
-      "remaining_bank_proxy": 17,
+      "remaining_bank_proxy": 16,
       "weekly": [
         {
           "gw": 14,
@@ -522,7 +522,7 @@
           "in_name": "Barnes"
         }
       ],
-      "remaining_bank_proxy": 5,
+      "remaining_bank_proxy": 4,
       "weekly": [
         {
           "gw": 14,
@@ -559,7 +559,7 @@
           "in_name": "Barnes"
         }
       ],
-      "remaining_bank_proxy": 7,
+      "remaining_bank_proxy": 6,
       "weekly": [
         {
           "gw": 14,
@@ -781,7 +781,7 @@
           "in_name": "Evanilson"
         }
       ],
-      "remaining_bank_proxy": 30,
+      "remaining_bank_proxy": 29,
       "weekly": [
         {
           "gw": 14,

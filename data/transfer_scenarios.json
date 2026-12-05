@@ -1,6 +1,6 @@
 {
   "target_gw": 14,
-  "forecast_source": "data/contextual_forecasts/2026-12-04.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-05.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 13,
   "bank_tenths_million_proxy": 2,
@@ -26,7 +26,7 @@
         ],
         "projected_xi_with_captain": 66.53,
         "gross_gain_vs_hold": 6.225,
-        "remaining_bank_proxy": 1
+        "remaining_bank_proxy": 0
       },
       {
         "transfers": [
@@ -39,7 +39,7 @@
         ],
         "projected_xi_with_captain": 65.892,
         "gross_gain_vs_hold": 5.587,
-        "remaining_bank_proxy": 17
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
@@ -52,7 +52,7 @@
         ],
         "projected_xi_with_captain": 65.892,
         "gross_gain_vs_hold": 5.587,
-        "remaining_bank_proxy": 5
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -65,7 +65,7 @@
         ],
         "projected_xi_with_captain": 64.691,
         "gross_gain_vs_hold": 4.386,
-        "remaining_bank_proxy": 7
+        "remaining_bank_proxy": 6
       },
       {
         "transfers": [
@@ -130,7 +130,7 @@
         ],
         "projected_xi_with_captain": 62.411,
         "gross_gain_vs_hold": 2.106,
-        "remaining_bank_proxy": 30
+        "remaining_bank_proxy": 29
       },
       {
         "transfers": [
@@ -156,25 +156,6 @@
             "in_name": "Wirtz"
           },
           {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 60,
-            "in_name": "Hill"
-          }
-        ],
-        "projected_xi_with_captain": 69.707,
-        "gross_gain_vs_hold": 9.402,
-        "remaining_bank_proxy": 0
-      },
-      {
-        "transfers": [
-          {
-            "out": 427,
-            "out_name": "Mbeumo",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
             "out": 156,
             "out_name": "Neto",
             "in": 453,
@@ -183,7 +164,7 @@
         ],
         "projected_xi_with_captain": 69.694,
         "gross_gain_vs_hold": 9.389,
-        "remaining_bank_proxy": 4
+        "remaining_bank_proxy": 2
       },
       {
         "transfers": [
@@ -202,7 +183,7 @@
         ],
         "projected_xi_with_captain": 69.36,
         "gross_gain_vs_hold": 9.055,
-        "remaining_bank_proxy": 6
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -221,7 +202,7 @@
         ],
         "projected_xi_with_captain": 69.069,
         "gross_gain_vs_hold": 8.764,
-        "remaining_bank_proxy": 16
+        "remaining_bank_proxy": 15
       },
       {
         "transfers": [
@@ -240,7 +221,7 @@
         ],
         "projected_xi_with_captain": 69.069,
         "gross_gain_vs_hold": 8.764,
-        "remaining_bank_proxy": 4
+        "remaining_bank_proxy": 3
       },
       {
         "transfers": [
@@ -259,7 +240,7 @@
         ],
         "projected_xi_with_captain": 68.573,
         "gross_gain_vs_hold": 8.268,
-        "remaining_bank_proxy": 6
+        "remaining_bank_proxy": 5
       },
       {
         "transfers": [
@@ -278,7 +259,7 @@
         ],
         "projected_xi_with_captain": 68.387,
         "gross_gain_vs_hold": 8.082,
-        "remaining_bank_proxy": 29
+        "remaining_bank_proxy": 27
       },
       {
         "transfers": [
@@ -297,7 +278,7 @@
         ],
         "projected_xi_with_captain": 68.341,
         "gross_gain_vs_hold": 8.036,
-        "remaining_bank_proxy": 5
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -316,7 +297,7 @@
         ],
         "projected_xi_with_captain": 68.217,
         "gross_gain_vs_hold": 7.912,
-        "remaining_bank_proxy": 4
+        "remaining_bank_proxy": 3
       },
       {
         "transfers": [
@@ -335,7 +316,26 @@
         ],
         "projected_xi_with_captain": 68.086,
         "gross_gain_vs_hold": 7.781,
-        "remaining_bank_proxy": 8
+        "remaining_bank_proxy": 7
+      },
+      {
+        "transfers": [
+          {
+            "out": 427,
+            "out_name": "Mbeumo",
+            "in": 366,
+            "in_name": "Wirtz"
+          },
+          {
+            "out": 379,
+            "out_name": "Isak",
+            "in": 249,
+            "in_name": "Barry"
+          }
+        ],
+        "projected_xi_with_captain": 68.068,
+        "gross_gain_vs_hold": 7.763,
+        "remaining_bank_proxy": 38
       }
     ]
   },
