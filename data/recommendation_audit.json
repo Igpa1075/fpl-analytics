@@ -1,5 +1,5 @@
 {
-  "target_gw": 14,
+  "target_gw": 15,
   "passed": true,
   "error_count": 0,
   "errors": [],
@@ -23,7 +23,7 @@
     },
     "contextual_forecast_used": true,
     "elite_and_control_cohorts_used_for_points": false,
-    "starting_xi_expected_points": 60.305,
+    "starting_xi_expected_points": 60.742,
     "transfer_scenarios": 21,
     "multiweek_scenarios": 21
   }
