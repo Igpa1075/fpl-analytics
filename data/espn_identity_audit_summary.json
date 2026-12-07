@@ -1,9 +1,9 @@
 {
   "v3_rows": 1100,
   "v4_rows": 1100,
-  "v3_matched": 934,
-  "v4_matched": 1063,
-  "new_v4_unique_identities": 37,
+  "v3_matched": 933,
+  "v4_matched": 1064,
+  "new_v4_unique_identities": 36,
   "unresolved_unique_identities": 10,
   "internal_issues": [],
   "note": "Internal consistency only. Independent match lineup verification pending."

@@ -1,29 +1,29 @@
 {
   "status": "advisory_only_not_price_verified",
-  "target_gw": 14,
-  "source_squad_gw": 13,
+  "target_gw": 15,
+  "source_squad_gw": 14,
   "model_version": "forward-risk-0.5",
   "provisional_result_gameweeks": [],
   "best_expected_lineups": [
     {
       "formation": "3-4-3",
-      "score": 47.11,
+      "score": 46.56,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
+        "Calafiori",
         "Tavernier",
-        "Mbeumo",
+        "Barnes",
         "Rudoni",
         "Dewsbury-Hall",
+        "Haaland",
         "Isak",
-        "N.Jackson",
-        "Haaland"
+        "N.Jackson"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Calafiori",
+        "Konsa",
         "Neto",
         "Ouattara"
       ],
@@ -34,19 +34,19 @@
     },
     {
       "formation": "4-3-3",
-      "score": 46.81,
+      "score": 46.4,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
         "Calafiori",
+        "Konsa",
         "Tavernier",
-        "Mbeumo",
+        "Barnes",
         "Rudoni",
+        "Haaland",
         "Isak",
-        "N.Jackson",
-        "Haaland"
+        "N.Jackson"
       ],
       "bench_gk": "Leno",
       "bench_order": [
@@ -62,23 +62,23 @@
     },
     {
       "formation": "4-4-2",
-      "score": 45.85,
+      "score": 45.81,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
         "Calafiori",
+        "Konsa",
         "Tavernier",
-        "Mbeumo",
+        "Barnes",
         "Rudoni",
         "Dewsbury-Hall",
-        "Isak",
-        "N.Jackson"
+        "Haaland",
+        "Isak"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Haaland",
+        "N.Jackson",
         "Neto",
         "Ouattara"
       ],
@@ -90,24 +90,24 @@
     },
     {
       "formation": "3-5-2",
-      "score": 45.81,
+      "score": 45.7,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
+        "Calafiori",
         "Tavernier",
-        "Mbeumo",
+        "Barnes",
         "Rudoni",
         "Dewsbury-Hall",
         "Neto",
-        "Isak",
-        "N.Jackson"
+        "Haaland",
+        "Isak"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Haaland",
-        "Calafiori",
+        "N.Jackson",
+        "Konsa",
         "Ouattara"
       ],
       "injury_flags": [],
@@ -116,24 +116,24 @@
       }
     },
     {
-      "formation": "5-2-3",
-      "score": 45.23,
+      "formation": "5-3-2",
+      "score": 45.06,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
         "Calafiori",
+        "Konsa",
         "Ouattara",
         "Tavernier",
-        "Mbeumo",
-        "Isak",
-        "N.Jackson",
-        "Haaland"
+        "Barnes",
+        "Rudoni",
+        "Haaland",
+        "Isak"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Rudoni",
+        "N.Jackson",
         "Dewsbury-Hall",
         "Neto"
       ],
@@ -144,24 +144,24 @@
       }
     },
     {
-      "formation": "5-3-2",
-      "score": 44.82,
+      "formation": "5-2-3",
+      "score": 44.97,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
         "Calafiori",
+        "Konsa",
         "Ouattara",
         "Tavernier",
-        "Mbeumo",
-        "Rudoni",
+        "Barnes",
+        "Haaland",
         "Isak",
         "N.Jackson"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Haaland",
+        "Rudoni",
         "Dewsbury-Hall",
         "Neto"
       ],
@@ -173,24 +173,24 @@
     },
     {
       "formation": "4-5-1",
-      "score": 44.53,
+      "score": 44.36,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
         "Calafiori",
+        "Konsa",
         "Tavernier",
-        "Mbeumo",
+        "Barnes",
         "Rudoni",
         "Dewsbury-Hall",
         "Neto",
-        "Isak"
+        "Haaland"
       ],
       "bench_gk": "Leno",
       "bench_order": [
+        "Isak",
         "N.Jackson",
-        "Haaland",
         "Ouattara"
       ],
       "injury_flags": [],
@@ -201,24 +201,24 @@
     },
     {
       "formation": "5-4-1",
-      "score": 43.84,
+      "score": 43.88,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
-        "Konsa",
         "Calafiori",
+        "Konsa",
         "Ouattara",
         "Tavernier",
-        "Mbeumo",
+        "Barnes",
         "Rudoni",
         "Dewsbury-Hall",
-        "Isak"
+        "Haaland"
       ],
       "bench_gk": "Leno",
       "bench_order": [
+        "Isak",
         "N.Jackson",
-        "Haaland",
         "Neto"
       ],
       "injury_flags": [],
@@ -231,24 +231,24 @@
   "best_conservative_lineups": [
     {
       "formation": "3-4-3",
-      "score": 32.11,
+      "score": 31.96,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
         "Konsa",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Tavernier",
         "Dewsbury-Hall",
+        "Haaland",
         "Isak",
-        "N.Jackson",
-        "Haaland"
+        "N.Jackson"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Neto",
         "Calafiori",
+        "Neto",
         "Ouattara"
       ],
       "injury_flags": [],
@@ -258,19 +258,19 @@
     },
     {
       "formation": "4-3-3",
-      "score": 31.6,
+      "score": 31.58,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
         "Konsa",
         "Calafiori",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Tavernier",
+        "Haaland",
         "Isak",
-        "N.Jackson",
-        "Haaland"
+        "N.Jackson"
       ],
       "bench_gk": "Leno",
       "bench_order": [
@@ -286,23 +286,23 @@
     },
     {
       "formation": "3-5-2",
-      "score": 30.85,
+      "score": 31.22,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
         "Konsa",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Tavernier",
         "Dewsbury-Hall",
         "Neto",
-        "Isak",
-        "N.Jackson"
+        "Haaland",
+        "Isak"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Haaland",
+        "N.Jackson",
         "Calafiori",
         "Ouattara"
       ],
@@ -313,23 +313,23 @@
     },
     {
       "formation": "4-4-2",
-      "score": 30.77,
+      "score": 31.22,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
         "Konsa",
         "Calafiori",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Tavernier",
         "Dewsbury-Hall",
-        "Isak",
-        "N.Jackson"
+        "Haaland",
+        "Isak"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Haaland",
+        "N.Jackson",
         "Neto",
         "Ouattara"
       ],
@@ -340,8 +340,8 @@
       }
     },
     {
-      "formation": "5-2-3",
-      "score": 30.37,
+      "formation": "5-3-2",
+      "score": 30.44,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -349,15 +349,15 @@
         "Konsa",
         "Calafiori",
         "Ouattara",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Isak",
-        "N.Jackson",
-        "Haaland"
+        "Tavernier",
+        "Haaland",
+        "Isak"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Mbeumo",
+        "N.Jackson",
         "Dewsbury-Hall",
         "Neto"
       ],
@@ -368,8 +368,8 @@
       }
     },
     {
-      "formation": "5-3-2",
-      "score": 29.76,
+      "formation": "5-2-3",
+      "score": 30.28,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -377,15 +377,15 @@
         "Konsa",
         "Calafiori",
         "Ouattara",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Haaland",
         "Isak",
         "N.Jackson"
       ],
       "bench_gk": "Leno",
       "bench_order": [
-        "Haaland",
+        "Tavernier",
         "Dewsbury-Hall",
         "Neto"
       ],
@@ -397,24 +397,24 @@
     },
     {
       "formation": "4-5-1",
-      "score": 29.49,
+      "score": 29.83,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
         "Van Hecke",
         "Konsa",
         "Calafiori",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Tavernier",
         "Dewsbury-Hall",
         "Neto",
-        "Isak"
+        "Haaland"
       ],
       "bench_gk": "Leno",
       "bench_order": [
+        "Isak",
         "N.Jackson",
-        "Haaland",
         "Ouattara"
       ],
       "injury_flags": [],
@@ -425,7 +425,7 @@
     },
     {
       "formation": "5-4-1",
-      "score": 28.91,
+      "score": 29.43,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -433,16 +433,16 @@
         "Konsa",
         "Calafiori",
         "Ouattara",
-        "Tavernier",
+        "Barnes",
         "Rudoni",
-        "Mbeumo",
+        "Tavernier",
         "Dewsbury-Hall",
-        "Isak"
+        "Haaland"
       ],
       "bench_gk": "Leno",
       "bench_order": [
+        "Isak",
         "N.Jackson",
-        "Haaland",
         "Neto"
       ],
       "injury_flags": [],
@@ -454,53 +454,45 @@
   ],
   "captain_candidates": [
     {
-      "name": "Isak",
-      "model_xpts": 5.28,
-      "conservative": 3.86
-    },
-    {
       "name": "De Cuyper",
-      "model_xpts": 5.0,
-      "conservative": 3.62
-    },
-    {
-      "name": "Tavernier",
-      "model_xpts": 4.96,
-      "conservative": 3.44
-    },
-    {
-      "name": "N.Jackson",
-      "model_xpts": 4.52,
-      "conservative": 3.2
+      "model_xpts": 5.43,
+      "conservative": 3.99
     },
     {
       "name": "Haaland",
-      "model_xpts": 4.5,
-      "conservative": 3.18
+      "model_xpts": 5.32,
+      "conservative": 3.91
+    },
+    {
+      "name": "Isak",
+      "model_xpts": 4.66,
+      "conservative": 3.32
+    },
+    {
+      "name": "Tavernier",
+      "model_xpts": 4.25,
+      "conservative": 2.83
+    },
+    {
+      "name": "Barnes",
+      "model_xpts": 4.24,
+      "conservative": 2.96
     }
   ],
   "hypothetical_transfers": [
     {
-      "out": "Neto",
-      "in": "Wirtz",
-      "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.83,
-      "candidate_buy_price_check_required": true,
-      "sale_price_unknown": true
-    },
-    {
       "out": "Dewsbury-Hall",
       "in": "Wirtz",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.83,
+      "next_gw_xi_gain": 0.54,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
     {
-      "out": "Rudoni",
+      "out": "Neto",
       "in": "Wirtz",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.28,
+      "next_gw_xi_gain": 0.54,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
@@ -508,7 +500,7 @@
       "out": "Konsa",
       "in": "Araujo",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.24,
+      "next_gw_xi_gain": 0.03,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
@@ -516,7 +508,7 @@
       "out": "Calafiori",
       "in": "Araujo",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.24,
+      "next_gw_xi_gain": 0.03,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
@@ -524,20 +516,12 @@
       "out": "Ouattara",
       "in": "Araujo",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.24,
+      "next_gw_xi_gain": 0.03,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
     {
-      "out": "Mbeumo",
-      "in": "Wirtz",
-      "new_formation": "3-4-3",
-      "next_gw_xi_gain": 0.09,
-      "candidate_buy_price_check_required": true,
-      "sale_price_unknown": true
-    },
-    {
-      "out": "Calafiori",
+      "out": "Konsa",
       "in": "Kerkez",
       "new_formation": "3-4-3",
       "next_gw_xi_gain": 0.0,
@@ -553,7 +537,7 @@
       "sale_price_unknown": true
     },
     {
-      "out": "Konsa",
+      "out": "Calafiori",
       "in": "Kerkez",
       "new_formation": "3-4-3",
       "next_gw_xi_gain": -0.03,
@@ -561,26 +545,18 @@
       "sale_price_unknown": true
     },
     {
-      "out": "Haaland",
-      "in": "Evanilson",
+      "out": "Rudoni",
+      "in": "Wirtz",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.41,
+      "next_gw_xi_gain": -0.14,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
     {
-      "out": "N.Jackson",
-      "in": "Evanilson",
+      "out": "Barnes",
+      "in": "Wirtz",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.43,
-      "candidate_buy_price_check_required": true,
-      "sale_price_unknown": true
-    },
-    {
-      "out": "Van Hecke",
-      "in": "Araujo",
-      "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.55,
+      "next_gw_xi_gain": -0.22,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
@@ -588,7 +564,15 @@
       "out": "Tavernier",
       "in": "Wirtz",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.59,
+      "next_gw_xi_gain": -0.23,
+      "candidate_buy_price_check_required": true,
+      "sale_price_unknown": true
+    },
+    {
+      "out": "Van Hecke",
+      "in": "Araujo",
+      "new_formation": "3-4-3",
+      "next_gw_xi_gain": -0.37,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
@@ -596,7 +580,23 @@
       "out": "Van Hecke",
       "in": "Kerkez",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.82,
+      "next_gw_xi_gain": -0.43,
+      "candidate_buy_price_check_required": true,
+      "sale_price_unknown": true
+    },
+    {
+      "out": "N.Jackson",
+      "in": "Evanilson",
+      "new_formation": "3-4-3",
+      "next_gw_xi_gain": -0.44,
+      "candidate_buy_price_check_required": true,
+      "sale_price_unknown": true
+    },
+    {
+      "out": "Isak",
+      "in": "Evanilson",
+      "new_formation": "3-4-3",
+      "next_gw_xi_gain": -1.03,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     }

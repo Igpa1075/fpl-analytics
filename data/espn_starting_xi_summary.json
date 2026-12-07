@@ -1,8 +1,8 @@
 {
   "total_espn_starter_rows": 1100,
   "decision_counts": {
-    "PARTICIPATION_CONFIRMED": 1063,
-    "REVIEW": 37
+    "PARTICIPATION_CONFIRMED": 1064,
+    "REVIEW": 36
   },
   "note": "FPL minutes confirm participation only. ESPN starter designation is not independently verified by this audit."
 }

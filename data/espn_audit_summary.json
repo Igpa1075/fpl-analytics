@@ -2,7 +2,7 @@
   "source_rows": 1100,
   "matched_rows": 823,
   "unique_matches": 50,
-  "unique_espn_players": 324,
+  "unique_espn_players": 323,
   "issue_counts": {},
   "categories": {},
   "note": "This audit checks internal consistency only. It does not independently verify ESPN lineups against official match reports or historical club registrations."

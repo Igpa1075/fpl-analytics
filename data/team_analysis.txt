@@ -1,40 +1,40 @@
-FPL team review | Chubais | last completed GW 13
-Bank at GW13 deadline: £0.2m
+FPL team review | Chubais | last completed GW 14
+Bank at GW14 deadline: £1.6m
 WARNING: picks are from the last completed GW, not confirmed live next-GW transfers.
 Score is a simple heuristic, NOT a calibrated points prediction.
 
 Slot Player                 Club  Pos     £m  Form   PPG  Score Status
 ---------------------------------------------------------------------------------
-   1 Verbruggen             BHA   GKP    4.8   5.0   5.5   5.15 a
-   2 De Cuyper              BHA   DEF    5.6   3.5   6.4   4.37 a
-   3 Van Hecke              TOT   DEF    5.3   4.2   5.4   4.56 a
-   4 Konsa                  ARS   DEF    4.8   2.5   5.4   3.37 a
-   5 Mbeumo                 MUN   MID    7.7   2.0   4.0   2.60 a
-   6 Rudoni                 COV   MID    5.0   6.0   4.7   5.61 a
-   7 Tavernier (VC)         BOU   MID    7.0   5.5   5.9   5.62 a
-   8 Neto                   CHE   MID    6.5   3.8   4.2   3.92 a
-   9 Haaland                MCI   FWD   15.7   5.2   6.8   5.68 a
-  10 N.Jackson              AVL   FWD    7.2   4.2   5.0   4.44 a
-  11 Isak (C)               LIV   FWD    9.5   4.2   5.8   4.68 a
-  12 Leno                   FUL   GKP    4.5   2.0   3.4   2.42 a
-  13 Dewsbury-Hall          EVE   MID    6.7   4.5   4.5   4.50 a
-  14 Calafiori              ARS   DEF    5.7   1.8   4.8   2.70 a
-  15 Ouattara               IPS   DEF    4.0   2.2   2.6   2.32 a
+   1 Verbruggen             BHA   GKP    4.8   5.8   5.7   5.77 a
+   2 De Cuyper              BHA   DEF    5.7   4.0   6.4   4.72 a
+   3 Van Hecke              TOT   DEF    5.3   3.8   5.1   4.19 a
+   4 Konsa                  ARS   DEF    4.8   1.2   5.2   2.40 a
+   5 Barnes                 NEW   MID    6.4   8.2   5.5   7.39 a
+   6 Rudoni                 COV   MID    5.1   7.5   4.9   6.72 a
+   7 Tavernier (C)          BOU   MID    7.0   4.8   5.6   5.04 a
+   8 Dewsbury-Hall          EVE   MID    6.7   4.8   4.9   4.83 a
+   9 Haaland (VC)           MCI   FWD   15.8   5.4   6.8   5.82 a
+  10 N.Jackson              AVL   FWD    7.1   3.6   4.7   3.93 a
+  11 Isak                   LIV   FWD    9.4   3.8   5.5   4.31 a
+  12 Leno                   FUL   GKP    4.5   1.8   3.3   2.25 a
+  13 Calafiori              ARS   DEF    5.7   0.8   4.6   1.94 a
+  14 Neto                   CHE   MID    6.5   4.4   4.4   4.40 a
+  15 Ouattara               IPS   DEF    4.0   2.0   2.5   2.15 a
 
 Suggested XI based on the heuristic (review injury/news before deadline):
-Formation: 3-4-3
-  GKP Verbruggen             BHA  score 5.15
-  DEF Van Hecke              TOT  score 4.56
-  DEF De Cuyper              BHA  score 4.37
-  DEF Konsa                  ARS  score 3.37
-  MID Tavernier              BOU  score 5.62
-  MID Rudoni                 COV  score 5.61
-  MID Dewsbury-Hall          EVE  score 4.50
-  MID Neto                   CHE  score 3.92
-  FWD Haaland                MCI  score 5.68
-  FWD Isak                   LIV  score 4.68
-  FWD N.Jackson              AVL  score 4.44
-Heuristic captain candidate: Haaland (verify minutes and fixture)
-Bench: Mbeumo, Leno, Calafiori, Ouattara
+Formation: 3-5-2
+  GKP Verbruggen             BHA  score 5.77
+  DEF De Cuyper              BHA  score 4.72
+  DEF Van Hecke              TOT  score 4.19
+  DEF Konsa                  ARS  score 2.40
+  MID Barnes                 NEW  score 7.39
+  MID Rudoni                 COV  score 6.72
+  MID Tavernier              BOU  score 5.04
+  MID Dewsbury-Hall          EVE  score 4.83
+  MID Neto                   CHE  score 4.40
+  FWD Haaland                MCI  score 5.82
+  FWD Isak                   LIV  score 4.31
+Heuristic captain candidate: Barnes (verify minutes and fixture)
+Bench: N.Jackson, Leno, Calafiori, Ouattara
 
 Transfer recommendations require live squad, free transfers, selling prices, and current fixtures.
