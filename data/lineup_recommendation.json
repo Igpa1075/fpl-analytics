@@ -1,10 +1,10 @@
 {
   "target_gw": 15,
-  "forecast_captured_at_utc": "2026-12-06T04:27:58.293271+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-06.json",
+  "forecast_captured_at_utc": "2026-12-07T13:56:10.829959+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-07.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 14,
-  "expected_xi_points_with_captain": 60.742,
+  "expected_xi_points_with_captain": 62.62,
   "formation": {
     "defenders": 3,
     "midfielders": 4,
@@ -81,8 +81,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.644,
-      "baseline_expected_points": 4.644,
+      "expected_points": 4.736,
+      "baseline_expected_points": 4.736,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -107,8 +107,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 3.424,
-      "baseline_expected_points": 3.53,
+      "expected_points": 3.657,
+      "baseline_expected_points": 3.77,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -133,8 +133,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 6.739,
-      "baseline_expected_points": 6.739,
+      "expected_points": 6.831,
+      "baseline_expected_points": 6.831,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -159,8 +159,34 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 5.725,
-      "baseline_expected_points": 5.725,
+      "expected_points": 6.33,
+      "baseline_expected_points": 6.33,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 236,
+      "name": "Dewsbury-Hall",
+      "team_id": 9,
+      "position_id": 3,
+      "price_tenths_million": 67,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 5,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 4.457,
+      "baseline_expected_points": 4.457,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -198,41 +224,11 @@
       ]
     },
     {
-      "player_id": 156,
-      "name": "Neto",
-      "team_id": 6,
-      "position_id": 3,
-      "price_tenths_million": 65,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 15,
-          "home": false,
-          "difficulty": 5
-        }
-      ],
-      "expected_points": 3.693,
-      "baseline_expected_points": 3.696,
-      "context_factor": 0.9991,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 4,
-          "matches": 5,
-          "factor": 0.97
-        },
-        {
-          "kind": "forward_midfielder_slot_proxy",
-          "factor": 1.03
-        }
-      ]
-    },
-    {
       "player_id": 411,
       "name": "Haaland",
       "team_id": 15,
       "position_id": 4,
-      "price_tenths_million": 157,
+      "price_tenths_million": 158,
       "availability": 1.0,
       "fixtures": [
         {
@@ -258,7 +254,7 @@
       "name": "Isak",
       "team_id": 14,
       "position_id": 4,
-      "price_tenths_million": 95,
+      "price_tenths_million": 94,
       "availability": 1.0,
       "fixtures": [
         {
@@ -284,7 +280,7 @@
       "name": "N.Jackson",
       "team_id": 2,
       "position_id": 4,
-      "price_tenths_million": 72,
+      "price_tenths_million": 71,
       "availability": 1.0,
       "fixtures": [
         {
@@ -320,8 +316,8 @@
         "difficulty": 2
       }
     ],
-    "expected_points": 6.739,
-    "baseline_expected_points": 6.739,
+    "expected_points": 6.831,
+    "baseline_expected_points": 6.831,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -333,21 +329,21 @@
     ]
   },
   "vice_captain": {
-    "player_id": 109,
-    "name": "Verbruggen",
-    "team_id": 5,
-    "position_id": 1,
-    "price_tenths_million": 48,
+    "player_id": 183,
+    "name": "Rudoni",
+    "team_id": 7,
+    "position_id": 3,
+    "price_tenths_million": 51,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 9,
+        "opponent": 2,
         "home": true,
         "difficulty": 3
       }
     ],
-    "expected_points": 5.755,
-    "baseline_expected_points": 5.755,
+    "expected_points": 6.33,
+    "baseline_expected_points": 6.33,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -373,8 +369,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.41,
-      "baseline_expected_points": 2.41,
+      "expected_points": 2.585,
+      "baseline_expected_points": 2.585,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -388,28 +384,32 @@
   ],
   "bench_outfield_order": [
     {
-      "player_id": 236,
-      "name": "Dewsbury-Hall",
-      "team_id": 9,
+      "player_id": 156,
+      "name": "Neto",
+      "team_id": 6,
       "position_id": 3,
-      "price_tenths_million": 67,
+      "price_tenths_million": 65,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 5,
+          "opponent": 15,
           "home": false,
-          "difficulty": 4
+          "difficulty": 5
         }
       ],
-      "expected_points": 3.685,
-      "baseline_expected_points": 3.685,
-      "context_factor": 1.0,
+      "expected_points": 3.693,
+      "baseline_expected_points": 3.696,
+      "context_factor": 0.9991,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 5,
+          "starts": 4,
           "matches": 5,
-          "factor": 1.0
+          "factor": 0.97
+        },
+        {
+          "kind": "forward_midfielder_slot_proxy",
+          "factor": 1.03
         }
       ]
     },
@@ -427,8 +427,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.842,
-      "baseline_expected_points": 2.93,
+      "expected_points": 2.968,
+      "baseline_expected_points": 3.06,
       "context_factor": 0.97,
       "context_signals": [
         {
