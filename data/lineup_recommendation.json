@@ -1,10 +1,10 @@
 {
   "target_gw": 15,
-  "forecast_captured_at_utc": "2026-12-07T13:56:10.829959+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-07.json",
+  "forecast_captured_at_utc": "2026-12-08T14:43:22.119825+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-08.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 14,
-  "expected_xi_points_with_captain": 62.62,
+  "expected_xi_points_with_captain": 63.046,
   "formation": {
     "defenders": 3,
     "midfielders": 4,
@@ -51,8 +51,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 5.283,
-      "baseline_expected_points": 5.08,
+      "expected_points": 4.997,
+      "baseline_expected_points": 4.805,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -107,8 +107,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 3.657,
-      "baseline_expected_points": 3.77,
+      "expected_points": 2.91,
+      "baseline_expected_points": 3.0,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -133,8 +133,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 6.831,
-      "baseline_expected_points": 6.831,
+      "expected_points": 7.544,
+      "baseline_expected_points": 7.544,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -211,8 +211,8 @@
           "difficulty": 5
         }
       ],
-      "expected_points": 4.204,
-      "baseline_expected_points": 4.334,
+      "expected_points": 4.383,
+      "baseline_expected_points": 4.519,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -237,34 +237,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 5.548,
-      "baseline_expected_points": 5.548,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 379,
-      "name": "Isak",
-      "team_id": 14,
-      "position_id": 4,
-      "price_tenths_million": 94,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 13,
-          "home": true,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 4.565,
-      "baseline_expected_points": 4.565,
+      "expected_points": 5.952,
+      "baseline_expected_points": 5.952,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -300,6 +274,32 @@
           "factor": 1.0
         }
       ]
+    },
+    {
+      "player_id": 379,
+      "name": "Isak",
+      "team_id": 14,
+      "position_id": 4,
+      "price_tenths_million": 94,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 13,
+          "home": true,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 4.015,
+      "baseline_expected_points": 4.015,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
     }
   ],
   "captain": {
@@ -316,8 +316,8 @@
         "difficulty": 2
       }
     ],
-    "expected_points": 6.831,
-    "baseline_expected_points": 6.831,
+    "expected_points": 7.544,
+    "baseline_expected_points": 7.544,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -369,8 +369,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.585,
-      "baseline_expected_points": 2.585,
+      "expected_points": 2.475,
+      "baseline_expected_points": 2.475,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -397,19 +397,15 @@
           "difficulty": 5
         }
       ],
-      "expected_points": 3.693,
-      "baseline_expected_points": 3.696,
-      "context_factor": 0.9991,
+      "expected_points": 3.944,
+      "baseline_expected_points": 4.066,
+      "context_factor": 0.97,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
           "starts": 4,
           "matches": 5,
           "factor": 0.97
-        },
-        {
-          "kind": "forward_midfielder_slot_proxy",
-          "factor": 1.03
         }
       ]
     },
@@ -427,8 +423,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.968,
-      "baseline_expected_points": 3.06,
+      "expected_points": 2.435,
+      "baseline_expected_points": 2.51,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -453,8 +449,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.224,
-      "baseline_expected_points": 2.224,
+      "expected_points": 1.95,
+      "baseline_expected_points": 1.95,
       "context_factor": 1.0,
       "context_signals": [
         {
