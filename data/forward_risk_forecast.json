@@ -1,7 +1,7 @@
 {
   "status": "exploratory_unvalidated_forward_risk_model",
   "gw": 15,
-  "created_at_utc": "2026-12-07T15:11:38.963196+00:00",
+  "created_at_utc": "2026-12-08T15:28:11.292898+00:00",
   "model_version": "forward-risk-0.5",
   "provisional_pre_gw_results": 0,
   "provisional_result_gameweeks": [],
@@ -13293,8 +13293,8 @@
         "review_required": true
       },
       "trend_label": "upturn",
-      "status": "i",
-      "news": "Hip injury - Unknown return date"
+      "status": "d",
+      "news": "Hip injury - 75% chance of playing"
     },
     {
       "id": 164,

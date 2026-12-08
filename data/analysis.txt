@@ -3,23 +3,23 @@ Score is a ranking heuristic, NOT a predicted points value.
 
 Player                   Team  Pos     £m   Form    PPG   FDR   Score
 ------------------------------------------------------------------------
-Wirtz                    LIV   MID    8.0    9.2    5.6   2.7    7.65
+Wirtz                    LIV   MID    8.0    8.2    5.6   2.7    7.02
 Barnes                   NEW   MID    6.4    8.2    5.5   3.3    6.65
 Calvert-Lewin            LEE   FWD    6.3    7.8    5.0   3.0    6.41
+Haaland                  MCI   FWD   15.8    6.2    6.8   3.0    6.03
 McBurnie                 HUL   FWD    5.6    7.8    5.3   4.0    6.02
 Rudoni                   COV   MID    5.1    7.5    4.9   3.7    5.89
+O.Dango                  BRE   MID    6.2    7.2    3.9   2.7    5.82
+Hill                     BOU   DEF    5.8    6.8    4.9   3.3    5.62
+Gibbs-White              NFO   MID    8.0    6.5    5.0   3.0    5.62
+Emegha                   CHE   FWD    4.9    6.5    5.4   3.3    5.61
 B.Fernandes              MUN   MID   11.6    6.6    5.2   3.3    5.60
 Verbruggen               BHA   GKP    4.8    5.8    5.7   2.7    5.55
-Haaland                  MCI   FWD   15.8    5.4    6.8   3.0    5.54
-Vuskovic                 BHA   DEF    5.4    5.4    6.1   2.7    5.44
-Gibbs-White              NFO   MID    7.9    6.2    5.0   3.0    5.43
-Roefs                    SUN   GKP    4.8    6.4    4.0   2.7    5.36
-Hill                     BOU   DEF    5.8    6.2    4.9   3.3    5.27
-Szoboszlai               LIV   MID    6.9    6.0    4.3   2.7    5.21
+Yeremy                   CRY   MID    5.5    6.8    4.2   3.3    5.40
+Ajer                     BRE   DEF    4.6    6.0    4.7   2.7    5.34
 Alysson                  AVL   MID    5.0    6.6    3.5   3.0    5.18
-Mukiele                  SUN   DEF    5.3    6.0    4.2   2.7    5.17
 Tzolakis                 HUL   GKP    4.7    6.2    5.3   4.0    5.12
+Lewis-Potter             BRE   MID    5.5    5.8    4.4   2.7    5.12
 Muniz                    FUL   FWD    5.3    6.8    3.3   3.3    5.11
-O.Dango                  BRE   MID    6.2    6.0    3.9   2.7    5.07
-Emegha                   CHE   FWD    4.9    5.4    5.4   3.3    4.95
-Hume                     SUN   DEF    4.1    5.8    3.8   2.7    4.91
+Szoboszlai               LIV   MID    6.9    5.8    4.3   2.7    5.08
+Roefs                    SUN   GKP    4.8    5.8    4.0   2.7    4.98

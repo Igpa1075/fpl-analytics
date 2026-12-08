@@ -6,20 +6,20 @@
     17
   ],
   "saved_bank_m": 1.6,
-  "baseline_3gw_proxy": 163.19,
+  "baseline_3gw_proxy": 163.81,
   "positive_candidates": 70,
   "outgoing_players_with_options": 11,
   "best_candidate": {
-    "out": "Neto",
-    "out_id": 156,
-    "out_team": "CHE",
+    "out": "Dewsbury-Hall",
+    "out_id": 236,
+    "out_team": "EVE",
     "in": "Wirtz",
     "in_id": 366,
     "in_team": "LIV",
     "position": "MID",
-    "out_market_price": 6.5,
+    "out_market_price": 6.7,
     "in_price": 8.0,
-    "gain_3gw_proxy": 7.33,
+    "gain_3gw_proxy": 5.28,
     "budget_status": "UNVERIFIED"
   },
   "limitations": [
