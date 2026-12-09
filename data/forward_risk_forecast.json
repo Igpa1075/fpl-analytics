@@ -1,7 +1,7 @@
 {
   "status": "exploratory_unvalidated_forward_risk_model",
   "gw": 15,
-  "created_at_utc": "2026-12-08T15:28:11.292898+00:00",
+  "created_at_utc": "2026-12-09T17:53:37.757105+00:00",
   "model_version": "forward-risk-0.5",
   "provisional_pre_gw_results": 0,
   "provisional_result_gameweeks": [],
@@ -121,26 +121,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 4.97,
-      "conservative_score": 3.59,
+      "expected_points_proxy": 5.04,
+      "conservative_score": 3.66,
       "availability_proxy": 0.9,
       "expected_minutes": 78.5,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -609,6 +602,54 @@
       "news": ""
     },
     {
+      "id": 427,
+      "name": "Mbeumo",
+      "club": "MUN",
+      "position": 3,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 4.43,
+      "conservative_score": 2.71,
+      "availability_proxy": 0.9,
+      "expected_minutes": 60.1,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 469,
       "name": "N.Williams",
       "club": "NFO",
@@ -745,61 +786,6 @@
         "review_required": true
       },
       "trend_label": "downturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 427,
-      "name": "Mbeumo",
-      "club": "MUN",
-      "position": 3,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 4.37,
-      "conservative_score": 2.65,
-      "availability_proxy": 0.9,
-      "expected_minutes": 60.1,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -2368,6 +2354,54 @@
       "news": ""
     },
     {
+      "id": 428,
+      "name": "Cunha",
+      "club": "MUN",
+      "position": 3,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 3.75,
+      "conservative_score": 2.11,
+      "availability_proxy": 0.89,
+      "expected_minutes": 60.6,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 448,
       "name": "Burn",
       "club": "NEW",
@@ -2578,61 +2612,6 @@
         "review_required": true
       },
       "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 428,
-      "name": "Cunha",
-      "club": "MUN",
-      "position": 3,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.71,
-      "conservative_score": 2.07,
-      "availability_proxy": 0.89,
-      "expected_minutes": 60.6,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -2983,6 +2962,54 @@
       "news": ""
     },
     {
+      "id": 415,
+      "name": "Dorgu",
+      "club": "MUN",
+      "position": 3,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 3.69,
+      "conservative_score": 2.02,
+      "availability_proxy": 0.88,
+      "expected_minutes": 52.5,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 129,
       "name": "Ayari",
       "club": "BHA",
@@ -3020,61 +3047,6 @@
         "review_required": true
       },
       "trend_label": "downturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 415,
-      "name": "Dorgu",
-      "club": "MUN",
-      "position": 3,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.64,
-      "conservative_score": 1.99,
-      "availability_proxy": 0.88,
-      "expected_minutes": 52.5,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -4014,26 +3986,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 2.85,
-      "conservative_score": 1.77,
+      "expected_points_proxy": 2.87,
+      "conservative_score": 1.78,
       "availability_proxy": 0.9,
       "expected_minutes": 72.3,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -5251,6 +5216,54 @@
       "news": ""
     },
     {
+      "id": 440,
+      "name": "Zirkzee",
+      "club": "MUN",
+      "position": 4,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 3.06,
+      "conservative_score": 1.48,
+      "availability_proxy": 0.87,
+      "expected_minutes": 50.1,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 173,
       "name": "Thomas",
       "club": "COV",
@@ -5344,61 +5357,6 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 440,
-      "name": "Zirkzee",
-      "club": "MUN",
-      "position": 4,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.03,
-      "conservative_score": 1.45,
-      "availability_proxy": 0.87,
-      "expected_minutes": 50.1,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -5817,6 +5775,54 @@
       "news": ""
     },
     {
+      "id": 430,
+      "name": "Mount",
+      "club": "MUN",
+      "position": 3,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 3.1,
+      "conservative_score": 1.39,
+      "availability_proxy": 0.78,
+      "expected_minutes": 47.5,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 642,
       "name": "Thomas",
       "club": "HUL",
@@ -6080,10 +6086,10 @@
       "news": ""
     },
     {
-      "id": 430,
-      "name": "Mount",
+      "id": 417,
+      "name": "Dalot",
       "club": "MUN",
-      "position": 3,
+      "position": 2,
       "opponents": [
         "CRY"
       ],
@@ -6092,26 +6098,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 3.07,
+      "expected_points_proxy": 2.53,
       "conservative_score": 1.36,
-      "availability_proxy": 0.78,
-      "expected_minutes": 47.5,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.6,
+      "availability_proxy": 0.9,
+      "expected_minutes": 68.2,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -6205,61 +6204,6 @@
         "review_required": true
       },
       "trend_label": "downturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 417,
-      "name": "Dalot",
-      "club": "MUN",
-      "position": 2,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.52,
-      "conservative_score": 1.35,
-      "availability_proxy": 0.9,
-      "expected_minutes": 68.2,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -7079,6 +7023,54 @@
       "news": ""
     },
     {
+      "id": 431,
+      "name": "Amad",
+      "club": "MUN",
+      "position": 3,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.67,
+      "conservative_score": 1.23,
+      "availability_proxy": 0.73,
+      "expected_minutes": 48.6,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 77,
       "name": "Adli",
       "club": "BOU",
@@ -7182,61 +7174,6 @@
         "review_required": false
       },
       "trend_label": "downturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 431,
-      "name": "Amad",
-      "club": "MUN",
-      "position": 3,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.64,
-      "conservative_score": 1.2,
-      "availability_proxy": 0.73,
-      "expected_minutes": 48.6,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -7367,19 +7304,12 @@
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -7669,6 +7599,54 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 418,
+      "name": "Maguire",
+      "club": "MUN",
+      "position": 2,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.36,
+      "conservative_score": 1.11,
+      "availability_proxy": 0.82,
+      "expected_minutes": 62.7,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -8771,6 +8749,54 @@
       "news": ""
     },
     {
+      "id": 416,
+      "name": "De Ligt",
+      "club": "MUN",
+      "position": 2,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.01,
+      "conservative_score": 0.79,
+      "availability_proxy": 0.71,
+      "expected_minutes": 60.4,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 289,
       "name": "Crooks",
       "club": "HUL",
@@ -8798,61 +8824,6 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 416,
-      "name": "De Ligt",
-      "club": "MUN",
-      "position": 2,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.0,
-      "conservative_score": 0.78,
-      "availability_proxy": 0.71,
-      "expected_minutes": 60.4,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -8989,6 +8960,54 @@
             "type": 2,
             "status": "d",
             "minutes": 1098.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 423,
+      "name": "Shaw",
+      "club": "MUN",
+      "position": 2,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.23,
+      "conservative_score": 0.74,
+      "availability_proxy": 0.74,
+      "expected_minutes": 52.8,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.4,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
           }
         ],
         "primary_gk_flag": false,
@@ -10007,26 +10026,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.9,
-      "conservative_score": 0.42,
+      "expected_points_proxy": 1.91,
+      "conservative_score": 0.43,
       "availability_proxy": 0.71,
       "expected_minutes": 45.4,
       "sixty_plus_minute_rate_proxy": 0.29,
       "cameo_rate": 0.4,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -10350,26 +10362,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.72,
+      "expected_points_proxy": 1.73,
       "conservative_score": 0.31,
       "availability_proxy": 0.73,
       "expected_minutes": 42.7,
       "sixty_plus_minute_rate_proxy": 0.29,
       "cameo_rate": 0.4,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -11063,26 +11068,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.55,
+      "expected_points_proxy": 1.56,
       "conservative_score": 0.17,
       "availability_proxy": 0.53,
       "expected_minutes": 46.0,
       "sixty_plus_minute_rate_proxy": 0.71,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -11526,61 +11524,6 @@
       "news": ""
     },
     {
-      "id": 418,
-      "name": "Maguire",
-      "club": "MUN",
-      "position": 2,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.59,
-      "conservative_score": 0.06,
-      "availability_proxy": 0.54,
-      "expected_minutes": 40.8,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
-      "status": "d",
-      "news": "Unspecified injury - 50% chance of playing"
-    },
-    {
       "id": 186,
       "name": "Mason-Clark",
       "club": "COV",
@@ -11627,25 +11570,18 @@
         "short_rest_rotation_watch": false
       },
       "expected_points_proxy": 1.6,
-      "conservative_score": 0.04,
+      "conservative_score": 0.05,
       "availability_proxy": 0.71,
       "expected_minutes": 41.5,
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.6,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -11871,8 +11807,8 @@
         "review_required": false
       },
       "trend_label": "upturn",
-      "status": "i",
-      "news": "Calf injury - Expected back 12 Dec"
+      "status": "d",
+      "news": "Calf injury - 50% chance of playing"
     },
     {
       "id": 552,
@@ -11927,19 +11863,12 @@
       "sixty_plus_minute_rate_proxy": 0.57,
       "cameo_rate": 0.4,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -11961,6 +11890,39 @@
       "trend_label": "upturn",
       "status": "i",
       "news": "Hamstring injury - Unknown return date"
+    },
+    {
+      "id": 33,
+      "name": "Mings",
+      "club": "AVL",
+      "position": 2,
+      "opponents": [
+        "COV"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 193.5,
+        "next_kickoff_gap_hours": 195.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.32,
+      "conservative_score": -0.06,
+      "availability_proxy": 0.5,
+      "expected_minutes": 44.1,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.119,
+      "defense_trend": 1.045,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
     },
     {
       "id": 266,
@@ -12210,6 +12172,54 @@
       "news": ""
     },
     {
+      "id": 419,
+      "name": "Martinez",
+      "club": "MUN",
+      "position": 2,
+      "opponents": [
+        "CRY"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 194.4,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.38,
+      "conservative_score": -0.18,
+      "availability_proxy": 0.48,
+      "expected_minutes": 37.5,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.069,
+      "defense_trend": 1.08,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 419,
+            "name": "Martinez",
+            "type": 2,
+            "status": "d",
+            "minutes": 791.0
+          },
+          {
+            "id": 420,
+            "name": "Yoro",
+            "type": 2,
+            "status": "i",
+            "minutes": 630.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing"
+    },
+    {
       "id": 195,
       "name": "Simms",
       "club": "COV",
@@ -12274,61 +12284,6 @@
       "trend_label": "upturn",
       "status": "a",
       "news": ""
-    },
-    {
-      "id": 419,
-      "name": "Martinez",
-      "club": "MUN",
-      "position": 2,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.37,
-      "conservative_score": -0.19,
-      "availability_proxy": 0.48,
-      "expected_minutes": 37.5,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing"
     },
     {
       "id": 634,
@@ -12502,61 +12457,6 @@
       "trend_label": "downturn",
       "status": "a",
       "news": ""
-    },
-    {
-      "id": 423,
-      "name": "Shaw",
-      "club": "MUN",
-      "position": 2,
-      "opponents": [
-        "CRY"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 194.4,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.48,
-      "conservative_score": -0.25,
-      "availability_proxy": 0.48,
-      "expected_minutes": 34.3,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.4,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.069,
-      "defense_trend": 1.08,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
-          {
-            "id": 419,
-            "name": "Martinez",
-            "type": 2,
-            "status": "d",
-            "minutes": 791.0
-          },
-          {
-            "id": 420,
-            "name": "Yoro",
-            "type": 2,
-            "status": "i",
-            "minutes": 630.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "upturn",
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing"
     },
     {
       "id": 568,
@@ -13254,26 +13154,19 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.16,
-      "conservative_score": -0.45,
+      "expected_points_proxy": 1.18,
+      "conservative_score": -0.44,
       "availability_proxy": 0.32,
       "expected_minutes": 28.2,
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",
@@ -13791,39 +13684,6 @@
       "news": "Hamstring injury - Unknown return date"
     },
     {
-      "id": 33,
-      "name": "Mings",
-      "club": "AVL",
-      "position": 2,
-      "opponents": [
-        "COV"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 193.5,
-        "next_kickoff_gap_hours": 195.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 0.9,
-      "conservative_score": -0.66,
-      "availability_proxy": 0.33,
-      "expected_minutes": 28.7,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.119,
-      "defense_trend": 1.045,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing"
-    },
-    {
       "id": 200,
       "name": "Lacroix",
       "club": "CHE",
@@ -14123,19 +13983,12 @@
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.069,
       "defense_trend": 1.08,
       "defensive_absence_flags": {
         "key_defensive_absences": [
-          {
-            "id": 418,
-            "name": "Maguire",
-            "type": 2,
-            "status": "d",
-            "minutes": 1089.0
-          },
           {
             "id": 419,
             "name": "Martinez",

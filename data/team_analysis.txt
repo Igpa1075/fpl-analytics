@@ -14,7 +14,7 @@ Slot Player                 Club  Pos     £m  Form   PPG  Score Status
    7 Tavernier (C)          BOU   MID    7.0   5.2   5.6   5.32 a
    8 Dewsbury-Hall          EVE   MID    6.7   4.8   4.9   4.83 a
    9 Haaland (VC)           MCI   FWD   15.8   6.2   6.8   6.38 a
-  10 N.Jackson              AVL   FWD    7.1   3.6   4.7   3.93 a
+  10 N.Jackson              AVL   FWD    7.1   1.8   4.7   2.67 a
   11 Isak                   LIV   FWD    9.4   2.8   5.5   3.61 a
   12 Leno                   FUL   GKP    4.5   1.8   3.3   2.25 a
   13 Calafiori              ARS   DEF    5.7   0.8   4.6   1.94 a
@@ -33,8 +33,8 @@ Formation: 3-5-2
   MID Neto                   CHE  score 4.96
   MID Dewsbury-Hall          EVE  score 4.83
   FWD Haaland                MCI  score 6.38
-  FWD N.Jackson              AVL  score 3.93
+  FWD Isak                   LIV  score 3.61
 Heuristic captain candidate: Barnes (verify minutes and fixture)
-Bench: Isak, Leno, Calafiori, Ouattara
+Bench: N.Jackson, Leno, Calafiori, Ouattara
 
 Transfer recommendations require live squad, free transfers, selling prices, and current fixtures.

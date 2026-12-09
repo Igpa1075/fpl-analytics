@@ -13,13 +13,13 @@ O.Dango                  BRE   MID    6.2    7.2    3.9   2.7    5.82
 Hill                     BOU   DEF    5.8    6.8    4.9   3.3    5.62
 Gibbs-White              NFO   MID    8.0    6.5    5.0   3.0    5.62
 Emegha                   CHE   FWD    4.9    6.5    5.4   3.3    5.61
-B.Fernandes              MUN   MID   11.6    6.6    5.2   3.3    5.60
 Verbruggen               BHA   GKP    4.8    5.8    5.7   2.7    5.55
 Yeremy                   CRY   MID    5.5    6.8    4.2   3.3    5.40
 Ajer                     BRE   DEF    4.6    6.0    4.7   2.7    5.34
-Alysson                  AVL   MID    5.0    6.6    3.5   3.0    5.18
+B.Fernandes              MUN   MID   11.6    5.8    5.2   3.3    5.12
 Tzolakis                 HUL   GKP    4.7    6.2    5.3   4.0    5.12
-Lewis-Potter             BRE   MID    5.5    5.8    4.4   2.7    5.12
+Lewis-Potter             BRE   MID    5.6    5.8    4.4   2.7    5.12
 Muniz                    FUL   FWD    5.3    6.8    3.3   3.3    5.11
 Szoboszlai               LIV   MID    6.9    5.8    4.3   2.7    5.08
 Roefs                    SUN   GKP    4.8    5.8    4.0   2.7    4.98
+Hume                     SUN   DEF    4.1    5.8    3.8   2.7    4.91
