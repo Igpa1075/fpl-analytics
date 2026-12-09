@@ -18,12 +18,12 @@
     "lineup_formation": {
       "1": 1,
       "2": 3,
-      "3": 4,
-      "4": 3
+      "3": 5,
+      "4": 2
     },
     "contextual_forecast_used": true,
     "elite_and_control_cohorts_used_for_points": false,
-    "starting_xi_expected_points": 63.046,
+    "starting_xi_expected_points": 62.567,
     "transfer_scenarios": 21,
     "multiweek_scenarios": 21
   }

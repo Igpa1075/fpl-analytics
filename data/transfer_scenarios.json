@@ -1,15 +1,15 @@
 {
   "target_gw": 15,
-  "forecast_source": "data/contextual_forecasts/2026-12-08.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-09.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 14,
   "bank_tenths_million_proxy": 16,
-  "baseline_expected_xi_with_captain": 63.046,
+  "baseline_expected_xi_with_captain": 62.567,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 63.046,
+        "projected_xi_with_captain": 62.567,
         "gross_gain_vs_hold": 0.0,
         "remaining_bank_proxy": 16
       }
@@ -24,8 +24,8 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 66.061,
-        "gross_gain_vs_hold": 3.015,
+        "projected_xi_with_captain": 65.653,
+        "gross_gain_vs_hold": 3.086,
         "remaining_bank_proxy": 1
       },
       {
@@ -37,7 +37,7 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 65.693,
+        "projected_xi_with_captain": 65.214,
         "gross_gain_vs_hold": 2.647,
         "remaining_bank_proxy": 6
       },
@@ -50,7 +50,7 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 65.619,
+        "projected_xi_with_captain": 65.14,
         "gross_gain_vs_hold": 2.573,
         "remaining_bank_proxy": 3
       },
@@ -63,7 +63,7 @@
             "in_name": "Ajer"
           }
         ],
-        "projected_xi_with_captain": 65.551,
+        "projected_xi_with_captain": 65.072,
         "gross_gain_vs_hold": 2.505,
         "remaining_bank_proxy": 27
       },
@@ -76,7 +76,7 @@
             "in_name": "Ajer"
           }
         ],
-        "projected_xi_with_captain": 65.551,
+        "projected_xi_with_captain": 65.072,
         "gross_gain_vs_hold": 2.505,
         "remaining_bank_proxy": 18
       },
@@ -89,7 +89,7 @@
             "in_name": "Ajer"
           }
         ],
-        "projected_xi_with_captain": 65.551,
+        "projected_xi_with_captain": 65.072,
         "gross_gain_vs_hold": 2.505,
         "remaining_bank_proxy": 10
       },
@@ -102,7 +102,7 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 65.232,
+        "projected_xi_with_captain": 64.753,
         "gross_gain_vs_hold": 2.186,
         "remaining_bank_proxy": 32
       },
@@ -115,7 +115,7 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 65.232,
+        "projected_xi_with_captain": 64.753,
         "gross_gain_vs_hold": 2.186,
         "remaining_bank_proxy": 23
       },
@@ -128,7 +128,7 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 65.232,
+        "projected_xi_with_captain": 64.753,
         "gross_gain_vs_hold": 2.186,
         "remaining_bank_proxy": 15
       },
@@ -141,7 +141,7 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 65.13,
+        "projected_xi_with_captain": 64.651,
         "gross_gain_vs_hold": 2.084,
         "remaining_bank_proxy": 15
       }
@@ -162,8 +162,8 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 68.566,
-        "gross_gain_vs_hold": 5.52,
+        "projected_xi_with_captain": 68.158,
+        "gross_gain_vs_hold": 5.591,
         "remaining_bank_proxy": 12
       },
       {
@@ -181,8 +181,8 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 68.566,
-        "gross_gain_vs_hold": 5.52,
+        "projected_xi_with_captain": 68.158,
+        "gross_gain_vs_hold": 5.591,
         "remaining_bank_proxy": 3
       },
       {
@@ -200,8 +200,8 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 68.247,
-        "gross_gain_vs_hold": 5.201,
+        "projected_xi_with_captain": 67.839,
+        "gross_gain_vs_hold": 5.272,
         "remaining_bank_proxy": 17
       },
       {
@@ -219,8 +219,8 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 68.247,
-        "gross_gain_vs_hold": 5.201,
+        "projected_xi_with_captain": 67.839,
+        "gross_gain_vs_hold": 5.272,
         "remaining_bank_proxy": 8
       },
       {
@@ -238,65 +238,8 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 68.247,
-        "gross_gain_vs_hold": 5.201,
-        "remaining_bank_proxy": 0
-      },
-      {
-        "transfers": [
-          {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 68.198,
-        "gross_gain_vs_hold": 5.152,
-        "remaining_bank_proxy": 17
-      },
-      {
-        "transfers": [
-          {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 87,
-            "in_name": "Ajer"
-          },
-          {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 68.198,
-        "gross_gain_vs_hold": 5.152,
-        "remaining_bank_proxy": 8
-      },
-      {
-        "transfers": [
-          {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 592,
-            "out_name": "Ouattara",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 68.198,
-        "gross_gain_vs_hold": 5.152,
+        "projected_xi_with_captain": 67.839,
+        "gross_gain_vs_hold": 5.272,
         "remaining_bank_proxy": 0
       },
       {
@@ -314,15 +257,15 @@
             "in_name": "Wirtz"
           }
         ],
-        "projected_xi_with_captain": 68.145,
-        "gross_gain_vs_hold": 5.099,
+        "projected_xi_with_captain": 67.737,
+        "gross_gain_vs_hold": 5.17,
         "remaining_bank_proxy": 0
       },
       {
         "transfers": [
           {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
+            "out": 68,
+            "out_name": "Tavernier",
             "in": 366,
             "in_name": "Wirtz"
           },
@@ -333,9 +276,66 @@
             "in_name": "Ajer"
           }
         ],
-        "projected_xi_with_captain": 68.124,
-        "gross_gain_vs_hold": 5.078,
-        "remaining_bank_proxy": 14
+        "projected_xi_with_captain": 67.719,
+        "gross_gain_vs_hold": 5.152,
+        "remaining_bank_proxy": 17
+      },
+      {
+        "transfers": [
+          {
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 87,
+            "in_name": "Ajer"
+          },
+          {
+            "out": 68,
+            "out_name": "Tavernier",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 67.719,
+        "gross_gain_vs_hold": 5.152,
+        "remaining_bank_proxy": 8
+      },
+      {
+        "transfers": [
+          {
+            "out": 68,
+            "out_name": "Tavernier",
+            "in": 366,
+            "in_name": "Wirtz"
+          },
+          {
+            "out": 592,
+            "out_name": "Ouattara",
+            "in": 87,
+            "in_name": "Ajer"
+          }
+        ],
+        "projected_xi_with_captain": 67.719,
+        "gross_gain_vs_hold": 5.152,
+        "remaining_bank_proxy": 0
+      },
+      {
+        "transfers": [
+          {
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          },
+          {
+            "out": 156,
+            "out_name": "Neto",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 67.655,
+        "gross_gain_vs_hold": 5.088,
+        "remaining_bank_proxy": 32
       }
     ]
   },

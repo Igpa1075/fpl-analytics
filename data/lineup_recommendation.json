@@ -1,14 +1,14 @@
 {
   "target_gw": 15,
-  "forecast_captured_at_utc": "2026-12-08T14:43:22.119825+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-08.json",
+  "forecast_captured_at_utc": "2026-12-09T17:06:58.415214+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-09.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 14,
-  "expected_xi_points_with_captain": 63.046,
+  "expected_xi_points_with_captain": 62.567,
   "formation": {
     "defenders": 3,
-    "midfielders": 4,
-    "forwards": 3
+    "midfielders": 5,
+    "forwards": 2
   },
   "starting_xi": [
     {
@@ -224,6 +224,32 @@
       ]
     },
     {
+      "player_id": 156,
+      "name": "Neto",
+      "team_id": 6,
+      "position_id": 3,
+      "price_tenths_million": 65,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 15,
+          "home": false,
+          "difficulty": 5
+        }
+      ],
+      "expected_points": 3.944,
+      "baseline_expected_points": 4.066,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
+    {
       "player_id": 411,
       "name": "Haaland",
       "team_id": 15,
@@ -239,32 +265,6 @@
       ],
       "expected_points": 5.952,
       "baseline_expected_points": 5.952,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 166,
-      "name": "N.Jackson",
-      "team_id": 2,
-      "position_id": 4,
-      "price_tenths_million": 71,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 7,
-          "home": false,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 4.423,
-      "baseline_expected_points": 4.423,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -384,28 +384,28 @@
   ],
   "bench_outfield_order": [
     {
-      "player_id": 156,
-      "name": "Neto",
-      "team_id": 6,
-      "position_id": 3,
-      "price_tenths_million": 65,
+      "player_id": 166,
+      "name": "N.Jackson",
+      "team_id": 2,
+      "position_id": 4,
+      "price_tenths_million": 71,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 15,
+          "opponent": 7,
           "home": false,
-          "difficulty": 5
+          "difficulty": 2
         }
       ],
-      "expected_points": 3.944,
-      "baseline_expected_points": 4.066,
-      "context_factor": 0.97,
+      "expected_points": 3.353,
+      "baseline_expected_points": 3.353,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.97
+          "factor": 1.0
         }
       ]
     },
