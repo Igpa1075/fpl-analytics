@@ -1,56 +1,13 @@
 {
   "target_gw": 15,
   "last_gw": 19,
-  "captured_at_utc": "2026-12-09T17:06:57.888433+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-09.json",
-  "snapshot_source": "data/snapshots/2026-12-09.json",
+  "captured_at_utc": "2026-12-10T18:39:46.281131+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-10.json",
+  "snapshot_source": "data/snapshots/2026-12-10.json",
   "hold_five_gw_expected_points": 315.757,
   "verified_private_inputs_used": false,
   "user_confirmed_bank_and_free_transfers": false,
   "ranked_scenarios": [
-    {
-      "transfer_count": 2,
-      "transfers": [
-        {
-          "out": 8,
-          "out_name": "Calafiori",
-          "in": 60,
-          "in_name": "Hill"
-        },
-        {
-          "out": 156,
-          "out_name": "Neto",
-          "in": 366,
-          "in_name": "Wirtz"
-        }
-      ],
-      "remaining_bank_proxy": 0,
-      "weekly": [
-        {
-          "gw": 15,
-          "expected_xi_with_captain": 67.737
-        },
-        {
-          "gw": 16,
-          "expected_xi_with_captain": 70.247
-        },
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 69.773
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 69.159
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 68.684
-        }
-      ],
-      "five_gw_gross_points": 345.6,
-      "gross_gain_vs_hold": 29.843,
-      "net_gain_if_all_transfers_cost_4": 21.843
-    },
     {
       "transfer_count": 2,
       "transfers": [
@@ -67,7 +24,7 @@
           "in_name": "Wirtz"
         }
       ],
-      "remaining_bank_proxy": 12,
+      "remaining_bank_proxy": 11,
       "weekly": [
         {
           "gw": 15,
@@ -184,6 +141,49 @@
       "transfer_count": 2,
       "transfers": [
         {
+          "out": 166,
+          "out_name": "N.Jackson",
+          "in": 346,
+          "in_name": "Calvert-Lewin"
+        },
+        {
+          "out": 156,
+          "out_name": "Neto",
+          "in": 366,
+          "in_name": "Wirtz"
+        }
+      ],
+      "remaining_bank_proxy": 9,
+      "weekly": [
+        {
+          "gw": 15,
+          "expected_xi_with_captain": 67.655
+        },
+        {
+          "gw": 16,
+          "expected_xi_with_captain": 69.818
+        },
+        {
+          "gw": 17,
+          "expected_xi_with_captain": 69.175
+        },
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 68.73
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 68.085
+        }
+      ],
+      "five_gw_gross_points": 343.463,
+      "gross_gain_vs_hold": 27.706,
+      "net_gain_if_all_transfers_cost_4": 19.706
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
           "out": 8,
           "out_name": "Calafiori",
           "in": 534,
@@ -196,7 +196,7 @@
           "in_name": "Wirtz"
         }
       ],
-      "remaining_bank_proxy": 17,
+      "remaining_bank_proxy": 16,
       "weekly": [
         {
           "gw": 15,
@@ -325,7 +325,7 @@
           "in_name": "Ajer"
         }
       ],
-      "remaining_bank_proxy": 17,
+      "remaining_bank_proxy": 16,
       "weekly": [
         {
           "gw": 15,
@@ -485,7 +485,7 @@
           "in_name": "Hill"
         }
       ],
-      "remaining_bank_proxy": 15,
+      "remaining_bank_proxy": 14,
       "weekly": [
         {
           "gw": 15,
@@ -559,7 +559,7 @@
           "in_name": "Ajer"
         }
       ],
-      "remaining_bank_proxy": 27,
+      "remaining_bank_proxy": 26,
       "weekly": [
         {
           "gw": 15,
@@ -707,7 +707,7 @@
           "in_name": "Hume"
         }
       ],
-      "remaining_bank_proxy": 32,
+      "remaining_bank_proxy": 31,
       "weekly": [
         {
           "gw": 15,

@@ -1,6 +1,6 @@
 {
   "target_gw": 15,
-  "forecast_source": "data/contextual_forecasts/2026-12-09.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-10.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 14,
   "bank_tenths_million_proxy": 16,
@@ -65,7 +65,7 @@
         ],
         "projected_xi_with_captain": 65.072,
         "gross_gain_vs_hold": 2.505,
-        "remaining_bank_proxy": 27
+        "remaining_bank_proxy": 26
       },
       {
         "transfers": [
@@ -104,7 +104,7 @@
         ],
         "projected_xi_with_captain": 64.753,
         "gross_gain_vs_hold": 2.186,
-        "remaining_bank_proxy": 32
+        "remaining_bank_proxy": 31
       },
       {
         "transfers": [
@@ -143,7 +143,7 @@
         ],
         "projected_xi_with_captain": 64.651,
         "gross_gain_vs_hold": 2.084,
-        "remaining_bank_proxy": 15
+        "remaining_bank_proxy": 14
       }
     ],
     "2": [
@@ -164,7 +164,7 @@
         ],
         "projected_xi_with_captain": 68.158,
         "gross_gain_vs_hold": 5.591,
-        "remaining_bank_proxy": 12
+        "remaining_bank_proxy": 11
       },
       {
         "transfers": [
@@ -202,7 +202,7 @@
         ],
         "projected_xi_with_captain": 67.839,
         "gross_gain_vs_hold": 5.272,
-        "remaining_bank_proxy": 17
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
@@ -245,25 +245,6 @@
       {
         "transfers": [
           {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 60,
-            "in_name": "Hill"
-          },
-          {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 67.737,
-        "gross_gain_vs_hold": 5.17,
-        "remaining_bank_proxy": 0
-      },
-      {
-        "transfers": [
-          {
             "out": 68,
             "out_name": "Tavernier",
             "in": 366,
@@ -278,7 +259,7 @@
         ],
         "projected_xi_with_captain": 67.719,
         "gross_gain_vs_hold": 5.152,
-        "remaining_bank_proxy": 17
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
@@ -336,6 +317,25 @@
         "projected_xi_with_captain": 67.655,
         "gross_gain_vs_hold": 5.088,
         "remaining_bank_proxy": 32
+      },
+      {
+        "transfers": [
+          {
+            "out": 166,
+            "out_name": "N.Jackson",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          },
+          {
+            "out": 156,
+            "out_name": "Neto",
+            "in": 366,
+            "in_name": "Wirtz"
+          }
+        ],
+        "projected_xi_with_captain": 67.655,
+        "gross_gain_vs_hold": 5.088,
+        "remaining_bank_proxy": 9
       }
     ]
   },

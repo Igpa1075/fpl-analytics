@@ -1,7 +1,7 @@
 {
   "target_gw": 15,
-  "forecast_captured_at_utc": "2026-12-09T17:06:58.415214+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-09.json",
+  "forecast_captured_at_utc": "2026-12-10T18:39:46.766577+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-10.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 14,
   "expected_xi_points_with_captain": 62.567,
@@ -414,7 +414,7 @@
       "name": "Calafiori",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 57,
+      "price_tenths_million": 56,
       "availability": 1.0,
       "fixtures": [
         {
