@@ -10,7 +10,7 @@ OUT? Leno (GKP, FUL) | heuristic 2.13 | estimated budget ceiling £6.1m
   -> Tzolakis             HUL £4.7m | FDR 4.0 | rivals 4/12 | score +2.99
   -> Roefs                SUN £4.8m | FDR 2.7 | rivals 0/12 | score +2.85
   -> Kelleher             BRE £5.0m | FDR 2.7 | rivals 0/12 | score +2.47
-OUT? Calafiori (DEF, ARS) | heuristic 2.05 | estimated budget ceiling £7.3m
+OUT? Calafiori (DEF, ARS) | heuristic 2.05 | estimated budget ceiling £7.2m
   -> Hill                 BOU £5.8m | FDR 3.3 | rivals 2/12 | score +3.57
   -> Ajer                 BRE £4.6m | FDR 2.7 | rivals 1/12 | score +3.29
   -> Hume                 SUN £4.1m | FDR 2.7 | rivals 1/12 | score +2.86

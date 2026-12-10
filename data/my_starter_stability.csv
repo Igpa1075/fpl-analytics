@@ -10,7 +10,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 183,Rudoni,COV,3,5,5,100.0,VERY_STABLE,1062,51
 112,Van Hecke,TOT,2,5,5,100.0,VERY_STABLE,1215,53
 109,Verbruggen,BHA,1,5,5,100.0,VERY_STABLE,1260,48
-8,Calafiori,ARS,2,5,4,80.0,STABLE,962,57
+8,Calafiori,ARS,2,5,4,80.0,STABLE,962,56
 31,Konsa,ARS,2,5,4,80.0,STABLE,1001,48
 156,Neto,CHE,3,5,4,80.0,STABLE,1026,65
 68,Tavernier,BOU,3,5,4,80.0,STABLE,1123,70

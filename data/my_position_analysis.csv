@@ -12,5 +12,5 @@ fpl_id,player,team,fpl_position,matches_available,starts_with_position,most_comm
 250,Leno,FUL,GK,5,5,1,GOALKEEPER,0,NONE,"1,1,1,1,1",45,46
 112,Van Hecke,TOT,DEF,5,5,5,CENTRAL_DEFENSIVE_SLOT,0,NONE,"5,5,5,5,5",53,72
 109,Verbruggen,BHA,GK,5,5,1,GOALKEEPER,0,NONE,"1,1,1,1,1",48,80
-8,Calafiori,ARS,DEF,5,4,3,WIDE_DEFENSIVE_SLOT,0,NONE,"3,3,3,3",57,60
+8,Calafiori,ARS,DEF,5,4,3,WIDE_DEFENSIVE_SLOT,0,NONE,"3,3,3,3",56,60
 31,Konsa,ARS,DEF,5,4,5,CENTRAL_DEFENSIVE_SLOT,0,NONE,"5,5,5,5",48,62

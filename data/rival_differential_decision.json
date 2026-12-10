@@ -113,8 +113,8 @@
       "next_opponent": [
         "LEE"
       ],
-      "model_proxy_xpts": 4.02,
-      "conservative_score": 2.77,
+      "model_proxy_xpts": 3.98,
+      "conservative_score": 2.73,
       "expected_minutes": 79.1,
       "last_published_rival_ownership": 9,
       "last_published_rival_starters": 9,
@@ -122,7 +122,7 @@
       "owned_by_nearest_rival": true,
       "owned_by_leader": true,
       "current_market_price": 8.0,
-      "vs_mbeumo_next_gw_proxy": -0.41
+      "vs_mbeumo_next_gw_proxy": -0.45
     },
     {
       "id": 15,
@@ -141,24 +141,6 @@
       "owned_by_leader": false,
       "current_market_price": 6.6,
       "vs_mbeumo_next_gw_proxy": -0.48
-    },
-    {
-      "id": 368,
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "next_opponent": [
-        "LEE"
-      ],
-      "model_proxy_xpts": 3.88,
-      "conservative_score": 2.64,
-      "expected_minutes": 76.3,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.9,
-      "vs_mbeumo_next_gw_proxy": -0.55
     },
     {
       "id": 95,
@@ -195,6 +177,24 @@
       "owned_by_leader": false,
       "current_market_price": 5.4,
       "vs_mbeumo_next_gw_proxy": -0.58
+    },
+    {
+      "id": 368,
+      "name": "Szoboszlai",
+      "club": "LIV",
+      "next_opponent": [
+        "LEE"
+      ],
+      "model_proxy_xpts": 3.84,
+      "conservative_score": 2.61,
+      "expected_minutes": 76.3,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 6.9,
+      "vs_mbeumo_next_gw_proxy": -0.59
     },
     {
       "id": 428,

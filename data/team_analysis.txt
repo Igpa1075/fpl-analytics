@@ -17,7 +17,7 @@ Slot Player                 Club  Pos     £m  Form   PPG  Score Status
   10 N.Jackson              AVL   FWD    7.1   1.8   4.7   2.67 a
   11 Isak                   LIV   FWD    9.4   2.8   5.5   3.61 a
   12 Leno                   FUL   GKP    4.5   1.8   3.3   2.25 a
-  13 Calafiori              ARS   DEF    5.7   0.8   4.6   1.94 a
+  13 Calafiori              ARS   DEF    5.6   0.8   4.6   1.94 a
   14 Neto                   CHE   MID    6.5   5.2   4.4   4.96 a
   15 Ouattara               IPS   DEF    4.0   1.5   2.5   1.80 a
 
