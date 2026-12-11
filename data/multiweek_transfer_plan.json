@@ -1,9 +1,9 @@
 {
   "target_gw": 15,
   "last_gw": 19,
-  "captured_at_utc": "2026-12-10T18:39:46.281131+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-10.json",
-  "snapshot_source": "data/snapshots/2026-12-10.json",
+  "captured_at_utc": "2026-12-11T19:54:52.038508+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-11.json",
+  "snapshot_source": "data/snapshots/2026-12-11.json",
   "hold_five_gw_expected_points": 315.757,
   "verified_private_inputs_used": false,
   "user_confirmed_bank_and_free_transfers": false,
