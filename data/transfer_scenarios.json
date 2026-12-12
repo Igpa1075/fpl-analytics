@@ -1,57 +1,83 @@
 {
-  "target_gw": 15,
-  "forecast_source": "data/contextual_forecasts/2026-12-11.json",
+  "target_gw": 16,
+  "forecast_source": "data/contextual_forecasts/2026-12-12.json",
   "squad_source": "data/picks.json, latest publicly published GW",
-  "squad_event": 14,
-  "bank_tenths_million_proxy": 16,
-  "baseline_expected_xi_with_captain": 62.567,
+  "squad_event": 15,
+  "bank_tenths_million_proxy": 1,
+  "baseline_expected_xi_with_captain": 58.824,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 62.567,
+        "projected_xi_with_captain": 58.824,
         "gross_gain_vs_hold": 0.0,
-        "remaining_bank_proxy": 16
+        "remaining_bank_proxy": 1
       }
     ],
     "1": [
       {
         "transfers": [
           {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 334,
+            "in_name": "Muharemović"
           }
         ],
-        "projected_xi_with_captain": 65.653,
-        "gross_gain_vs_hold": 3.086,
-        "remaining_bank_proxy": 1
+        "projected_xi_with_captain": 61.329,
+        "gross_gain_vs_hold": 2.505,
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
           {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
           }
         ],
-        "projected_xi_with_captain": 65.214,
-        "gross_gain_vs_hold": 2.647,
-        "remaining_bank_proxy": 6
+        "projected_xi_with_captain": 61.316,
+        "gross_gain_vs_hold": 2.492,
+        "remaining_bank_proxy": 32
       },
       {
         "transfers": [
           {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 166,
+            "out_name": "N.Jackson",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
           }
         ],
-        "projected_xi_with_captain": 65.14,
-        "gross_gain_vs_hold": 2.573,
+        "projected_xi_with_captain": 61.316,
+        "gross_gain_vs_hold": 2.492,
+        "remaining_bank_proxy": 9
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 61.221,
+        "gross_gain_vs_hold": 2.397,
+        "remaining_bank_proxy": 12
+      },
+      {
+        "transfers": [
+          {
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 61.221,
+        "gross_gain_vs_hold": 2.397,
         "remaining_bank_proxy": 3
       },
       {
@@ -59,52 +85,13 @@
           {
             "out": 8,
             "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 65.072,
-        "gross_gain_vs_hold": 2.505,
-        "remaining_bank_proxy": 26
-      },
-      {
-        "transfers": [
-          {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 65.072,
-        "gross_gain_vs_hold": 2.505,
-        "remaining_bank_proxy": 18
-      },
-      {
-        "transfers": [
-          {
-            "out": 592,
-            "out_name": "Ouattara",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 65.072,
-        "gross_gain_vs_hold": 2.505,
-        "remaining_bank_proxy": 10
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
             "in": 534,
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 64.753,
-        "gross_gain_vs_hold": 2.186,
-        "remaining_bank_proxy": 31
+        "projected_xi_with_captain": 60.783,
+        "gross_gain_vs_hold": 1.959,
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
@@ -115,9 +102,9 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 64.753,
-        "gross_gain_vs_hold": 2.186,
-        "remaining_bank_proxy": 23
+        "projected_xi_with_captain": 60.783,
+        "gross_gain_vs_hold": 1.959,
+        "remaining_bank_proxy": 7
       },
       {
         "transfers": [
@@ -128,22 +115,35 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 64.753,
-        "gross_gain_vs_hold": 2.186,
-        "remaining_bank_proxy": 15
+        "projected_xi_with_captain": 60.783,
+        "gross_gain_vs_hold": 1.959,
+        "remaining_bank_proxy": 0
       },
       {
         "transfers": [
           {
             "out": 8,
             "out_name": "Calafiori",
-            "in": 60,
-            "in_name": "Hill"
+            "in": 566,
+            "in_name": "Silva"
           }
         ],
-        "projected_xi_with_captain": 64.651,
-        "gross_gain_vs_hold": 2.084,
-        "remaining_bank_proxy": 14
+        "projected_xi_with_captain": 60.773,
+        "gross_gain_vs_hold": 1.949,
+        "remaining_bank_proxy": 5
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 504,
+            "in_name": "Vuskovic"
+          }
+        ],
+        "projected_xi_with_captain": 60.768,
+        "gross_gain_vs_hold": 1.944,
+        "remaining_bank_proxy": 2
       }
     ],
     "2": [
@@ -152,152 +152,57 @@
           {
             "out": 8,
             "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
+            "in": 334,
+            "in_name": "Muharemović"
           },
           {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
           }
         ],
-        "projected_xi_with_captain": 68.158,
-        "gross_gain_vs_hold": 5.591,
-        "remaining_bank_proxy": 11
-      },
-      {
-        "transfers": [
-          {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 87,
-            "in_name": "Ajer"
-          },
-          {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 68.158,
-        "gross_gain_vs_hold": 5.591,
-        "remaining_bank_proxy": 3
+        "projected_xi_with_captain": 63.821,
+        "gross_gain_vs_hold": 4.997,
+        "remaining_bank_proxy": 35
       },
       {
         "transfers": [
           {
             "out": 8,
             "out_name": "Calafiori",
-            "in": 534,
-            "in_name": "Hume"
+            "in": 334,
+            "in_name": "Muharemović"
           },
           {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 166,
+            "out_name": "N.Jackson",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
           }
         ],
-        "projected_xi_with_captain": 67.839,
-        "gross_gain_vs_hold": 5.272,
-        "remaining_bank_proxy": 16
+        "projected_xi_with_captain": 63.821,
+        "gross_gain_vs_hold": 4.997,
+        "remaining_bank_proxy": 12
       },
       {
         "transfers": [
-          {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 534,
-            "in_name": "Hume"
-          },
-          {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
-          }
-        ],
-        "projected_xi_with_captain": 67.839,
-        "gross_gain_vs_hold": 5.272,
-        "remaining_bank_proxy": 8
-      },
-      {
-        "transfers": [
-          {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 592,
-            "out_name": "Ouattara",
-            "in": 534,
-            "in_name": "Hume"
-          }
-        ],
-        "projected_xi_with_captain": 67.839,
-        "gross_gain_vs_hold": 5.272,
-        "remaining_bank_proxy": 0
-      },
-      {
-        "transfers": [
-          {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
           {
             "out": 8,
             "out_name": "Calafiori",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 67.719,
-        "gross_gain_vs_hold": 5.152,
-        "remaining_bank_proxy": 16
-      },
-      {
-        "transfers": [
-          {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 87,
-            "in_name": "Ajer"
+            "in": 598,
+            "in_name": "Elvedi"
           },
           {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
           }
         ],
-        "projected_xi_with_captain": 67.719,
-        "gross_gain_vs_hold": 5.152,
-        "remaining_bank_proxy": 8
-      },
-      {
-        "transfers": [
-          {
-            "out": 68,
-            "out_name": "Tavernier",
-            "in": 366,
-            "in_name": "Wirtz"
-          },
-          {
-            "out": 592,
-            "out_name": "Ouattara",
-            "in": 87,
-            "in_name": "Ajer"
-          }
-        ],
-        "projected_xi_with_captain": 67.719,
-        "gross_gain_vs_hold": 5.152,
-        "remaining_bank_proxy": 0
+        "projected_xi_with_captain": 63.713,
+        "gross_gain_vs_hold": 4.889,
+        "remaining_bank_proxy": 43
       },
       {
         "transfers": [
@@ -308,15 +213,34 @@
             "in_name": "Calvert-Lewin"
           },
           {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 598,
+            "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 67.655,
-        "gross_gain_vs_hold": 5.088,
-        "remaining_bank_proxy": 32
+        "projected_xi_with_captain": 63.713,
+        "gross_gain_vs_hold": 4.889,
+        "remaining_bank_proxy": 34
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 598,
+            "in_name": "Elvedi"
+          },
+          {
+            "out": 166,
+            "out_name": "N.Jackson",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          }
+        ],
+        "projected_xi_with_captain": 63.713,
+        "gross_gain_vs_hold": 4.889,
+        "remaining_bank_proxy": 20
       },
       {
         "transfers": [
@@ -327,15 +251,91 @@
             "in_name": "Calvert-Lewin"
           },
           {
-            "out": 156,
-            "out_name": "Neto",
-            "in": 366,
-            "in_name": "Wirtz"
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 598,
+            "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 67.655,
-        "gross_gain_vs_hold": 5.088,
-        "remaining_bank_proxy": 9
+        "projected_xi_with_captain": 63.713,
+        "gross_gain_vs_hold": 4.889,
+        "remaining_bank_proxy": 11
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 534,
+            "in_name": "Hume"
+          },
+          {
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          }
+        ],
+        "projected_xi_with_captain": 63.275,
+        "gross_gain_vs_hold": 4.451,
+        "remaining_bank_proxy": 47
+      },
+      {
+        "transfers": [
+          {
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          },
+          {
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 534,
+            "in_name": "Hume"
+          }
+        ],
+        "projected_xi_with_captain": 63.275,
+        "gross_gain_vs_hold": 4.451,
+        "remaining_bank_proxy": 38
+      },
+      {
+        "transfers": [
+          {
+            "out": 379,
+            "out_name": "Isak",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          },
+          {
+            "out": 592,
+            "out_name": "Ouattara",
+            "in": 534,
+            "in_name": "Hume"
+          }
+        ],
+        "projected_xi_with_captain": 63.275,
+        "gross_gain_vs_hold": 4.451,
+        "remaining_bank_proxy": 31
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 534,
+            "in_name": "Hume"
+          },
+          {
+            "out": 166,
+            "out_name": "N.Jackson",
+            "in": 346,
+            "in_name": "Calvert-Lewin"
+          }
+        ],
+        "projected_xi_with_captain": 63.275,
+        "gross_gain_vs_hold": 4.451,
+        "remaining_bank_proxy": 24
       }
     ]
   },

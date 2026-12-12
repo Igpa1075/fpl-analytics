@@ -1,10 +1,10 @@
 {
-  "target_gw": 15,
-  "forecast_captured_at_utc": "2026-12-11T19:54:52.565200+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-11.json",
+  "target_gw": 16,
+  "forecast_captured_at_utc": "2026-12-12T18:39:19.734180+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-12.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
-  "squad_event": 14,
-  "expected_xi_points_with_captain": 62.567,
+  "squad_event": 15,
+  "expected_xi_points_with_captain": 58.824,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -16,17 +16,17 @@
       "name": "Verbruggen",
       "team_id": 5,
       "position_id": 1,
-      "price_tenths_million": 48,
+      "price_tenths_million": 49,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 9,
+          "opponent": 12,
           "home": true,
-          "difficulty": 3
+          "difficulty": 2
         }
       ],
-      "expected_points": 5.755,
-      "baseline_expected_points": 5.755,
+      "expected_points": 5.503,
+      "baseline_expected_points": 5.503,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -46,13 +46,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 9,
+          "opponent": 12,
           "home": true,
-          "difficulty": 3
+          "difficulty": 2
         }
       ],
-      "expected_points": 4.997,
-      "baseline_expected_points": 4.805,
+      "expected_points": 4.965,
+      "baseline_expected_points": 4.774,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -76,13 +76,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 11,
+          "opponent": 14,
           "home": false,
-          "difficulty": 2
+          "difficulty": 4
         }
       ],
-      "expected_points": 4.736,
-      "baseline_expected_points": 4.736,
+      "expected_points": 3.629,
+      "baseline_expected_points": 3.629,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -98,17 +98,17 @@
       "name": "Konsa",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 48,
+      "price_tenths_million": 47,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 3,
+          "opponent": 16,
           "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 2.91,
-      "baseline_expected_points": 3.0,
+      "expected_points": 2.803,
+      "baseline_expected_points": 2.89,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -128,13 +128,39 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 12,
+          "opponent": 4,
           "home": false,
-          "difficulty": 2
+          "difficulty": 4
         }
       ],
-      "expected_points": 7.544,
-      "baseline_expected_points": 7.544,
+      "expected_points": 5.837,
+      "baseline_expected_points": 5.837,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 480,
+      "name": "Gibbs-White",
+      "team_id": 18,
+      "position_id": 3,
+      "price_tenths_million": 80,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 9,
+          "home": true,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 5.11,
+      "baseline_expected_points": 5.11,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -154,39 +180,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 2,
-          "home": true,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 6.33,
-      "baseline_expected_points": 6.33,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 236,
-      "name": "Dewsbury-Hall",
-      "team_id": 9,
-      "position_id": 3,
-      "price_tenths_million": 67,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 5,
+          "opponent": 3,
           "home": false,
           "difficulty": 4
         }
       ],
-      "expected_points": 4.457,
-      "baseline_expected_points": 4.457,
+      "expected_points": 5.065,
+      "baseline_expected_points": 5.065,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -206,13 +206,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 1,
-          "home": false,
-          "difficulty": 5
+          "opponent": 7,
+          "home": true,
+          "difficulty": 2
         }
       ],
-      "expected_points": 4.383,
-      "baseline_expected_points": 4.519,
+      "expected_points": 5.06,
+      "baseline_expected_points": 5.216,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -224,28 +224,28 @@
       ]
     },
     {
-      "player_id": 156,
-      "name": "Neto",
-      "team_id": 6,
+      "player_id": 236,
+      "name": "Dewsbury-Hall",
+      "team_id": 9,
       "position_id": 3,
-      "price_tenths_million": 65,
+      "price_tenths_million": 67,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 15,
+          "opponent": 18,
           "home": false,
-          "difficulty": 5
+          "difficulty": 2
         }
       ],
-      "expected_points": 3.944,
-      "baseline_expected_points": 4.066,
-      "context_factor": 0.97,
+      "expected_points": 4.639,
+      "baseline_expected_points": 4.639,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.97
+          "factor": 1.0
         }
       ]
     },
@@ -258,13 +258,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 6,
+          "opponent": 11,
           "home": true,
-          "difficulty": 4
+          "difficulty": 2
         }
       ],
-      "expected_points": 5.952,
-      "baseline_expected_points": 5.952,
+      "expected_points": 6.199,
+      "baseline_expected_points": 6.199,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -284,13 +284,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 13,
+          "opponent": 19,
           "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 4.015,
-      "baseline_expected_points": 4.015,
+      "expected_points": 3.815,
+      "baseline_expected_points": 3.815,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -303,21 +303,21 @@
     }
   ],
   "captain": {
-    "player_id": 453,
-    "name": "Barnes",
-    "team_id": 17,
-    "position_id": 3,
-    "price_tenths_million": 64,
+    "player_id": 411,
+    "name": "Haaland",
+    "team_id": 15,
+    "position_id": 4,
+    "price_tenths_million": 158,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 12,
-        "home": false,
+        "opponent": 11,
+        "home": true,
         "difficulty": 2
       }
     ],
-    "expected_points": 7.544,
-    "baseline_expected_points": 7.544,
+    "expected_points": 6.199,
+    "baseline_expected_points": 6.199,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -329,21 +329,21 @@
     ]
   },
   "vice_captain": {
-    "player_id": 183,
-    "name": "Rudoni",
-    "team_id": 7,
+    "player_id": 453,
+    "name": "Barnes",
+    "team_id": 17,
     "position_id": 3,
-    "price_tenths_million": 51,
+    "price_tenths_million": 64,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 2,
-        "home": true,
-        "difficulty": 3
+        "opponent": 4,
+        "home": false,
+        "difficulty": 4
       }
     ],
-    "expected_points": 6.33,
-    "baseline_expected_points": 6.33,
+    "expected_points": 5.837,
+    "baseline_expected_points": 5.837,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -364,13 +364,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 4,
-          "home": true,
+          "opponent": 13,
+          "home": false,
           "difficulty": 3
         }
       ],
-      "expected_points": 2.475,
-      "baseline_expected_points": 2.475,
+      "expected_points": 2.275,
+      "baseline_expected_points": 2.275,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -392,13 +392,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 7,
+          "opponent": 6,
           "home": false,
-          "difficulty": 2
+          "difficulty": 4
         }
       ],
-      "expected_points": 3.353,
-      "baseline_expected_points": 3.353,
+      "expected_points": 2.654,
+      "baseline_expected_points": 2.654,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -418,13 +418,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 3,
+          "opponent": 16,
           "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 2.435,
-      "baseline_expected_points": 2.51,
+      "expected_points": 2.328,
+      "baseline_expected_points": 2.4,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -444,13 +444,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 17,
-          "home": true,
-          "difficulty": 3
+          "opponent": 5,
+          "home": false,
+          "difficulty": 4
         }
       ],
-      "expected_points": 1.95,
-      "baseline_expected_points": 1.95,
+      "expected_points": 1.559,
+      "baseline_expected_points": 1.559,
       "context_factor": 1.0,
       "context_signals": [
         {
