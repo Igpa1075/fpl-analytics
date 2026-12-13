@@ -1,10 +1,10 @@
 {
   "target_gw": 16,
-  "forecast_captured_at_utc": "2026-12-12T18:39:19.734180+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-12.json",
+  "forecast_captured_at_utc": "2026-12-13T18:07:03.666628+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-13.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 15,
-  "expected_xi_points_with_captain": 58.824,
+  "expected_xi_points_with_captain": 61.525,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -25,8 +25,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 5.503,
-      "baseline_expected_points": 5.503,
+      "expected_points": 5.643,
+      "baseline_expected_points": 5.643,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -51,8 +51,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.965,
-      "baseline_expected_points": 4.774,
+      "expected_points": 5.06,
+      "baseline_expected_points": 4.865,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -94,11 +94,11 @@
       ]
     },
     {
-      "player_id": 31,
-      "name": "Konsa",
+      "player_id": 8,
+      "name": "Calafiori",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 47,
+      "price_tenths_million": 56,
       "availability": 1.0,
       "fixtures": [
         {
@@ -107,8 +107,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.803,
-      "baseline_expected_points": 2.89,
+      "expected_points": 2.861,
+      "baseline_expected_points": 2.95,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -124,7 +124,7 @@
       "name": "Barnes",
       "team_id": 17,
       "position_id": 3,
-      "price_tenths_million": 64,
+      "price_tenths_million": 65,
       "availability": 1.0,
       "fixtures": [
         {
@@ -159,8 +159,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 5.11,
-      "baseline_expected_points": 5.11,
+      "expected_points": 5.24,
+      "baseline_expected_points": 5.24,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -168,6 +168,32 @@
           "starts": 5,
           "matches": 5,
           "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 68,
+      "name": "Tavernier",
+      "team_id": 3,
+      "position_id": 3,
+      "price_tenths_million": 69,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 7,
+          "home": true,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 5.196,
+      "baseline_expected_points": 5.357,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
         }
       ]
     },
@@ -185,8 +211,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 5.065,
-      "baseline_expected_points": 5.065,
+      "expected_points": 5.184,
+      "baseline_expected_points": 5.184,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -194,32 +220,6 @@
           "starts": 5,
           "matches": 5,
           "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 68,
-      "name": "Tavernier",
-      "team_id": 3,
-      "position_id": 3,
-      "price_tenths_million": 70,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 7,
-          "home": true,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 5.06,
-      "baseline_expected_points": 5.216,
-      "context_factor": 0.97,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 4,
-          "matches": 5,
-          "factor": 0.97
         }
       ]
     },
@@ -237,8 +237,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.639,
-      "baseline_expected_points": 4.639,
+      "expected_points": 4.779,
+      "baseline_expected_points": 4.779,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -263,8 +263,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 6.199,
-      "baseline_expected_points": 6.199,
+      "expected_points": 6.939,
+      "baseline_expected_points": 6.939,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -276,21 +276,21 @@
       ]
     },
     {
-      "player_id": 379,
-      "name": "Isak",
-      "team_id": 14,
+      "player_id": 166,
+      "name": "N.Jackson",
+      "team_id": 2,
       "position_id": 4,
-      "price_tenths_million": 94,
+      "price_tenths_million": 71,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 19,
-          "home": true,
-          "difficulty": 3
+          "opponent": 6,
+          "home": false,
+          "difficulty": 4
         }
       ],
-      "expected_points": 3.815,
-      "baseline_expected_points": 3.815,
+      "expected_points": 4.218,
+      "baseline_expected_points": 4.218,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -316,8 +316,8 @@
         "difficulty": 2
       }
     ],
-    "expected_points": 6.199,
-    "baseline_expected_points": 6.199,
+    "expected_points": 6.939,
+    "baseline_expected_points": 6.939,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -333,7 +333,7 @@
     "name": "Barnes",
     "team_id": 17,
     "position_id": 3,
-    "price_tenths_million": 64,
+    "price_tenths_million": 65,
     "availability": 1.0,
     "fixtures": [
       {
@@ -384,21 +384,21 @@
   ],
   "bench_outfield_order": [
     {
-      "player_id": 166,
-      "name": "N.Jackson",
-      "team_id": 2,
+      "player_id": 379,
+      "name": "Isak",
+      "team_id": 14,
       "position_id": 4,
-      "price_tenths_million": 71,
+      "price_tenths_million": 94,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 6,
-          "home": false,
-          "difficulty": 4
+          "opponent": 19,
+          "home": true,
+          "difficulty": 3
         }
       ],
-      "expected_points": 2.654,
-      "baseline_expected_points": 2.654,
+      "expected_points": 3.815,
+      "baseline_expected_points": 3.815,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -410,11 +410,11 @@
       ]
     },
     {
-      "player_id": 8,
-      "name": "Calafiori",
+      "player_id": 31,
+      "name": "Konsa",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 56,
+      "price_tenths_million": 47,
       "availability": 1.0,
       "fixtures": [
         {
@@ -423,8 +423,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.328,
-      "baseline_expected_points": 2.4,
+      "expected_points": 2.803,
+      "baseline_expected_points": 2.89,
       "context_factor": 0.97,
       "context_signals": [
         {
