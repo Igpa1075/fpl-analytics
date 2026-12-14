@@ -28,51 +28,51 @@
     "9": 22
   },
   "elite_overlap_valid": 0,
-  "history_managers": 3526,
+  "history_managers": 3626,
   "history_gw_coverage": {
     "1": {
-      "ok": 2796,
-      "not_available": 729,
+      "ok": 2877,
+      "not_available": 748,
       "missing": 1
     },
     "2": {
-      "ok": 3104,
-      "not_available": 421,
+      "ok": 3193,
+      "not_available": 432,
       "missing": 1
     },
     "3": {
-      "ok": 3267,
-      "not_available": 258,
+      "ok": 3357,
+      "not_available": 268,
       "missing": 1
     },
     "4": {
-      "ok": 3362,
-      "not_available": 163,
+      "ok": 3455,
+      "not_available": 170,
       "missing": 1
     },
     "5": {
-      "ok": 3406,
-      "not_available": 119,
+      "ok": 3502,
+      "not_available": 123,
       "missing": 1
     },
     "6": {
-      "ok": 3457,
-      "not_available": 68,
+      "ok": 3554,
+      "not_available": 71,
       "missing": 1
     },
     "7": {
-      "ok": 3479,
-      "not_available": 46,
+      "ok": 3578,
+      "not_available": 47,
       "missing": 1
     },
     "8": {
-      "ok": 3496,
-      "not_available": 29,
+      "ok": 3595,
+      "not_available": 30,
       "missing": 1
     },
     "9": {
-      "ok": 3512,
-      "not_available": 13,
+      "ok": 3611,
+      "not_available": 14,
       "missing": 1
     }
   },
