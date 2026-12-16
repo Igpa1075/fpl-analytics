@@ -1,15 +1,15 @@
 {
   "target_gw": 16,
-  "forecast_source": "data/contextual_forecasts/2026-12-15.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-16.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 15,
   "bank_tenths_million_proxy": 1,
-  "baseline_expected_xi_with_captain": 61.137,
+  "baseline_expected_xi_with_captain": 61.044,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 61.137,
+        "projected_xi_with_captain": 61.044,
         "gross_gain_vs_hold": 0.0,
         "remaining_bank_proxy": 1
       }
@@ -25,7 +25,7 @@
           }
         ],
         "projected_xi_with_captain": 63.446,
-        "gross_gain_vs_hold": 2.309,
+        "gross_gain_vs_hold": 2.402,
         "remaining_bank_proxy": 15
       },
       {
@@ -38,7 +38,7 @@
           }
         ],
         "projected_xi_with_captain": 63.446,
-        "gross_gain_vs_hold": 2.309,
+        "gross_gain_vs_hold": 2.402,
         "remaining_bank_proxy": 8
       },
       {
@@ -51,7 +51,7 @@
           }
         ],
         "projected_xi_with_captain": 63.446,
-        "gross_gain_vs_hold": 2.309,
+        "gross_gain_vs_hold": 2.402,
         "remaining_bank_proxy": 2
       },
       {
@@ -64,7 +64,7 @@
           }
         ],
         "projected_xi_with_captain": 63.418,
-        "gross_gain_vs_hold": 2.281,
+        "gross_gain_vs_hold": 2.374,
         "remaining_bank_proxy": 0
       },
       {
@@ -77,7 +77,7 @@
           }
         ],
         "projected_xi_with_captain": 63.417,
-        "gross_gain_vs_hold": 2.28,
+        "gross_gain_vs_hold": 2.373,
         "remaining_bank_proxy": 13
       },
       {
@@ -90,7 +90,7 @@
           }
         ],
         "projected_xi_with_captain": 63.417,
-        "gross_gain_vs_hold": 2.28,
+        "gross_gain_vs_hold": 2.373,
         "remaining_bank_proxy": 6
       },
       {
@@ -103,8 +103,34 @@
           }
         ],
         "projected_xi_with_captain": 63.417,
-        "gross_gain_vs_hold": 2.28,
+        "gross_gain_vs_hold": 2.373,
         "remaining_bank_proxy": 0
+      },
+      {
+        "transfers": [
+          {
+            "out": 112,
+            "out_name": "Van Hecke",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 63.31,
+        "gross_gain_vs_hold": 2.266,
+        "remaining_bank_proxy": 9
+      },
+      {
+        "transfers": [
+          {
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 63.31,
+        "gross_gain_vs_hold": 2.266,
+        "remaining_bank_proxy": 2
       },
       {
         "transfers": [
@@ -115,35 +141,9 @@
             "in_name": "O'Nien"
           }
         ],
-        "projected_xi_with_captain": 63.383,
+        "projected_xi_with_captain": 63.29,
         "gross_gain_vs_hold": 2.246,
         "remaining_bank_proxy": 18
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 334,
-            "in_name": "Muharemović"
-          }
-        ],
-        "projected_xi_with_captain": 63.355,
-        "gross_gain_vs_hold": 2.218,
-        "remaining_bank_proxy": 3
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 534,
-            "in_name": "Hume"
-          }
-        ],
-        "projected_xi_with_captain": 63.354,
-        "gross_gain_vs_hold": 2.217,
-        "remaining_bank_proxy": 16
       }
     ],
     "2": [
@@ -163,7 +163,7 @@
           }
         ],
         "projected_xi_with_captain": 65.664,
-        "gross_gain_vs_hold": 4.527,
+        "gross_gain_vs_hold": 4.62,
         "remaining_bank_proxy": 17
       },
       {
@@ -182,7 +182,7 @@
           }
         ],
         "projected_xi_with_captain": 65.664,
-        "gross_gain_vs_hold": 4.527,
+        "gross_gain_vs_hold": 4.62,
         "remaining_bank_proxy": 17
       },
       {
@@ -201,7 +201,7 @@
           }
         ],
         "projected_xi_with_captain": 65.664,
-        "gross_gain_vs_hold": 4.527,
+        "gross_gain_vs_hold": 4.62,
         "remaining_bank_proxy": 10
       },
       {
@@ -220,7 +220,7 @@
           }
         ],
         "projected_xi_with_captain": 65.664,
-        "gross_gain_vs_hold": 4.527,
+        "gross_gain_vs_hold": 4.62,
         "remaining_bank_proxy": 7
       },
       {
@@ -239,7 +239,7 @@
           }
         ],
         "projected_xi_with_captain": 65.664,
-        "gross_gain_vs_hold": 4.527,
+        "gross_gain_vs_hold": 4.62,
         "remaining_bank_proxy": 4
       },
       {
@@ -258,7 +258,7 @@
           }
         ],
         "projected_xi_with_captain": 65.664,
-        "gross_gain_vs_hold": 4.527,
+        "gross_gain_vs_hold": 4.62,
         "remaining_bank_proxy": 1
       },
       {
@@ -277,7 +277,7 @@
           }
         ],
         "projected_xi_with_captain": 65.663,
-        "gross_gain_vs_hold": 4.526,
+        "gross_gain_vs_hold": 4.619,
         "remaining_bank_proxy": 30
       },
       {
@@ -296,7 +296,7 @@
           }
         ],
         "projected_xi_with_captain": 65.663,
-        "gross_gain_vs_hold": 4.526,
+        "gross_gain_vs_hold": 4.619,
         "remaining_bank_proxy": 30
       },
       {
@@ -315,7 +315,7 @@
           }
         ],
         "projected_xi_with_captain": 65.663,
-        "gross_gain_vs_hold": 4.526,
+        "gross_gain_vs_hold": 4.619,
         "remaining_bank_proxy": 23
       },
       {
@@ -334,7 +334,7 @@
           }
         ],
         "projected_xi_with_captain": 65.663,
-        "gross_gain_vs_hold": 4.526,
+        "gross_gain_vs_hold": 4.619,
         "remaining_bank_proxy": 23
       }
     ]

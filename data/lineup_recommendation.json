@@ -1,10 +1,10 @@
 {
   "target_gw": 16,
-  "forecast_captured_at_utc": "2026-12-15T23:32:42.560947+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-15.json",
+  "forecast_captured_at_utc": "2026-12-16T14:40:05.885540+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-16.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 15,
-  "expected_xi_points_with_captain": 61.137,
+  "expected_xi_points_with_captain": 61.044,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -107,15 +107,15 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 3.027,
+      "expected_points": 2.934,
       "baseline_expected_points": 3.121,
-      "context_factor": 0.97,
+      "context_factor": 0.94,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 3,
           "matches": 5,
-          "factor": 0.97
+          "factor": 0.94
         }
       ]
     },
@@ -423,15 +423,15 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 2.722,
+      "expected_points": 2.64,
       "baseline_expected_points": 2.722,
-      "context_factor": 1.0,
+      "context_factor": 0.97,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 5,
+          "starts": 4,
           "matches": 5,
-          "factor": 1.0
+          "factor": 0.97
         }
       ]
     },
