@@ -1,25 +1,25 @@
 {
-  "saved_squad_gw": 14,
+  "saved_squad_gw": 15,
   "future_gws": [
-    15,
     16,
-    17
+    17,
+    18
   ],
-  "saved_bank_m": 1.6,
-  "baseline_3gw_proxy": 163.26,
-  "positive_candidates": 69,
-  "outgoing_players_with_options": 11,
+  "saved_bank_m": 0.1,
+  "baseline_3gw_proxy": 161.17,
+  "positive_candidates": 72,
+  "outgoing_players_with_options": 12,
   "best_candidate": {
     "out": "Dewsbury-Hall",
     "out_id": 236,
     "out_team": "EVE",
-    "in": "Wirtz",
-    "in_id": 366,
-    "in_team": "LIV",
+    "in": "O.Dango",
+    "in_id": 95,
+    "in_team": "BRE",
     "position": "MID",
     "out_market_price": 6.7,
-    "in_price": 8.0,
-    "gain_3gw_proxy": 5.28,
+    "in_price": 6.3,
+    "gain_3gw_proxy": 5.5,
     "budget_status": "UNVERIFIED"
   },
   "limitations": [

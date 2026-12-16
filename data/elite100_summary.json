@@ -1,20 +1,20 @@
 {
   "cohort": "current_overall_top100",
   "weeks": [
-    12,
     13,
-    14
+    14,
+    15
   ],
   "coverage": {
-    "12": {
-      "managers_observed": 100,
-      "managers_compared": 66
-    },
     "13": {
+      "managers_observed": 100,
+      "managers_compared": 67
+    },
+    "14": {
       "managers_observed": 100,
       "managers_compared": 100
     },
-    "14": {
+    "15": {
       "managers_observed": 100,
       "managers_compared": 100
     }

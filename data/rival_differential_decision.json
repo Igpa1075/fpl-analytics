@@ -1,560 +1,559 @@
 {
   "status": "current",
-  "gw": 15,
-  "rival_sample_gw": 14,
-  "my_latest_public_picks_gw": 14,
+  "gw": 16,
+  "rival_sample_gw": 15,
+  "my_latest_public_picks_gw": 15,
   "rival_sample_size": 12,
   "captain_counts_last_published": {
-    "453": 3,
-    "346": 1,
-    "79": 1,
-    "426": 1,
+    "411": 5,
+    "223": 1,
+    "115": 1,
     "379": 1,
-    "411": 3,
     "166": 1,
-    "366": 1
+    "426": 2,
+    "453": 1
   },
   "note": "League ownership is from the last publicly published picks, NOT private pre-deadline transfers. No ownership adjustment is made to expected points.",
   "candidates": [
     {
-      "id": 426,
-      "name": "B.Fernandes",
-      "club": "MUN",
+      "id": 15,
+      "name": "Ødegaard",
+      "club": "ARS",
       "next_opponent": [
-        "CRY"
+        "MUN"
       ],
-      "model_proxy_xpts": 5.04,
-      "conservative_score": 3.66,
-      "expected_minutes": 78.5,
-      "last_published_rival_ownership": 2,
-      "last_published_rival_starters": 2,
+      "model_proxy_xpts": 4.91,
+      "conservative_score": 3.4,
+      "expected_minutes": 73.6,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
-      "current_market_price": 11.6,
-      "vs_mbeumo_next_gw_proxy": 0.61
-    },
-    {
-      "id": 480,
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "next_opponent": [
-        "SUN"
-      ],
-      "model_proxy_xpts": 4.9,
-      "conservative_score": 3.53,
-      "expected_minutes": 78.5,
-      "last_published_rival_ownership": 2,
-      "last_published_rival_starters": 2,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 8.0,
-      "vs_mbeumo_next_gw_proxy": 0.47
-    },
-    {
-      "id": 427,
-      "name": "Mbeumo",
-      "club": "MUN",
-      "next_opponent": [
-        "CRY"
-      ],
-      "model_proxy_xpts": 4.43,
-      "conservative_score": 2.71,
-      "expected_minutes": 60.1,
-      "last_published_rival_ownership": 1,
-      "last_published_rival_starters": 1,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 7.7,
-      "vs_mbeumo_next_gw_proxy": 0.0
+      "current_market_price": 6.6,
+      "vs_mbeumo_next_gw_proxy": 1.34
     },
     {
       "id": 124,
       "name": "Groß",
       "club": "BHA",
       "next_opponent": [
-        "EVE"
+        "IPS"
       ],
-      "model_proxy_xpts": 4.28,
-      "conservative_score": 3.0,
-      "expected_minutes": 78.3,
+      "model_proxy_xpts": 4.81,
+      "conservative_score": 3.46,
+      "expected_minutes": 78.6,
       "last_published_rival_ownership": 10,
-      "last_published_rival_starters": 7,
+      "last_published_rival_starters": 10,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": true,
       "owned_by_leader": true,
-      "current_market_price": 6.4,
-      "vs_mbeumo_next_gw_proxy": -0.15
+      "current_market_price": 6.3,
+      "vs_mbeumo_next_gw_proxy": 1.24
     },
     {
       "id": 53,
       "name": "Manzambi",
       "club": "AVL",
       "next_opponent": [
-        "COV"
+        "CHE"
       ],
-      "model_proxy_xpts": 4.22,
-      "conservative_score": 2.65,
-      "expected_minutes": 67.8,
-      "last_published_rival_ownership": 2,
-      "last_published_rival_starters": 2,
+      "model_proxy_xpts": 4.33,
+      "conservative_score": 2.61,
+      "expected_minutes": 68.1,
+      "last_published_rival_ownership": 3,
+      "last_published_rival_starters": 3,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": true,
       "current_market_price": 6.3,
-      "vs_mbeumo_next_gw_proxy": -0.21
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "club": "LIV",
-      "next_opponent": [
-        "LEE"
-      ],
-      "model_proxy_xpts": 3.98,
-      "conservative_score": 2.73,
-      "expected_minutes": 79.1,
-      "last_published_rival_ownership": 9,
-      "last_published_rival_starters": 9,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": true,
-      "owned_by_leader": true,
-      "current_market_price": 8.0,
-      "vs_mbeumo_next_gw_proxy": -0.45
-    },
-    {
-      "id": 15,
-      "name": "Ødegaard",
-      "club": "ARS",
-      "next_opponent": [
-        "BOU"
-      ],
-      "model_proxy_xpts": 3.95,
-      "conservative_score": 2.57,
-      "expected_minutes": 73.3,
-      "last_published_rival_ownership": 1,
-      "last_published_rival_starters": 1,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.6,
-      "vs_mbeumo_next_gw_proxy": -0.48
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "club": "BRE",
-      "next_opponent": [
-        "FUL"
-      ],
-      "model_proxy_xpts": 3.85,
-      "conservative_score": 2.47,
-      "expected_minutes": 71.3,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.2,
-      "vs_mbeumo_next_gw_proxy": -0.58
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "club": "AVL",
-      "next_opponent": [
-        "COV"
-      ],
-      "model_proxy_xpts": 3.85,
-      "conservative_score": 2.48,
-      "expected_minutes": 67.2,
-      "last_published_rival_ownership": 2,
-      "last_published_rival_starters": 1,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.4,
-      "vs_mbeumo_next_gw_proxy": -0.58
-    },
-    {
-      "id": 368,
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "next_opponent": [
-        "LEE"
-      ],
-      "model_proxy_xpts": 3.84,
-      "conservative_score": 2.61,
-      "expected_minutes": 76.3,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.9,
-      "vs_mbeumo_next_gw_proxy": -0.59
-    },
-    {
-      "id": 428,
-      "name": "Cunha",
-      "club": "MUN",
-      "next_opponent": [
-        "CRY"
-      ],
-      "model_proxy_xpts": 3.75,
-      "conservative_score": 2.11,
-      "expected_minutes": 60.6,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 7.7,
-      "vs_mbeumo_next_gw_proxy": -0.68
-    },
-    {
-      "id": 211,
-      "name": "Yeremy",
-      "club": "CRY",
-      "next_opponent": [
-        "MUN"
-      ],
-      "model_proxy_xpts": 3.69,
-      "conservative_score": 2.37,
-      "expected_minutes": 65.2,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.5,
-      "vs_mbeumo_next_gw_proxy": -0.74
-    },
-    {
-      "id": 16,
-      "name": "Madueke",
-      "club": "ARS",
-      "next_opponent": [
-        "BOU"
-      ],
-      "model_proxy_xpts": 3.69,
-      "conservative_score": 2.47,
-      "expected_minutes": 73.0,
-      "last_published_rival_ownership": 1,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.2,
-      "vs_mbeumo_next_gw_proxy": -0.74
-    },
-    {
-      "id": 86,
-      "name": "Lewis-Potter",
-      "club": "BRE",
-      "next_opponent": [
-        "FUL"
-      ],
-      "model_proxy_xpts": 3.56,
-      "conservative_score": 2.23,
-      "expected_minutes": 69.8,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.6,
-      "vs_mbeumo_next_gw_proxy": -0.87
-    },
-    {
-      "id": 14,
-      "name": "Eze",
-      "club": "ARS",
-      "next_opponent": [
-        "BOU"
-      ],
-      "model_proxy_xpts": 3.55,
-      "conservative_score": 2.06,
-      "expected_minutes": 63.0,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.2,
-      "vs_mbeumo_next_gw_proxy": -0.88
-    },
-    {
-      "id": 94,
-      "name": "Schade",
-      "club": "BRE",
-      "next_opponent": [
-        "FUL"
-      ],
-      "model_proxy_xpts": 3.55,
-      "conservative_score": 1.94,
-      "expected_minutes": 60.9,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.9,
-      "vs_mbeumo_next_gw_proxy": -0.88
-    },
-    {
-      "id": 591,
-      "name": "Enciso",
-      "club": "IPS",
-      "next_opponent": [
-        "NEW"
-      ],
-      "model_proxy_xpts": 3.52,
-      "conservative_score": 2.34,
-      "expected_minutes": 75.5,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.5,
-      "vs_mbeumo_next_gw_proxy": -0.91
-    },
-    {
-      "id": 155,
-      "name": "Enzo",
-      "club": "MCI",
-      "next_opponent": [
-        "CHE"
-      ],
-      "model_proxy_xpts": 3.49,
-      "conservative_score": 2.16,
-      "expected_minutes": 62.6,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 6.8,
-      "vs_mbeumo_next_gw_proxy": -0.94
-    },
-    {
-      "id": 400,
-      "name": "Doku",
-      "club": "MCI",
-      "next_opponent": [
-        "CHE"
-      ],
-      "model_proxy_xpts": 3.48,
-      "conservative_score": 2.14,
-      "expected_minutes": 67.1,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 7.5,
-      "vs_mbeumo_next_gw_proxy": -0.95
-    },
-    {
-      "id": 40,
-      "name": "Rogers",
-      "club": "CHE",
-      "next_opponent": [
-        "MCI"
-      ],
-      "model_proxy_xpts": 3.45,
-      "conservative_score": 2.28,
-      "expected_minutes": 78.3,
-      "last_published_rival_ownership": 5,
-      "last_published_rival_starters": 3,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": true,
-      "owned_by_leader": false,
-      "current_market_price": 8.0,
-      "vs_mbeumo_next_gw_proxy": -0.98
-    },
-    {
-      "id": 339,
-      "name": "Longstaff",
-      "club": "LEE",
-      "next_opponent": [
-        "LIV"
-      ],
-      "model_proxy_xpts": 3.41,
-      "conservative_score": 2.07,
-      "expected_minutes": 66.0,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 4.8,
-      "vs_mbeumo_next_gw_proxy": -1.02
-    },
-    {
-      "id": 460,
-      "name": "Willock",
-      "club": "NEW",
-      "next_opponent": [
-        "IPS"
-      ],
-      "model_proxy_xpts": 3.33,
-      "conservative_score": 2.03,
-      "expected_minutes": 64.3,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.0,
-      "vs_mbeumo_next_gw_proxy": -1.1
+      "vs_mbeumo_next_gw_proxy": 0.76
     },
     {
       "id": 105,
       "name": "Anthony",
       "club": "BRE",
       "next_opponent": [
-        "FUL"
+        "NEW"
       ],
-      "model_proxy_xpts": 3.32,
-      "conservative_score": 2.05,
-      "expected_minutes": 66.8,
+      "model_proxy_xpts": 4.3,
+      "conservative_score": 3.0,
+      "expected_minutes": 74.5,
       "last_published_rival_ownership": 0,
       "last_published_rival_starters": 0,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
       "current_market_price": 5.9,
-      "vs_mbeumo_next_gw_proxy": -1.11
+      "vs_mbeumo_next_gw_proxy": 0.73
     },
     {
-      "id": 129,
-      "name": "Ayari",
-      "club": "BHA",
-      "next_opponent": [
-        "EVE"
-      ],
-      "model_proxy_xpts": 3.32,
-      "conservative_score": 2.02,
-      "expected_minutes": 66.5,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.4,
-      "vs_mbeumo_next_gw_proxy": -1.11
-    },
-    {
-      "id": 127,
-      "name": "Gomez",
-      "club": "BHA",
-      "next_opponent": [
-        "EVE"
-      ],
-      "model_proxy_xpts": 3.3,
-      "conservative_score": 2.16,
-      "expected_minutes": 72.9,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.1,
-      "vs_mbeumo_next_gw_proxy": -1.13
-    },
-    {
-      "id": 286,
-      "name": "Belloumi",
-      "club": "HUL",
+      "id": 366,
+      "name": "Wirtz",
+      "club": "LIV",
       "next_opponent": [
         "TOT"
       ],
-      "model_proxy_xpts": 3.3,
-      "conservative_score": 1.9,
-      "expected_minutes": 63.2,
+      "model_proxy_xpts": 4.18,
+      "conservative_score": 2.91,
+      "expected_minutes": 79.3,
+      "last_published_rival_ownership": 10,
+      "last_published_rival_starters": 10,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": true,
+      "owned_by_leader": true,
+      "current_market_price": 8.1,
+      "vs_mbeumo_next_gw_proxy": 0.61
+    },
+    {
+      "id": 16,
+      "name": "Madueke",
+      "club": "ARS",
+      "next_opponent": [
+        "MUN"
+      ],
+      "model_proxy_xpts": 4.06,
+      "conservative_score": 2.79,
+      "expected_minutes": 70.9,
       "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 1,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 6.2,
+      "vs_mbeumo_next_gw_proxy": 0.49
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "club": "BRE",
+      "next_opponent": [
+        "NEW"
+      ],
+      "model_proxy_xpts": 4.04,
+      "conservative_score": 2.78,
+      "expected_minutes": 71.9,
+      "last_published_rival_ownership": 0,
       "last_published_rival_starters": 0,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
-      "current_market_price": 5.1,
-      "vs_mbeumo_next_gw_proxy": -1.13
+      "current_market_price": 6.3,
+      "vs_mbeumo_next_gw_proxy": 0.47
     },
     {
-      "id": 154,
-      "name": "Palmer",
+      "id": 368,
+      "name": "Szoboszlai",
+      "club": "LIV",
+      "next_opponent": [
+        "TOT"
+      ],
+      "model_proxy_xpts": 3.98,
+      "conservative_score": 2.73,
+      "expected_minutes": 78.9,
+      "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 1,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": true,
+      "owned_by_leader": false,
+      "current_market_price": 6.9,
+      "vs_mbeumo_next_gw_proxy": 0.41
+    },
+    {
+      "id": 14,
+      "name": "Eze",
+      "club": "ARS",
+      "next_opponent": [
+        "MUN"
+      ],
+      "model_proxy_xpts": 3.95,
+      "conservative_score": 2.4,
+      "expected_minutes": 62.3,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 6.2,
+      "vs_mbeumo_next_gw_proxy": 0.38
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
       "club": "CHE",
       "next_opponent": [
-        "MCI"
+        "AVL"
       ],
-      "model_proxy_xpts": 3.26,
-      "conservative_score": 2.12,
-      "expected_minutes": 79.5,
+      "model_proxy_xpts": 3.88,
+      "conservative_score": 2.66,
+      "expected_minutes": 78.6,
+      "last_published_rival_ownership": 3,
+      "last_published_rival_starters": 3,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 8.0,
+      "vs_mbeumo_next_gw_proxy": 0.31
+    },
+    {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "club": "BRE",
+      "next_opponent": [
+        "NEW"
+      ],
+      "model_proxy_xpts": 3.85,
+      "conservative_score": 2.62,
+      "expected_minutes": 71.3,
       "last_published_rival_ownership": 0,
       "last_published_rival_starters": 0,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
-      "current_market_price": 9.5,
-      "vs_mbeumo_next_gw_proxy": -1.17
+      "current_market_price": 5.6,
+      "vs_mbeumo_next_gw_proxy": 0.28
     },
     {
-      "id": 261,
-      "name": "Iwobi",
-      "club": "FUL",
+      "id": 426,
+      "name": "B.Fernandes",
+      "club": "MUN",
       "next_opponent": [
-        "BRE"
+        "ARS"
       ],
-      "model_proxy_xpts": 3.26,
-      "conservative_score": 1.97,
-      "expected_minutes": 68.0,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
+      "model_proxy_xpts": 3.82,
+      "conservative_score": 2.6,
+      "expected_minutes": 78.8,
+      "last_published_rival_ownership": 3,
+      "last_published_rival_starters": 3,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 11.7,
+      "vs_mbeumo_next_gw_proxy": 0.25
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "club": "AVL",
+      "next_opponent": [
+        "CHE"
+      ],
+      "model_proxy_xpts": 3.81,
+      "conservative_score": 2.45,
+      "expected_minutes": 69.5,
+      "last_published_rival_ownership": 2,
+      "last_published_rival_starters": 2,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
       "current_market_price": 5.4,
-      "vs_mbeumo_next_gw_proxy": -1.17
-    },
-    {
-      "id": 237,
-      "name": "Ndiaye",
-      "club": "MCI",
-      "next_opponent": [
-        "CHE"
-      ],
-      "model_proxy_xpts": 3.19,
-      "conservative_score": 1.91,
-      "expected_minutes": 70.2,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.7,
-      "vs_mbeumo_next_gw_proxy": -1.24
+      "vs_mbeumo_next_gw_proxy": 0.24
     },
     {
       "id": 452,
       "name": "Bruno G.",
       "club": "ARS",
       "next_opponent": [
-        "BOU"
+        "MUN"
       ],
-      "model_proxy_xpts": 3.18,
-      "conservative_score": 2.03,
-      "expected_minutes": 72.1,
+      "model_proxy_xpts": 3.68,
+      "conservative_score": 2.47,
+      "expected_minutes": 72.6,
       "last_published_rival_ownership": 0,
       "last_published_rival_starters": 0,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
       "current_market_price": 6.7,
-      "vs_mbeumo_next_gw_proxy": -1.25
+      "vs_mbeumo_next_gw_proxy": 0.11
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "club": "BHA",
+      "next_opponent": [
+        "IPS"
+      ],
+      "model_proxy_xpts": 3.58,
+      "conservative_score": 2.4,
+      "expected_minutes": 73.2,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.0,
+      "vs_mbeumo_next_gw_proxy": 0.01
+    },
+    {
+      "id": 156,
+      "name": "Neto",
+      "club": "CHE",
+      "next_opponent": [
+        "AVL"
+      ],
+      "model_proxy_xpts": 3.58,
+      "conservative_score": 2.25,
+      "expected_minutes": 72.2,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 6.5,
+      "vs_mbeumo_next_gw_proxy": 0.01
+    },
+    {
+      "id": 427,
+      "name": "Mbeumo",
+      "club": "MUN",
+      "next_opponent": [
+        "ARS"
+      ],
+      "model_proxy_xpts": 3.57,
+      "conservative_score": 1.96,
+      "expected_minutes": 61.2,
+      "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 1,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 7.6,
+      "vs_mbeumo_next_gw_proxy": 0.0
+    },
+    {
+      "id": 154,
+      "name": "Palmer",
+      "club": "CHE",
+      "next_opponent": [
+        "AVL"
+      ],
+      "model_proxy_xpts": 3.55,
+      "conservative_score": 2.37,
+      "expected_minutes": 77.5,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 9.5,
+      "vs_mbeumo_next_gw_proxy": -0.02
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "club": "LEE",
+      "next_opponent": [
+        "FUL"
+      ],
+      "model_proxy_xpts": 3.54,
+      "conservative_score": 2.18,
+      "expected_minutes": 67.1,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 4.8,
+      "vs_mbeumo_next_gw_proxy": -0.03
+    },
+    {
+      "id": 67,
+      "name": "Rayan",
+      "club": "BOU",
+      "next_opponent": [
+        "COV"
+      ],
+      "model_proxy_xpts": 3.51,
+      "conservative_score": 2.33,
+      "expected_minutes": 72.5,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 6.3,
+      "vs_mbeumo_next_gw_proxy": -0.06
+    },
+    {
+      "id": 601,
+      "name": "Williams-Barnett",
+      "club": "TOT",
+      "next_opponent": [
+        "LIV"
+      ],
+      "model_proxy_xpts": 3.48,
+      "conservative_score": 2.12,
+      "expected_minutes": 64.8,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 4.4,
+      "vs_mbeumo_next_gw_proxy": -0.09
+    },
+    {
+      "id": 96,
+      "name": "Damsgaard",
+      "club": "BRE",
+      "next_opponent": [
+        "NEW"
+      ],
+      "model_proxy_xpts": 3.46,
+      "conservative_score": 2.28,
+      "expected_minutes": 75.5,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.2,
+      "vs_mbeumo_next_gw_proxy": -0.11
+    },
+    {
+      "id": 286,
+      "name": "Belloumi",
+      "club": "HUL",
+      "next_opponent": [
+        "MCI"
+      ],
+      "model_proxy_xpts": 3.43,
+      "conservative_score": 1.98,
+      "expected_minutes": 62.3,
+      "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.1,
+      "vs_mbeumo_next_gw_proxy": -0.14
+    },
+    {
+      "id": 211,
+      "name": "Yeremy",
+      "club": "CRY",
+      "next_opponent": [
+        "SUN"
+      ],
+      "model_proxy_xpts": 3.36,
+      "conservative_score": 2.09,
+      "expected_minutes": 65.4,
+      "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 1,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.5,
+      "vs_mbeumo_next_gw_proxy": -0.21
+    },
+    {
+      "id": 69,
+      "name": "Scott",
+      "club": "BOU",
+      "next_opponent": [
+        "COV"
+      ],
+      "model_proxy_xpts": 3.34,
+      "conservative_score": 1.89,
+      "expected_minutes": 62.2,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.9,
+      "vs_mbeumo_next_gw_proxy": -0.23
+    },
+    {
+      "id": 129,
+      "name": "Ayari",
+      "club": "BHA",
+      "next_opponent": [
+        "IPS"
+      ],
+      "model_proxy_xpts": 3.32,
+      "conservative_score": 1.89,
+      "expected_minutes": 61.1,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.3,
+      "vs_mbeumo_next_gw_proxy": -0.25
+    },
+    {
+      "id": 400,
+      "name": "Doku",
+      "club": "MCI",
+      "next_opponent": [
+        "HUL"
+      ],
+      "model_proxy_xpts": 3.23,
+      "conservative_score": 1.94,
+      "expected_minutes": 67.7,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 7.4,
+      "vs_mbeumo_next_gw_proxy": -0.34
+    },
+    {
+      "id": 155,
+      "name": "Enzo",
+      "club": "MCI",
+      "next_opponent": [
+        "HUL"
+      ],
+      "model_proxy_xpts": 3.23,
+      "conservative_score": 1.95,
+      "expected_minutes": 64.3,
+      "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 1,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 6.8,
+      "vs_mbeumo_next_gw_proxy": -0.34
+    },
+    {
+      "id": 13,
+      "name": "Rice",
+      "club": "ARS",
+      "next_opponent": [
+        "MUN"
+      ],
+      "model_proxy_xpts": 3.2,
+      "conservative_score": 1.82,
+      "expected_minutes": 65.9,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 7.4,
+      "vs_mbeumo_next_gw_proxy": -0.37
+    },
+    {
+      "id": 237,
+      "name": "Ndiaye",
+      "club": "MCI",
+      "next_opponent": [
+        "HUL"
+      ],
+      "model_proxy_xpts": 3.17,
+      "conservative_score": 1.76,
+      "expected_minutes": 64.6,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.6,
+      "vs_mbeumo_next_gw_proxy": -0.4
     }
   ],
   "warnings": [
