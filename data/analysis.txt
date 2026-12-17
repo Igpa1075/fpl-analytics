@@ -18,7 +18,7 @@ Rudoni                   COV   MID    5.1    6.4    4.7   3.0    5.46
 McBurnie                 HUL   FWD    5.6    7.0    5.2   4.0    5.23
 O'Nien                   SUN   DEF    3.9    5.6    4.8   2.7    5.12
 Verbruggen               BHA   GKP    4.9    5.0    5.5   2.3    5.11
-Ødegaard                 ARS   MID    6.6    5.0    5.0   2.0    5.05
+Ødegaard                 ARS   MID    6.7    5.0    5.0   2.0    5.05
 Gibbs-White              NFO   MID    8.0    5.6    4.8   3.0    5.00
 N.Jackson                AVL   FWD    7.1    5.4    5.8   3.7    4.95
 Groß                     BHA   MID    6.3    4.4    6.1   2.3    4.93

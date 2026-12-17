@@ -47,7 +47,7 @@ Only players with >=180 season minutes and non-unavailable status.
     Alysson             AVL £5.0m | rivals  0/12 | score 5.33
     Yeremy              CRY £5.5m | rivals  1/12 | score 5.33
     B.Fernandes         MUN £11.7m | rivals  3/12 | score 5.17
-    Ødegaard            ARS £6.6m | rivals  0/12 | score 5.00
+    Ødegaard            ARS £6.7m | rivals  0/12 | score 5.00
   FWD:
     Mateta              CRY £6.4m | rivals  2/12 | score 6.07
     McBurnie            HUL £5.6m | rivals  0/12 | score 6.01
