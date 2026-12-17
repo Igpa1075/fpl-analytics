@@ -1,7 +1,7 @@
 {
   "target_gw": 16,
-  "forecast_captured_at_utc": "2026-12-16T14:40:05.885540+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-16.json",
+  "forecast_captured_at_utc": "2026-12-17T10:13:27.534997+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-17.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 15,
   "expected_xi_points_with_captain": 61.044,
