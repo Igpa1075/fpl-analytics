@@ -1,7 +1,7 @@
 {
   "method": "descriptive_fixed_elite_vs_random_id_controls",
   "elite_cohort_size": 100,
-  "control_managers_started": 3926,
+  "control_managers_started": 4026,
   "gameweeks": {
     "1": {
       "elite": {
@@ -71,80 +71,80 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3113,
+        "n": 3200,
         "chip_counts": {
-          "3xc": 90,
-          "bboost": 241,
-          "none": 2782
+          "3xc": 91,
+          "bboost": 249,
+          "none": 2860
         },
         "chip_rates": {
-          "3xc": 0.0289,
-          "bboost": 0.0774,
-          "none": 0.8937
+          "3xc": 0.0284,
+          "bboost": 0.0778,
+          "none": 0.8938
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 1589,
-            "share": 0.5104
+            "count": 1633,
+            "share": 0.5103
           },
           {
             "player_id": 426,
-            "count": 502,
-            "share": 0.1613
+            "count": 517,
+            "share": 0.1616
           },
           {
             "player_id": 165,
-            "count": 212,
+            "count": 218,
             "share": 0.0681
           },
           {
             "player_id": 379,
-            "count": 99,
-            "share": 0.0318
+            "count": 103,
+            "share": 0.0322
           },
           {
             "player_id": 427,
-            "count": 76,
-            "share": 0.0244
+            "count": 79,
+            "share": 0.0247
           },
           {
             "player_id": 55,
-            "count": 66,
-            "share": 0.0212
+            "count": 68,
+            "share": 0.0213
           },
           {
             "player_id": 106,
-            "count": 61,
-            "share": 0.0196
+            "count": 63,
+            "share": 0.0197
           },
           {
             "player_id": 25,
-            "count": 61,
-            "share": 0.0196
+            "count": 62,
+            "share": 0.0194
           },
           {
             "player_id": 12,
             "count": 54,
-            "share": 0.0173
+            "share": 0.0169
           },
           {
             "player_id": 26,
-            "count": 45,
-            "share": 0.0145
+            "count": 47,
+            "share": 0.0147
           }
         ],
         "mean_transfers": 0.0,
-        "transfers_observed": 3113,
+        "transfers_observed": 3200,
         "mean_transfer_cost": 0.0,
-        "transfer_cost_observed": 3113,
-        "mean_gw_points": 50.571,
-        "gw_points_observed": 3113
+        "transfer_cost_observed": 3200,
+        "mean_gw_points": 50.553,
+        "gw_points_observed": 3200
       },
       "elite_minus_control_chip_rate": {
-        "3xc": -0.0089,
-        "bboost": 0.5326,
-        "none": -0.5237
+        "3xc": -0.0084,
+        "bboost": 0.5322,
+        "none": -0.5238
       },
       "comparison_available": true
     },
@@ -193,86 +193,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3454,
+        "n": 3546,
         "chip_counts": {
-          "3xc": 83,
-          "bboost": 122,
+          "3xc": 84,
+          "bboost": 125,
           "freehit": 22,
-          "none": 3126,
-          "wildcard": 101
+          "none": 3212,
+          "wildcard": 103
         },
         "chip_rates": {
-          "3xc": 0.024,
+          "3xc": 0.0237,
           "bboost": 0.0353,
-          "freehit": 0.0064,
-          "none": 0.905,
-          "wildcard": 0.0292
+          "freehit": 0.0062,
+          "none": 0.9058,
+          "wildcard": 0.029
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 1472,
-            "share": 0.4262
+            "count": 1516,
+            "share": 0.4275
           },
           {
             "player_id": 426,
-            "count": 631,
+            "count": 648,
             "share": 0.1827
           },
           {
             "player_id": 165,
-            "count": 437,
-            "share": 0.1265
+            "count": 446,
+            "share": 0.1258
           },
           {
             "player_id": 379,
-            "count": 130,
-            "share": 0.0376
+            "count": 133,
+            "share": 0.0375
           },
           {
             "player_id": 154,
-            "count": 83,
+            "count": 85,
             "share": 0.024
           },
           {
             "player_id": 427,
-            "count": 78,
-            "share": 0.0226
+            "count": 81,
+            "share": 0.0228
           },
           {
             "player_id": 106,
-            "count": 58,
-            "share": 0.0168
+            "count": 59,
+            "share": 0.0166
           },
           {
             "player_id": 368,
-            "count": 45,
-            "share": 0.013
+            "count": 48,
+            "share": 0.0135
           },
           {
             "player_id": 12,
-            "count": 45,
+            "count": 46,
             "share": 0.013
           },
           {
             "player_id": 55,
-            "count": 43,
+            "count": 44,
             "share": 0.0124
           }
         ],
-        "mean_transfers": 0.797,
-        "transfers_observed": 3454,
-        "mean_transfer_cost": 1.563,
-        "transfer_cost_observed": 3454,
-        "mean_gw_points": 81.112,
-        "gw_points_observed": 3454
+        "mean_transfers": 0.8,
+        "transfers_observed": 3546,
+        "mean_transfer_cost": 1.57,
+        "transfer_cost_observed": 3546,
+        "mean_gw_points": 81.147,
+        "gw_points_observed": 3546
       },
       "elite_minus_control_chip_rate": {
-        "3xc": 0.026,
+        "3xc": 0.0263,
         "bboost": 0.1547,
-        "freehit": 0.0036,
-        "none": -0.155,
-        "wildcard": -0.0292
+        "freehit": 0.0038,
+        "none": -0.1558,
+        "wildcard": -0.029
       },
       "comparison_available": true
     },
@@ -316,86 +316,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3634,
+        "n": 3730,
         "chip_counts": {
-          "3xc": 638,
-          "bboost": 37,
-          "freehit": 141,
-          "none": 2560,
-          "wildcard": 258
+          "3xc": 653,
+          "bboost": 40,
+          "freehit": 146,
+          "none": 2628,
+          "wildcard": 263
         },
         "chip_rates": {
-          "3xc": 0.1756,
-          "bboost": 0.0102,
-          "freehit": 0.0388,
-          "none": 0.7045,
-          "wildcard": 0.071
+          "3xc": 0.1751,
+          "bboost": 0.0107,
+          "freehit": 0.0391,
+          "none": 0.7046,
+          "wildcard": 0.0705
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 2303,
-            "share": 0.6337
+            "count": 2366,
+            "share": 0.6343
           },
           {
             "player_id": 426,
-            "count": 329,
-            "share": 0.0905
+            "count": 336,
+            "share": 0.0901
           },
           {
             "player_id": 165,
-            "count": 225,
-            "share": 0.0619
+            "count": 230,
+            "share": 0.0617
           },
           {
             "player_id": 379,
-            "count": 138,
-            "share": 0.038
+            "count": 143,
+            "share": 0.0383
           },
           {
             "player_id": 399,
-            "count": 122,
-            "share": 0.0336
+            "count": 127,
+            "share": 0.034
           },
           {
             "player_id": 106,
-            "count": 54,
-            "share": 0.0149
+            "count": 55,
+            "share": 0.0147
           },
           {
             "player_id": 397,
             "count": 34,
-            "share": 0.0094
+            "share": 0.0091
           },
           {
             "player_id": 154,
             "count": 34,
-            "share": 0.0094
+            "share": 0.0091
           },
           {
             "player_id": 55,
             "count": 31,
-            "share": 0.0085
+            "share": 0.0083
           },
           {
-            "player_id": 368,
-            "count": 28,
-            "share": 0.0077
+            "player_id": 12,
+            "count": 30,
+            "share": 0.008
           }
         ],
-        "mean_transfers": 1.058,
-        "transfers_observed": 3634,
-        "mean_transfer_cost": 1.575,
-        "transfer_cost_observed": 3634,
-        "mean_gw_points": 51.763,
-        "gw_points_observed": 3634
+        "mean_transfers": 1.061,
+        "transfers_observed": 3730,
+        "mean_transfer_cost": 1.584,
+        "transfer_cost_observed": 3730,
+        "mean_gw_points": 51.748,
+        "gw_points_observed": 3730
       },
       "elite_minus_control_chip_rate": {
-        "3xc": 0.2044,
-        "bboost": -0.0102,
-        "freehit": 0.3612,
-        "none": -0.5745,
-        "wildcard": 0.019
+        "3xc": 0.2049,
+        "bboost": -0.0107,
+        "freehit": 0.3609,
+        "none": -0.5746,
+        "wildcard": 0.0195
       },
       "comparison_available": true
     },
@@ -459,86 +459,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3737,
+        "n": 3837,
         "chip_counts": {
-          "3xc": 118,
+          "3xc": 123,
           "bboost": 67,
-          "freehit": 121,
-          "none": 3123,
-          "wildcard": 308
+          "freehit": 125,
+          "none": 3207,
+          "wildcard": 315
         },
         "chip_rates": {
-          "3xc": 0.0316,
-          "bboost": 0.0179,
-          "freehit": 0.0324,
-          "none": 0.8357,
-          "wildcard": 0.0824
+          "3xc": 0.0321,
+          "bboost": 0.0175,
+          "freehit": 0.0326,
+          "none": 0.8358,
+          "wildcard": 0.0821
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 1463,
-            "share": 0.3915
+            "count": 1506,
+            "share": 0.3925
           },
           {
             "player_id": 165,
-            "count": 709,
-            "share": 0.1897
+            "count": 726,
+            "share": 0.1892
           },
           {
             "player_id": 154,
-            "count": 435,
-            "share": 0.1164
+            "count": 446,
+            "share": 0.1162
           },
           {
             "player_id": 379,
-            "count": 306,
-            "share": 0.0819
+            "count": 314,
+            "share": 0.0818
           },
           {
             "player_id": 426,
-            "count": 247,
-            "share": 0.0661
+            "count": 254,
+            "share": 0.0662
           },
           {
             "player_id": 40,
-            "count": 73,
-            "share": 0.0195
-          },
-          {
-            "player_id": 106,
-            "count": 43,
-            "share": 0.0115
+            "count": 74,
+            "share": 0.0193
           },
           {
             "player_id": 15,
-            "count": 43,
+            "count": 45,
+            "share": 0.0117
+          },
+          {
+            "player_id": 106,
+            "count": 44,
             "share": 0.0115
           },
           {
             "player_id": 12,
-            "count": 36,
+            "count": 37,
             "share": 0.0096
           },
           {
             "player_id": 368,
-            "count": 32,
+            "count": 33,
             "share": 0.0086
           }
         ],
-        "mean_transfers": 0.858,
-        "transfers_observed": 3737,
-        "mean_transfer_cost": 1.083,
-        "transfer_cost_observed": 3737,
-        "mean_gw_points": 69.135,
-        "gw_points_observed": 3737
+        "mean_transfers": 0.86,
+        "transfers_observed": 3837,
+        "mean_transfer_cost": 1.076,
+        "transfer_cost_observed": 3837,
+        "mean_gw_points": 69.158,
+        "gw_points_observed": 3837
       },
       "elite_minus_control_chip_rate": {
-        "3xc": 0.0084,
-        "bboost": -0.0179,
-        "freehit": -0.0124,
-        "none": -0.4857,
-        "wildcard": 0.5076
+        "3xc": 0.0079,
+        "bboost": -0.0175,
+        "freehit": -0.0126,
+        "none": -0.4858,
+        "wildcard": 0.5079
       },
       "comparison_available": true
     },
@@ -594,86 +594,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3789,
+        "n": 3889,
         "chip_counts": {
-          "3xc": 76,
-          "bboost": 52,
-          "freehit": 102,
-          "none": 3423,
-          "wildcard": 136
+          "3xc": 82,
+          "bboost": 53,
+          "freehit": 104,
+          "none": 3508,
+          "wildcard": 142
         },
         "chip_rates": {
-          "3xc": 0.0201,
-          "bboost": 0.0137,
-          "freehit": 0.0269,
-          "none": 0.9034,
-          "wildcard": 0.0359
+          "3xc": 0.0211,
+          "bboost": 0.0136,
+          "freehit": 0.0267,
+          "none": 0.902,
+          "wildcard": 0.0365
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 2218,
-            "share": 0.5854
+            "count": 2278,
+            "share": 0.5858
           },
           {
             "player_id": 165,
-            "count": 302,
-            "share": 0.0797
+            "count": 315,
+            "share": 0.081
           },
           {
             "player_id": 426,
-            "count": 267,
+            "count": 274,
             "share": 0.0705
           },
           {
             "player_id": 379,
-            "count": 166,
-            "share": 0.0438
+            "count": 169,
+            "share": 0.0435
           },
           {
             "player_id": 480,
-            "count": 133,
-            "share": 0.0351
+            "count": 136,
+            "share": 0.035
           },
           {
             "player_id": 154,
-            "count": 106,
-            "share": 0.028
+            "count": 110,
+            "share": 0.0283
           },
           {
             "player_id": 40,
-            "count": 54,
-            "share": 0.0143
+            "count": 56,
+            "share": 0.0144
           },
           {
             "player_id": 106,
-            "count": 44,
+            "count": 45,
             "share": 0.0116
           },
           {
             "player_id": 346,
             "count": 39,
-            "share": 0.0103
+            "share": 0.01
           },
           {
             "player_id": 12,
             "count": 35,
-            "share": 0.0092
+            "share": 0.009
           }
         ],
-        "mean_transfers": 0.904,
-        "transfers_observed": 3789,
-        "mean_transfer_cost": 1.194,
-        "transfer_cost_observed": 3789,
-        "mean_gw_points": 48.451,
-        "gw_points_observed": 3789
+        "mean_transfers": 0.905,
+        "transfers_observed": 3889,
+        "mean_transfer_cost": 1.197,
+        "transfer_cost_observed": 3889,
+        "mean_gw_points": 48.394,
+        "gw_points_observed": 3889
       },
       "elite_minus_control_chip_rate": {
-        "3xc": 0.0199,
-        "bboost": -0.0037,
-        "freehit": 0.0831,
-        "none": -0.0834,
-        "wildcard": -0.0159
+        "3xc": 0.0189,
+        "bboost": -0.0036,
+        "freehit": 0.0833,
+        "none": -0.082,
+        "wildcard": -0.0165
       },
       "comparison_available": true
     },
@@ -750,86 +750,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3847,
+        "n": 3947,
         "chip_counts": {
           "3xc": 35,
-          "bboost": 50,
-          "freehit": 74,
-          "none": 3422,
-          "wildcard": 266
+          "bboost": 52,
+          "freehit": 77,
+          "none": 3509,
+          "wildcard": 274
         },
         "chip_rates": {
-          "3xc": 0.0091,
-          "bboost": 0.013,
-          "freehit": 0.0192,
-          "none": 0.8895,
-          "wildcard": 0.0691
+          "3xc": 0.0089,
+          "bboost": 0.0132,
+          "freehit": 0.0195,
+          "none": 0.889,
+          "wildcard": 0.0694
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 1673,
-            "share": 0.4349
+            "count": 1718,
+            "share": 0.4353
           },
           {
             "player_id": 426,
-            "count": 401,
-            "share": 0.1042
+            "count": 413,
+            "share": 0.1046
           },
           {
             "player_id": 165,
-            "count": 387,
-            "share": 0.1006
+            "count": 399,
+            "share": 0.1011
           },
           {
             "player_id": 12,
-            "count": 201,
-            "share": 0.0522
+            "count": 207,
+            "share": 0.0524
           },
           {
             "player_id": 154,
-            "count": 150,
+            "count": 154,
             "share": 0.039
           },
           {
             "player_id": 124,
-            "count": 106,
-            "share": 0.0276
+            "count": 111,
+            "share": 0.0281
           },
           {
             "player_id": 40,
-            "count": 103,
-            "share": 0.0268
+            "count": 106,
+            "share": 0.0269
           },
           {
             "player_id": 379,
-            "count": 101,
-            "share": 0.0263
+            "count": 103,
+            "share": 0.0261
+          },
+          {
+            "player_id": 15,
+            "count": 52,
+            "share": 0.0132
           },
           {
             "player_id": 464,
             "count": 50,
-            "share": 0.013
-          },
-          {
-            "player_id": 15,
-            "count": 50,
-            "share": 0.013
+            "share": 0.0127
           }
         ],
-        "mean_transfers": 0.832,
-        "transfers_observed": 3847,
-        "mean_transfer_cost": 1.103,
-        "transfer_cost_observed": 3847,
-        "mean_gw_points": 58.892,
-        "gw_points_observed": 3847
+        "mean_transfers": 0.837,
+        "transfers_observed": 3947,
+        "mean_transfer_cost": 1.11,
+        "transfer_cost_observed": 3947,
+        "mean_gw_points": 58.937,
+        "gw_points_observed": 3947
       },
       "elite_minus_control_chip_rate": {
-        "3xc": -0.0091,
-        "bboost": -0.003,
-        "freehit": -0.0192,
-        "none": 0.0905,
-        "wildcard": -0.0591
+        "3xc": -0.0089,
+        "bboost": -0.0032,
+        "freehit": -0.0195,
+        "none": 0.091,
+        "wildcard": -0.0594
       },
       "comparison_available": true
     },
@@ -865,86 +865,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3873,
+        "n": 3973,
         "chip_counts": {
-          "3xc": 269,
-          "bboost": 69,
-          "freehit": 36,
-          "none": 3369,
-          "wildcard": 130
+          "3xc": 279,
+          "bboost": 71,
+          "freehit": 37,
+          "none": 3450,
+          "wildcard": 136
         },
         "chip_rates": {
-          "3xc": 0.0695,
-          "bboost": 0.0178,
+          "3xc": 0.0702,
+          "bboost": 0.0179,
           "freehit": 0.0093,
-          "none": 0.8699,
-          "wildcard": 0.0336
+          "none": 0.8684,
+          "wildcard": 0.0342
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 2452,
-            "share": 0.6331
+            "count": 2521,
+            "share": 0.6345
           },
           {
             "player_id": 165,
-            "count": 349,
-            "share": 0.0901
+            "count": 355,
+            "share": 0.0894
           },
           {
             "player_id": 426,
-            "count": 211,
-            "share": 0.0545
+            "count": 219,
+            "share": 0.0551
           },
           {
             "player_id": 399,
-            "count": 92,
-            "share": 0.0238
+            "count": 93,
+            "share": 0.0234
           },
           {
             "player_id": 379,
-            "count": 74,
+            "count": 76,
             "share": 0.0191
           },
           {
             "player_id": 154,
-            "count": 71,
-            "share": 0.0183
+            "count": 72,
+            "share": 0.0181
           },
           {
             "player_id": 124,
-            "count": 55,
-            "share": 0.0142
+            "count": 57,
+            "share": 0.0143
           },
           {
             "player_id": 40,
             "count": 49,
-            "share": 0.0127
+            "share": 0.0123
+          },
+          {
+            "player_id": 106,
+            "count": 43,
+            "share": 0.0108
           },
           {
             "player_id": 12,
             "count": 43,
-            "share": 0.0111
-          },
-          {
-            "player_id": 106,
-            "count": 42,
             "share": 0.0108
           }
         ],
         "mean_transfers": 0.805,
-        "transfers_observed": 3873,
-        "mean_transfer_cost": 0.819,
-        "transfer_cost_observed": 3873,
-        "mean_gw_points": 59.107,
-        "gw_points_observed": 3873
+        "transfers_observed": 3973,
+        "mean_transfer_cost": 0.826,
+        "transfer_cost_observed": 3973,
+        "mean_gw_points": 59.124,
+        "gw_points_observed": 3973
       },
       "elite_minus_control_chip_rate": {
-        "3xc": 0.3305,
-        "bboost": 0.0322,
+        "3xc": 0.3298,
+        "bboost": 0.0321,
         "freehit": 0.0107,
-        "none": -0.3499,
-        "wildcard": -0.0236
+        "none": -0.3484,
+        "wildcard": -0.0242
       },
       "comparison_available": true
     },
@@ -1004,86 +1004,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3892,
+        "n": 3992,
         "chip_counts": {
           "3xc": 38,
-          "bboost": 47,
+          "bboost": 49,
           "freehit": 37,
-          "none": 3700,
-          "wildcard": 70
+          "none": 3795,
+          "wildcard": 73
         },
         "chip_rates": {
-          "3xc": 0.0098,
-          "bboost": 0.0121,
-          "freehit": 0.0095,
+          "3xc": 0.0095,
+          "bboost": 0.0123,
+          "freehit": 0.0093,
           "none": 0.9507,
-          "wildcard": 0.018
+          "wildcard": 0.0183
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 2192,
-            "share": 0.5632
+            "count": 2251,
+            "share": 0.5639
           },
           {
             "player_id": 165,
-            "count": 614,
-            "share": 0.1578
+            "count": 631,
+            "share": 0.1581
           },
           {
             "player_id": 426,
-            "count": 194,
-            "share": 0.0498
+            "count": 201,
+            "share": 0.0504
           },
           {
             "player_id": 154,
-            "count": 151,
-            "share": 0.0388
+            "count": 153,
+            "share": 0.0383
           },
           {
             "player_id": 379,
-            "count": 94,
-            "share": 0.0242
+            "count": 97,
+            "share": 0.0243
           },
           {
             "player_id": 40,
-            "count": 58,
-            "share": 0.0149
+            "count": 60,
+            "share": 0.015
           },
           {
             "player_id": 399,
             "count": 55,
-            "share": 0.0141
+            "share": 0.0138
           },
           {
             "player_id": 106,
-            "count": 43,
+            "count": 44,
             "share": 0.011
           },
           {
             "player_id": 124,
             "count": 30,
-            "share": 0.0077
+            "share": 0.0075
           },
           {
-            "player_id": 12,
+            "player_id": 346,
             "count": 29,
-            "share": 0.0075
+            "share": 0.0073
           }
         ],
-        "mean_transfers": 0.681,
-        "transfers_observed": 3892,
-        "mean_transfer_cost": 0.636,
-        "transfer_cost_observed": 3892,
-        "mean_gw_points": 45.171,
-        "gw_points_observed": 3892
+        "mean_transfers": 0.685,
+        "transfers_observed": 3992,
+        "mean_transfer_cost": 0.638,
+        "transfer_cost_observed": 3992,
+        "mean_gw_points": 45.195,
+        "gw_points_observed": 3992
       },
       "elite_minus_control_chip_rate": {
-        "3xc": -0.0098,
-        "bboost": 0.0379,
-        "freehit": -0.0095,
+        "3xc": -0.0095,
+        "bboost": 0.0377,
+        "freehit": -0.0093,
         "none": -0.0007,
-        "wildcard": -0.018
+        "wildcard": -0.0183
       },
       "comparison_available": true
     },
@@ -1135,86 +1135,86 @@
         "gw_points_observed": 0
       },
       "control": {
-        "n": 3909,
+        "n": 4009,
         "chip_counts": {
           "3xc": 26,
-          "bboost": 41,
-          "freehit": 132,
-          "none": 3607,
-          "wildcard": 103
+          "bboost": 42,
+          "freehit": 138,
+          "none": 3695,
+          "wildcard": 108
         },
         "chip_rates": {
-          "3xc": 0.0067,
+          "3xc": 0.0065,
           "bboost": 0.0105,
-          "freehit": 0.0338,
-          "none": 0.9227,
-          "wildcard": 0.0263
+          "freehit": 0.0344,
+          "none": 0.9217,
+          "wildcard": 0.0269
         },
         "top_captains": [
           {
             "player_id": 411,
-            "count": 2440,
-            "share": 0.6242
+            "count": 2501,
+            "share": 0.6238
           },
           {
             "player_id": 165,
-            "count": 217,
-            "share": 0.0555
+            "count": 221,
+            "share": 0.0551
           },
           {
             "player_id": 166,
-            "count": 180,
-            "share": 0.046
+            "count": 184,
+            "share": 0.0459
           },
           {
             "player_id": 426,
-            "count": 160,
-            "share": 0.0409
+            "count": 166,
+            "share": 0.0414
           },
           {
             "player_id": 379,
-            "count": 120,
-            "share": 0.0307
+            "count": 124,
+            "share": 0.0309
           },
           {
             "player_id": 154,
-            "count": 105,
-            "share": 0.0269
+            "count": 109,
+            "share": 0.0272
           },
           {
             "player_id": 40,
-            "count": 67,
-            "share": 0.0171
+            "count": 70,
+            "share": 0.0175
+          },
+          {
+            "player_id": 68,
+            "count": 47,
+            "share": 0.0117
           },
           {
             "player_id": 106,
-            "count": 45,
-            "share": 0.0115
+            "count": 47,
+            "share": 0.0117
           },
           {
             "player_id": 79,
-            "count": 45,
-            "share": 0.0115
-          },
-          {
-            "player_id": 399,
-            "count": 45,
+            "count": 46,
             "share": 0.0115
           }
         ],
         "mean_transfers": 0.929,
-        "transfers_observed": 3909,
-        "mean_transfer_cost": 0.917,
-        "transfer_cost_observed": 3909,
-        "mean_gw_points": 47.729,
-        "gw_points_observed": 3909
+        "transfers_observed": 4009,
+        "mean_transfer_cost": 0.927,
+        "transfer_cost_observed": 4009,
+        "mean_gw_points": 47.758,
+        "gw_points_observed": 4009
       },
       "elite_minus_control_chip_rate": {
-        "3xc": -0.0067,
+        "3xc": -0.0065,
         "bboost": -0.0105,
-        "freehit": 0.1162,
-        "none": -0.1527,
-        "wildcard": 0.0537
+        "freehit": 0.1156,
+        "none": -0.1517,
+        "wildcard": 0.0531
       },
       "comparison_available": true
     }
