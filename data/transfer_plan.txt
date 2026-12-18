@@ -46,13 +46,12 @@ OUT? Tavernier (MID, BOU) | heuristic 4.81 | estimated budget ceiling £7.0m
   -> Lewis-Potter         BRE £5.6m | FDR 2.3 | rivals 0/12 | score +0.91
   -> Neto                 CHE £6.5m | FDR 2.3 | rivals 0/12 | score +0.66
 OUT? Isak (FWD, LIV) | heuristic 3.33 | estimated budget ceiling £9.4m
-  -> Calvert-Lewin        LEE £6.4m | FDR 2.7 | rivals 3/12 | score +2.42
   -> Mateta               CRY £6.4m | FDR 3.3 | rivals 2/12 | score +2.24
-  -> McBurnie             HUL £5.6m | FDR 4.0 | rivals 0/12 | score +1.90
+  -> Calvert-Lewin        LEE £6.4m | FDR 2.7 | rivals 3/12 | score +2.09
+  -> Evanilson            BOU £6.7m | FDR 2.3 | rivals 4/12 | score +0.94
 OUT? N.Jackson (FWD, AVL) | heuristic 4.95 | estimated budget ceiling £7.2m
-  -> Calvert-Lewin        LEE £6.4m | FDR 2.7 | rivals 3/12 | score +0.80
   -> Mateta               CRY £6.4m | FDR 3.3 | rivals 2/12 | score +0.62
-  -> McBurnie             HUL £5.6m | FDR 4.0 | rivals 0/12 | score +0.28
+  -> Calvert-Lewin        LEE £6.4m | FDR 2.7 | rivals 3/12 | score +0.47
 
 These are research candidates only. Do not execute without checking
 actual sale price, available free transfers, current squad and fixtures.

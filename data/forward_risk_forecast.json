@@ -1,7 +1,7 @@
 {
   "status": "exploratory_unvalidated_forward_risk_model",
   "gw": 16,
-  "created_at_utc": "2026-12-17T10:56:11.049843+00:00",
+  "created_at_utc": "2026-12-18T10:30:31.084568+00:00",
   "model_version": "forward-risk-0.5",
   "provisional_pre_gw_results": 0,
   "provisional_result_gameweeks": [],
@@ -384,54 +384,29 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 4.58,
-      "conservative_score": 3.14,
+      "expected_points_proxy": 4.51,
+      "conservative_score": 3.09,
       "availability_proxy": 0.83,
       "expected_minutes": 71.3,
       "sixty_plus_minute_rate_proxy": 0.71,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "club": "LEE",
-      "position": 4,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 4.41,
-      "conservative_score": 3.11,
-      "availability_proxy": 0.9,
-      "expected_minutes": 78.5,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -687,21 +662,29 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 4.11,
-      "conservative_score": 2.86,
+      "expected_points_proxy": 4.09,
+      "conservative_score": 2.83,
       "availability_proxy": 0.9,
       "expected_minutes": 79.1,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -797,39 +780,6 @@
       "news": ""
     },
     {
-      "id": 598,
-      "name": "Elvedi",
-      "club": "LEE",
-      "position": 2,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 4.06,
-      "conservative_score": 2.8,
-      "availability_proxy": 0.9,
-      "expected_minutes": 78.1,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 16,
       "name": "Madueke",
       "club": "ARS",
@@ -901,6 +851,47 @@
             "type": 2,
             "status": "i",
             "minutes": 350.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 598,
+      "name": "Elvedi",
+      "club": "LEE",
+      "position": 2,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 4.03,
+      "conservative_score": 2.78,
+      "availability_proxy": 0.9,
+      "expected_minutes": 78.1,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
           }
         ],
         "primary_gk_flag": false,
@@ -1038,21 +1029,29 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 3.96,
+      "expected_points_proxy": 3.95,
       "conservative_score": 2.72,
       "availability_proxy": 0.9,
       "expected_minutes": 79.1,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -1175,39 +1174,6 @@
         ],
         "primary_gk_flag": false,
         "review_required": true
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 332,
-      "name": "Justin",
-      "club": "LEE",
-      "position": 2,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.98,
-      "conservative_score": 2.6,
-      "availability_proxy": 0.9,
-      "expected_minutes": 73.2,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
       },
       "trend_label": "upturn",
       "status": "a",
@@ -2255,39 +2221,6 @@
       "news": ""
     },
     {
-      "id": 331,
-      "name": "Gudmundsson",
-      "club": "LEE",
-      "position": 2,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.52,
-      "conservative_score": 2.22,
-      "availability_proxy": 0.82,
-      "expected_minutes": 70.2,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 388,
       "name": "Guéhi",
       "club": "MCI",
@@ -2356,39 +2289,6 @@
         ],
         "primary_gk_flag": false,
         "review_required": true
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 339,
-      "name": "Longstaff",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.54,
-      "conservative_score": 2.18,
-      "availability_proxy": 0.88,
-      "expected_minutes": 67.1,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
       },
       "trend_label": "upturn",
       "status": "a",
@@ -2531,6 +2431,47 @@
         "review_required": false
       },
       "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 3.48,
+      "conservative_score": 2.13,
+      "availability_proxy": 0.88,
+      "expected_minutes": 67.1,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -4006,39 +3947,6 @@
       "news": ""
     },
     {
-      "id": 345,
-      "name": "Tanaka",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.98,
-      "conservative_score": 1.74,
-      "availability_proxy": 0.9,
-      "expected_minutes": 68.1,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 36,
       "name": "Maatsen",
       "club": "AVL",
@@ -4264,6 +4172,47 @@
         "review_required": false
       },
       "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 345,
+      "name": "Tanaka",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.94,
+      "conservative_score": 1.71,
+      "availability_proxy": 0.9,
+      "expected_minutes": 68.1,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -4876,39 +4825,6 @@
       "news": ""
     },
     {
-      "id": 338,
-      "name": "Ampadu",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.62,
-      "conservative_score": 1.59,
-      "availability_proxy": 0.9,
-      "expected_minutes": 79.1,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 194,
       "name": "Thomas-Asante",
       "club": "COV",
@@ -4936,6 +4852,47 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 338,
+      "name": "Ampadu",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.6,
+      "conservative_score": 1.57,
+      "availability_proxy": 0.9,
+      "expected_minutes": 79.1,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -5858,8 +5815,8 @@
         "review_required": false
       },
       "trend_label": "neutral",
-      "status": "d",
-      "news": "Hamstring injury - 50% chance of playing"
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date"
     },
     {
       "id": 630,
@@ -6395,6 +6352,47 @@
       "trend_label": "downturn",
       "status": "a",
       "news": ""
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "club": "LEE",
+      "position": 4,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.83,
+      "conservative_score": 1.29,
+      "availability_proxy": 0.59,
+      "expected_minutes": 51.0,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 1,
+      "teammate_attack_factor_experimental": 0.975,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "d",
+      "news": "Knock - 75% chance of playing"
     },
     {
       "id": 581,
@@ -7129,6 +7127,39 @@
       "news": ""
     },
     {
+      "id": 159,
+      "name": "Caicedo",
+      "club": "CHE",
+      "position": 3,
+      "opponents": [
+        "AVL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 218.5,
+        "next_kickoff_gap_hours": 138.0,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.32,
+      "conservative_score": 1.18,
+      "availability_proxy": 0.89,
+      "expected_minutes": 71.8,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 1.006,
+      "defense_trend": 1.042,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 75,
       "name": "Christie",
       "club": "BOU",
@@ -7236,39 +7267,6 @@
       "news": ""
     },
     {
-      "id": 282,
-      "name": "Giles",
-      "club": "HUL",
-      "position": 2,
-      "opponents": [
-        "MCI"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 115.0,
-        "next_kickoff_gap_hours": 170.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.6,
-      "conservative_score": 1.14,
-      "availability_proxy": 0.9,
-      "expected_minutes": 57.5,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.113,
-      "defense_trend": 0.947,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 6,
       "name": "Saliba",
       "club": "ARS",
@@ -7333,6 +7331,47 @@
       "trend_label": "upturn",
       "status": "a",
       "news": ""
+    },
+    {
+      "id": 332,
+      "name": "Justin",
+      "club": "LEE",
+      "position": 2,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.82,
+      "conservative_score": 1.13,
+      "availability_proxy": 0.59,
+      "expected_minutes": 47.5,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 1,
+      "teammate_attack_factor_experimental": 0.975,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "d",
+      "news": "Knock - 75% chance of playing"
     },
     {
       "id": 412,
@@ -7604,7 +7643,7 @@
       },
       "trend_label": "upturn",
       "status": "d",
-      "news": "Hamstring injury - 50% chance of playing"
+      "news": "Hamstring injury - 75% chance of playing"
     },
     {
       "id": 247,
@@ -8337,6 +8376,47 @@
       "trend_label": "downturn",
       "status": "a",
       "news": ""
+    },
+    {
+      "id": 331,
+      "name": "Gudmundsson",
+      "club": "LEE",
+      "position": 2,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.42,
+      "conservative_score": 0.86,
+      "availability_proxy": 0.54,
+      "expected_minutes": 45.6,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "d",
+      "news": "Knock - 75% chance of playing"
     },
     {
       "id": 207,
@@ -9283,39 +9363,6 @@
       "news": "Illness - 75% chance of playing"
     },
     {
-      "id": 260,
-      "name": "Wilson",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.22,
-      "conservative_score": 0.66,
-      "availability_proxy": 0.88,
-      "expected_minutes": 47.0,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.8,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 593,
       "name": "Dedić",
       "club": "NEW",
@@ -9378,6 +9425,47 @@
         "review_required": false
       },
       "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 260,
+      "name": "Wilson",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.19,
+      "conservative_score": 0.64,
+      "availability_proxy": 0.88,
+      "expected_minutes": 47.0,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.8,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
       "status": "a",
       "news": ""
     },
@@ -9446,39 +9534,6 @@
       "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 1.045,
       "defense_trend": 1.16,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 335,
-      "name": "Stach",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.24,
-      "conservative_score": 0.58,
-      "availability_proxy": 0.82,
-      "expected_minutes": 42.2,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.8,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
       "defensive_absence_flags": {
         "key_defensive_absences": [],
         "primary_gk_flag": false,
@@ -9588,6 +9643,47 @@
       "news": ""
     },
     {
+      "id": 335,
+      "name": "Stach",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.21,
+      "conservative_score": 0.56,
+      "availability_proxy": 0.82,
+      "expected_minutes": 42.2,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.8,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 551,
       "name": "N.Angulo",
       "club": "SUN",
@@ -9691,8 +9787,8 @@
         "review_required": false
       },
       "trend_label": "upturn",
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing"
+      "status": "i",
+      "news": "Thigh injury - Unknown return date"
     },
     {
       "id": 357,
@@ -10044,21 +10140,29 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.95,
-      "conservative_score": 0.49,
+      "expected_points_proxy": 1.94,
+      "conservative_score": 0.48,
       "availability_proxy": 0.63,
       "expected_minutes": 37.1,
       "sixty_plus_minute_rate_proxy": 0.29,
       "cameo_rate": 0.2,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -10312,39 +10416,6 @@
       "news": "Illness - 75% chance of playing"
     },
     {
-      "id": 336,
-      "name": "Okafor",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.0,
-      "conservative_score": 0.38,
-      "availability_proxy": 0.53,
-      "expected_minutes": 38.1,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "i",
-      "news": "Thigh injury - Expected back 1 Jan"
-    },
-    {
       "id": 12,
       "name": "Saka",
       "club": "ARS",
@@ -10411,6 +10482,47 @@
       "news": ""
     },
     {
+      "id": 336,
+      "name": "Okafor",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.97,
+      "conservative_score": 0.36,
+      "availability_proxy": 0.53,
+      "expected_minutes": 38.1,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "i",
+      "news": "Thigh injury - Expected back 1 Jan"
+    },
+    {
       "id": 120,
       "name": "Svoboda",
       "club": "BHA",
@@ -10471,14 +10583,22 @@
       "sixty_plus_minute_rate_proxy": 0.29,
       "cameo_rate": 0.4,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -10813,39 +10933,6 @@
       "news": ""
     },
     {
-      "id": 347,
-      "name": "Nmecha",
-      "club": "LEE",
-      "position": 4,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.89,
-      "conservative_score": 0.25,
-      "availability_proxy": 0.78,
-      "expected_minutes": 36.4,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.8,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 491,
       "name": "Igor Jesus",
       "club": "NFO",
@@ -10918,6 +11005,47 @@
             "type": 2,
             "status": "d",
             "minutes": 1098.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 347,
+      "name": "Nmecha",
+      "club": "LEE",
+      "position": 4,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.86,
+      "conservative_score": 0.22,
+      "availability_proxy": 0.78,
+      "expected_minutes": 36.4,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.8,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
           }
         ],
         "primary_gk_flag": false,
@@ -11257,39 +11385,6 @@
       "news": ""
     },
     {
-      "id": 343,
-      "name": "James",
-      "club": "LEE",
-      "position": 3,
-      "opponents": [
-        "FUL"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 165.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.68,
-      "conservative_score": 0.14,
-      "availability_proxy": 0.55,
-      "expected_minutes": 33.2,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.115,
-      "defense_trend": 1.041,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [],
-        "primary_gk_flag": false,
-        "review_required": false
-      },
-      "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 620,
       "name": "Diouf",
       "club": "BRE",
@@ -11470,6 +11565,47 @@
       "news": ""
     },
     {
+      "id": 343,
+      "name": "James",
+      "club": "LEE",
+      "position": 3,
+      "opponents": [
+        "FUL"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 165.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.65,
+      "conservative_score": 0.12,
+      "availability_proxy": 0.55,
+      "expected_minutes": 33.2,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.115,
+      "defense_trend": 1.041,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 455,
       "name": "Tonali",
       "club": "TOT",
@@ -11618,37 +11754,37 @@
       "news": "Knee injury - 75% chance of playing"
     },
     {
-      "id": 159,
-      "name": "Caicedo",
-      "club": "CHE",
-      "position": 3,
+      "id": 282,
+      "name": "Giles",
+      "club": "HUL",
+      "position": 2,
       "opponents": [
-        "AVL"
+        "MCI"
       ],
       "fixture_rest": {
-        "rest_before_kickoff_hours": 218.5,
-        "next_kickoff_gap_hours": 138.0,
+        "rest_before_kickoff_hours": 115.0,
+        "next_kickoff_gap_hours": 170.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.52,
-      "conservative_score": 0.07,
+      "expected_points_proxy": 1.85,
+      "conservative_score": 0.06,
       "availability_proxy": 0.58,
-      "expected_minutes": 46.7,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
+      "expected_minutes": 37.4,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.6,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.006,
-      "defense_trend": 1.042,
+      "key_teammates_unavailable": 1,
+      "teammate_attack_factor_experimental": 0.975,
+      "attack_trend": 1.113,
+      "defense_trend": 0.947,
       "defensive_absence_flags": {
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
       },
-      "trend_label": "neutral",
-      "status": "d",
-      "news": "Back injury - 75% chance of playing"
+      "trend_label": "upturn",
+      "status": "i",
+      "news": "Calf injury - Expected back 26 Dec"
     },
     {
       "id": 37,
@@ -11721,8 +11857,8 @@
         "review_required": false
       },
       "trend_label": "neutral",
-      "status": "i",
-      "news": "Thigh injury - Unknown return date"
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing"
     },
     {
       "id": 255,
@@ -12689,14 +12825,22 @@
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.2,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "a",
@@ -13962,8 +14106,8 @@
         "review_required": false
       },
       "trend_label": "neutral",
-      "status": "i",
-      "news": "Muscular injury - Expected back 26 Dec"
+      "status": "d",
+      "news": "Muscular injury - 75% chance of playing"
     },
     {
       "id": 240,
@@ -14273,21 +14417,29 @@
         "next_kickoff_gap_hours": 165.5,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.16,
+      "expected_points_proxy": 1.15,
       "conservative_score": -0.72,
       "availability_proxy": 0.52,
       "expected_minutes": 27.7,
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.8,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.115,
       "defense_trend": 1.041,
       "defensive_absence_flags": {
-        "key_defensive_absences": [],
+        "key_defensive_absences": [
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "status": "d",
+            "minutes": 1271.0
+          }
+        ],
         "primary_gk_flag": false,
-        "review_required": false
+        "review_required": true
       },
       "trend_label": "upturn",
       "status": "i",

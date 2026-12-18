@@ -340,24 +340,6 @@
       "vs_mbeumo_next_gw_proxy": -0.02
     },
     {
-      "id": 339,
-      "name": "Longstaff",
-      "club": "LEE",
-      "next_opponent": [
-        "FUL"
-      ],
-      "model_proxy_xpts": 3.54,
-      "conservative_score": 2.18,
-      "expected_minutes": 67.1,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 4.8,
-      "vs_mbeumo_next_gw_proxy": -0.03
-    },
-    {
       "id": 67,
       "name": "Rayan",
       "club": "BOU",
@@ -374,6 +356,24 @@
       "owned_by_leader": false,
       "current_market_price": 6.3,
       "vs_mbeumo_next_gw_proxy": -0.06
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "club": "LEE",
+      "next_opponent": [
+        "FUL"
+      ],
+      "model_proxy_xpts": 3.48,
+      "conservative_score": 2.13,
+      "expected_minutes": 67.1,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 4.8,
+      "vs_mbeumo_next_gw_proxy": -0.09
     },
     {
       "id": 601,

@@ -50,13 +50,13 @@ Only players with >=180 season minutes and non-unavailable status.
     Ødegaard            ARS £6.7m | rivals  0/12 | score 5.00
   FWD:
     Mateta              CRY £6.4m | rivals  2/12 | score 6.07
-    McBurnie            HUL £5.6m | rivals  0/12 | score 6.01
-    Calvert-Lewin       LEE £6.4m | rivals  3/12 | score 5.97
+    Calvert-Lewin       LEE £6.4m | rivals  3/12 | score 5.63
     Muniz               FUL £5.3m | rivals  0/12 | score 4.89
-    Emegha              CHE £4.9m | rivals  0/12 | score 4.62
     Evanilson           BOU £6.7m | rivals  4/12 | score 4.32
     Havertz             ARS £7.4m | rivals  0/12 | score 4.19
     Barry               EVE £5.7m | rivals  2/12 | score 4.18
+    Thomas-Asante       COV £5.0m | rivals  0/12 | score 3.91
+    Isidor              SUN £5.3m | rivals  0/12 | score 3.87
   GKP:
     Tzolakis            HUL £4.7m | rivals  6/12 | score 6.51
     Kelleher            BRE £5.0m | rivals  0/12 | score 5.74
