@@ -1,10 +1,10 @@
 {
   "target_gw": 16,
-  "forecast_captured_at_utc": "2026-12-18T09:53:57.516945+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-18.json",
+  "forecast_captured_at_utc": "2026-12-19T09:29:12.563019+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-19.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 15,
-  "expected_xi_points_with_captain": 61.044,
+  "expected_xi_points_with_captain": 61.63,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -68,6 +68,32 @@
       ]
     },
     {
+      "player_id": 112,
+      "name": "Van Hecke",
+      "team_id": 19,
+      "position_id": 2,
+      "price_tenths_million": 52,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 14,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 3.52,
+      "baseline_expected_points": 3.629,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
+    {
       "player_id": 8,
       "name": "Calafiori",
       "team_id": 1,
@@ -90,32 +116,6 @@
           "starts": 4,
           "matches": 5,
           "factor": 0.97
-        }
-      ]
-    },
-    {
-      "player_id": 31,
-      "name": "Konsa",
-      "team_id": 1,
-      "position_id": 2,
-      "price_tenths_million": 46,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 16,
-          "home": true,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 2.934,
-      "baseline_expected_points": 3.121,
-      "context_factor": 0.94,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 3,
-          "matches": 5,
-          "factor": 0.94
         }
       ]
     },
@@ -410,28 +410,28 @@
       ]
     },
     {
-      "player_id": 112,
-      "name": "Van Hecke",
-      "team_id": 19,
+      "player_id": 31,
+      "name": "Konsa",
+      "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 53,
-      "availability": 0.75,
+      "price_tenths_million": 46,
+      "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 14,
-          "home": false,
-          "difficulty": 4
+          "opponent": 16,
+          "home": true,
+          "difficulty": 2
         }
       ],
-      "expected_points": 2.64,
-      "baseline_expected_points": 2.722,
-      "context_factor": 0.97,
+      "expected_points": 2.934,
+      "baseline_expected_points": 3.121,
+      "context_factor": 0.94,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 3,
           "matches": 5,
-          "factor": 0.97
+          "factor": 0.94
         }
       ]
     },
