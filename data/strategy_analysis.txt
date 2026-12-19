@@ -25,7 +25,7 @@ Rival captain choices in the completed GW:
   Tavernier              MID rivals  8/12 | score  4.88
   Barnes                 MID rivals  9/12 | score  6.54
   N.Jackson              FWD rivals  9/12 | score  5.54
-  Van Hecke              DEF rivals  9/12 | score  3.57
+  Van Hecke              DEF rivals  9/12 | score  3.73
   De Cuyper              DEF rivals 10/12 | score  4.21
   Haaland                FWD rivals 10/12 | score  6.38
 \nPotential DIFFERENTIALS (not purchase recommendations):
@@ -52,7 +52,7 @@ Only players with >=180 season minutes and non-unavailable status.
     Mateta              CRY £6.4m | rivals  2/12 | score 6.07
     Calvert-Lewin       LEE £6.4m | rivals  3/12 | score 5.63
     Muniz               FUL £5.3m | rivals  0/12 | score 4.89
-    Evanilson           BOU £6.7m | rivals  4/12 | score 4.32
+    Evanilson           BOU £6.8m | rivals  4/12 | score 4.32
     Havertz             ARS £7.4m | rivals  0/12 | score 4.19
     Barry               EVE £5.7m | rivals  2/12 | score 4.18
     Thomas-Asante       COV £5.0m | rivals  0/12 | score 3.91

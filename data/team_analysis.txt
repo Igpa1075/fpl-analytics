@@ -7,7 +7,7 @@ Slot Player                 Club  Pos     £m  Form   PPG  Score Status
 ---------------------------------------------------------------------------------
    1 Verbruggen             BHA   GKP    4.9   5.0   5.5   5.15 a
    2 De Cuyper              BHA   DEF    5.7   3.2   6.1   4.07 a
-   3 Van Hecke              TOT   DEF    5.3   3.0   5.1   3.47 d
+   3 Van Hecke              TOT   DEF    5.2   3.0   5.1   3.63 a
    4 Calafiori              ARS   DEF    5.6   1.6   4.6   2.50 a
    5 Barnes (VC)            NEW   MID    6.5   7.2   5.3   6.63 a
    6 Rudoni                 COV   MID    5.1   6.4   4.7   5.89 a
@@ -25,7 +25,7 @@ Suggested XI based on the heuristic (review injury/news before deadline):
 Formation: 3-5-2
   GKP Verbruggen             BHA  score 5.15
   DEF De Cuyper              BHA  score 4.07
-  DEF Van Hecke              TOT  score 3.47
+  DEF Van Hecke              TOT  score 3.63
   DEF Calafiori              ARS  score 2.50
   MID Barnes                 NEW  score 6.63
   MID Rudoni                 COV  score 5.89

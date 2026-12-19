@@ -26,7 +26,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 384,Donnarumma,MCI,1,5,5,100.0,VERY_STABLE,1350,54
 598,Elvedi,LEE,2,5,5,100.0,VERY_STABLE,1118,45
 591,Enciso,IPS,3,5,5,100.0,VERY_STABLE,1230,55
-79,Evanilson,BOU,4,5,5,100.0,VERY_STABLE,1250,67
+79,Evanilson,BOU,4,5,5,100.0,VERY_STABLE,1250,68
 4,Gabriel,ARS,2,5,5,100.0,VERY_STABLE,1350,83
 239,Garner,EVE,3,5,5,100.0,VERY_STABLE,1222,60
 480,Gibbs-White,NFO,3,5,5,100.0,VERY_STABLE,1260,80
@@ -57,7 +57,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 267,Lukić,IPS,3,5,5,100.0,VERY_STABLE,874,49
 36,Maatsen,AVL,2,5,5,100.0,VERY_STABLE,1055,44
 16,Madueke,ARS,3,5,5,100.0,VERY_STABLE,815,62
-53,Manzambi,AVL,3,5,5,100.0,VERY_STABLE,794,63
+53,Manzambi,AVL,3,5,5,100.0,VERY_STABLE,794,62
 28,Martinez,CHE,1,5,5,100.0,VERY_STABLE,974,49
 586,Mendy,HUL,2,5,5,100.0,VERY_STABLE,969,41
 656,Mfuni,COV,2,5,5,100.0,VERY_STABLE,757,40
@@ -100,7 +100,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 572,Tzolakis,HUL,1,5,5,100.0,VERY_STABLE,1350,47
 85,Van den Berg,BRE,2,5,5,100.0,VERY_STABLE,768,49
 109,Verbruggen,BHA,1,5,5,100.0,VERY_STABLE,1350,49
-504,Vuskovic,BHA,2,5,5,100.0,VERY_STABLE,1290,55
+504,Vuskovic,BHA,2,5,5,100.0,VERY_STABLE,1290,56
 300,Walton,IPS,1,5,5,100.0,VERY_STABLE,990,44
 210,Wharton,CRY,3,5,5,100.0,VERY_STABLE,1330,53
 366,Wirtz,LIV,3,5,5,100.0,VERY_STABLE,1231,81
@@ -115,7 +115,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 8,Calafiori,ARS,2,5,4,80.0,STABLE,1032,56
 149,Colwill,CHE,2,5,4,80.0,STABLE,1140,48
 289,Crooks,HUL,3,5,4,80.0,STABLE,695,43
-417,Dalot,MUN,2,5,4,80.0,STABLE,1083,47
+417,Dalot,MUN,2,5,4,80.0,STABLE,1083,46
 167,Delap,NFO,4,5,4,80.0,STABLE,993,53
 153,Disasi,CRY,2,5,4,80.0,STABLE,769,44
 400,Doku,MCI,3,5,4,80.0,STABLE,746,74
@@ -138,7 +138,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 45,McGinn,AVL,3,5,4,80.0,STABLE,1154,54
 237,Ndiaye,MCI,3,5,4,80.0,STABLE,1079,56
 156,Neto,CHE,3,5,4,80.0,STABLE,1116,65
-336,Okafor,LEE,3,5,4,80.0,STABLE,735,57
+336,Okafor,LEE,3,5,4,80.0,STABLE,735,56
 465,Osula,NEW,4,5,4,80.0,STABLE,665,58
 34,Pau,AVL,2,5,4,80.0,STABLE,845,44
 499,Pedro Porro,TOT,2,5,4,80.0,STABLE,647,53
@@ -151,9 +151,9 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 256,Tete,FUL,2,5,4,80.0,STABLE,511,44
 642,Thomas,HUL,3,5,4,80.0,STABLE,620,55
 188,Torp,COV,3,5,4,80.0,STABLE,548,52
-112,Van Hecke,TOT,2,5,4,80.0,STABLE,1215,53
+112,Van Hecke,TOT,2,5,4,80.0,STABLE,1215,52
 503,Van de Ven,TOT,2,5,4,80.0,STABLE,1096,50
-356,Virgil,LIV,2,5,4,80.0,STABLE,1260,65
+356,Virgil,LIV,2,5,4,80.0,STABLE,1260,64
 601,Williams-Barnett,TOT,3,5,4,80.0,STABLE,340,44
 460,Willock,NEW,3,5,4,80.0,STABLE,844,50
 489,Yates,NFO,3,5,4,80.0,STABLE,367,43
@@ -185,7 +185,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 391,Gvardiol,MCI,2,5,3,60.0,MODERATE,1006,55
 491,Igor Jesus,NFO,4,5,3,60.0,MODERATE,526,56
 5,J.Timber,ARS,2,5,3,60.0,MODERATE,634,65
-268,King,FUL,3,5,3,60.0,MODERATE,1063,52
+268,King,FUL,3,5,3,60.0,MODERATE,1063,51
 70,Kluivert,BOU,3,5,3,60.0,MODERATE,769,59
 31,Konsa,ARS,2,5,3,60.0,MODERATE,1001,46
 372,Mac Allister,LIV,3,5,3,60.0,MODERATE,1007,54
@@ -258,7 +258,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 397,Semenyo,MCI,3,5,2,40.0,ROTATION_OR_ABSENCE,691,81
 222,Strand Larsen,CRY,4,5,2,40.0,ROTATION_OR_ABSENCE,712,59
 229,Tarkowski,EVE,2,5,2,40.0,ROTATION_OR_ABSENCE,1029,61
-106,Thiago,BRE,4,5,2,40.0,ROTATION_OR_ABSENCE,1004,77
+106,Thiago,BRE,4,5,2,40.0,ROTATION_OR_ABSENCE,1004,78
 557,Tzolis,ARS,3,5,2,40.0,ROTATION_OR_ABSENCE,682,60
 506,Udogie,TOT,2,5,2,40.0,ROTATION_OR_ABSENCE,342,44
 136,Welbeck,CHE,4,5,2,40.0,ROTATION_OR_ABSENCE,310,57
@@ -456,7 +456,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 595,Gozo,CRY,3,5,0,0.0,ROTATION_OR_ABSENCE,36,48
 654,Graham,EVE,3,5,0,0.0,ROTATION_OR_ABSENCE,0,44
 371,Gravenberch,LIV,3,5,0,0.0,ROTATION_OR_ABSENCE,341,58
-124,Groß,BHA,3,5,0,0.0,ROTATION_OR_ABSENCE,1330,63
+124,Groß,BHA,3,5,0,0.0,ROTATION_OR_ABSENCE,1330,64
 344,Gruev,LEE,3,5,0,0.0,ROTATION_OR_ABSENCE,11,50
 671,Gunter,TOT,1,5,0,0.0,ROTATION_OR_ABSENCE,0,40
 297,Gyabi,HUL,3,5,0,0.0,ROTATION_OR_ABSENCE,0,44
@@ -514,7 +514,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 179,Latibeaudiere,COV,2,5,0,0.0,ROTATION_OR_ABSENCE,1,39
 251,Lecomte,FUL,1,5,0,0.0,ROTATION_OR_ABSENCE,0,39
 363,Leoni,LIV,2,5,0,0.0,ROTATION_OR_ABSENCE,0,39
-395,Lewis,MCI,2,5,0,0.0,ROTATION_OR_ABSENCE,101,43
+395,Lewis,MCI,2,5,0,0.0,ROTATION_OR_ABSENCE,101,42
 7,Lewis-Skelly,ARS,3,5,0,0.0,ROTATION_OR_ABSENCE,501,52
 603,Lienou,LEE,2,5,0,0.0,ROTATION_OR_ABSENCE,0,40
 276,Lo-Tutala,HUL,1,5,0,0.0,ROTATION_OR_ABSENCE,0,40

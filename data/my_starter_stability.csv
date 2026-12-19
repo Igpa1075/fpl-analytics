@@ -12,5 +12,5 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 109,Verbruggen,BHA,1,5,5,100.0,VERY_STABLE,1350,49
 8,Calafiori,ARS,2,5,4,80.0,STABLE,1032,56
 68,Tavernier,BOU,3,5,4,80.0,STABLE,1194,69
-112,Van Hecke,TOT,2,5,4,80.0,STABLE,1215,53
+112,Van Hecke,TOT,2,5,4,80.0,STABLE,1215,52
 31,Konsa,ARS,2,5,3,60.0,MODERATE,1001,46

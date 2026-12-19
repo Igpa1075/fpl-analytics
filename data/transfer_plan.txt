@@ -29,10 +29,10 @@ OUT? Ouattara (DEF, IPS) | heuristic 1.45 | estimated budget ceiling £4.1m
   -> O'Nien               SUN £3.9m | FDR 2.7 | rivals 0/12 | score +3.67
   -> Hume                 SUN £4.1m | FDR 2.7 | rivals 1/12 | score +3.24
   -> Mendy                HUL £4.1m | FDR 4.0 | rivals 1/12 | score +3.15
-OUT? Van Hecke (DEF, TOT) | heuristic 3.19 | estimated budget ceiling £5.4m
-  -> O'Nien               SUN £3.9m | FDR 2.7 | rivals 0/12 | score +1.93
-  -> Ajayi                HUL £4.2m | FDR 4.0 | rivals 0/12 | score +1.66
-  -> Elvedi               LEE £4.5m | FDR 2.7 | rivals 0/12 | score +1.57
+OUT? Van Hecke (DEF, TOT) | heuristic 3.34 | estimated budget ceiling £5.3m
+  -> O'Nien               SUN £3.9m | FDR 2.7 | rivals 0/12 | score +1.79
+  -> Ajayi                HUL £4.2m | FDR 4.0 | rivals 0/12 | score +1.52
+  -> Elvedi               LEE £4.5m | FDR 2.7 | rivals 0/12 | score +1.43
 OUT? Dewsbury-Hall (MID, EVE) | heuristic 4.11 | estimated budget ceiling £6.8m
   -> O.Dango              BRE £6.3m | FDR 2.3 | rivals 0/12 | score +1.79
   -> Lewis-Potter         BRE £5.6m | FDR 2.3 | rivals 0/12 | score +1.62
@@ -48,7 +48,7 @@ OUT? Tavernier (MID, BOU) | heuristic 4.81 | estimated budget ceiling £7.0m
 OUT? Isak (FWD, LIV) | heuristic 3.33 | estimated budget ceiling £9.4m
   -> Mateta               CRY £6.4m | FDR 3.3 | rivals 2/12 | score +2.24
   -> Calvert-Lewin        LEE £6.4m | FDR 2.7 | rivals 3/12 | score +2.09
-  -> Evanilson            BOU £6.7m | FDR 2.3 | rivals 4/12 | score +0.94
+  -> Evanilson            BOU £6.8m | FDR 2.3 | rivals 4/12 | score +0.94
 OUT? N.Jackson (FWD, AVL) | heuristic 4.95 | estimated budget ceiling £7.2m
   -> Mateta               CRY £6.4m | FDR 3.3 | rivals 2/12 | score +0.62
   -> Calvert-Lewin        LEE £6.4m | FDR 2.7 | rivals 3/12 | score +0.47

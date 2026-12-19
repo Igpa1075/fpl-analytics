@@ -251,7 +251,7 @@
       "opponents": [
         "LIV"
       ],
-      "model_points_proxy": 2.33,
+      "model_points_proxy": 3.27,
       "rest": {
         "rest_before_hours": 117.5,
         "rest_after_hours": 165.5,
@@ -299,8 +299,8 @@
         "cameos_under_60_last_five": 1,
         "minutes_archive_stale": false
       },
-      "fpl_status": "d",
-      "news": "Illness - 75% chance of playing"
+      "fpl_status": "a",
+      "news": ""
     },
     {
       "id": 115,
