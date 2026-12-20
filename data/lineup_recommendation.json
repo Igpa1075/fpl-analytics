@@ -1,10 +1,10 @@
 {
-  "target_gw": 16,
-  "forecast_captured_at_utc": "2026-12-19T09:29:12.563019+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-19.json",
+  "target_gw": 17,
+  "forecast_captured_at_utc": "2026-12-20T09:36:50.174373+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-20.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
-  "squad_event": 15,
-  "expected_xi_points_with_captain": 61.63,
+  "squad_event": 16,
+  "expected_xi_points_with_captain": 62.79,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -20,13 +20,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 12,
-          "home": true,
+          "opponent": 10,
+          "home": false,
           "difficulty": 2
         }
       ],
-      "expected_points": 5.643,
-      "baseline_expected_points": 5.643,
+      "expected_points": 5.168,
+      "baseline_expected_points": 5.168,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -42,17 +42,17 @@
       "name": "De Cuyper",
       "team_id": 5,
       "position_id": 2,
-      "price_tenths_million": 57,
+      "price_tenths_million": 58,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 12,
-          "home": true,
+          "opponent": 10,
+          "home": false,
           "difficulty": 2
         }
       ],
-      "expected_points": 5.06,
-      "baseline_expected_points": 4.865,
+      "expected_points": 4.751,
+      "baseline_expected_points": 4.568,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -68,28 +68,28 @@
       ]
     },
     {
-      "player_id": 112,
-      "name": "Van Hecke",
-      "team_id": 19,
+      "player_id": 539,
+      "name": "O'Nien",
+      "team_id": 20,
       "position_id": 2,
-      "price_tenths_million": 52,
+      "price_tenths_million": 39,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 14,
+          "opponent": 9,
           "home": false,
-          "difficulty": 4
+          "difficulty": 3
         }
       ],
-      "expected_points": 3.52,
-      "baseline_expected_points": 3.629,
-      "context_factor": 0.97,
+      "expected_points": 4.492,
+      "baseline_expected_points": 4.492,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.97
+          "factor": 1.0
         }
       ]
     },
@@ -102,13 +102,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 16,
-          "home": true,
+          "opponent": 8,
+          "home": false,
           "difficulty": 2
         }
       ],
-      "expected_points": 3.09,
-      "baseline_expected_points": 3.186,
+      "expected_points": 2.918,
+      "baseline_expected_points": 3.008,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -128,13 +128,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 4,
-          "home": false,
+          "opponent": 15,
+          "home": true,
           "difficulty": 4
         }
       ],
-      "expected_points": 5.837,
-      "baseline_expected_points": 5.837,
+      "expected_points": 7.079,
+      "baseline_expected_points": 7.079,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -154,13 +154,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 3,
-          "home": false,
+          "opponent": 6,
+          "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 5.635,
-      "baseline_expected_points": 5.635,
+      "expected_points": 5.205,
+      "baseline_expected_points": 5.205,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -180,13 +180,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 9,
-          "home": true,
+          "opponent": 16,
+          "home": false,
           "difficulty": 3
         }
       ],
-      "expected_points": 5.24,
-      "baseline_expected_points": 5.24,
+      "expected_points": 4.745,
+      "baseline_expected_points": 4.745,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -206,13 +206,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 7,
-          "home": true,
-          "difficulty": 2
+          "opponent": 19,
+          "home": false,
+          "difficulty": 3
         }
       ],
-      "expected_points": 5.196,
-      "baseline_expected_points": 5.357,
+      "expected_points": 4.564,
+      "baseline_expected_points": 4.705,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -232,13 +232,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 18,
-          "home": false,
-          "difficulty": 3
+          "opponent": 20,
+          "home": true,
+          "difficulty": 2
         }
       ],
-      "expected_points": 4.425,
-      "baseline_expected_points": 4.425,
+      "expected_points": 4.363,
+      "baseline_expected_points": 4.363,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -254,17 +254,17 @@
       "name": "Haaland",
       "team_id": 15,
       "position_id": 4,
-      "price_tenths_million": 158,
+      "price_tenths_million": 159,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 11,
-          "home": true,
+          "opponent": 17,
+          "home": false,
           "difficulty": 3
         }
       ],
-      "expected_points": 6.425,
-      "baseline_expected_points": 6.425,
+      "expected_points": 7.21,
+      "baseline_expected_points": 7.21,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -284,13 +284,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 6,
-          "home": false,
-          "difficulty": 4
+          "opponent": 13,
+          "home": true,
+          "difficulty": 3
         }
       ],
-      "expected_points": 5.134,
-      "baseline_expected_points": 5.134,
+      "expected_points": 5.085,
+      "baseline_expected_points": 5.085,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -307,17 +307,17 @@
     "name": "Haaland",
     "team_id": 15,
     "position_id": 4,
-    "price_tenths_million": 158,
+    "price_tenths_million": 159,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 11,
-        "home": true,
+        "opponent": 17,
+        "home": false,
         "difficulty": 3
       }
     ],
-    "expected_points": 6.425,
-    "baseline_expected_points": 6.425,
+    "expected_points": 7.21,
+    "baseline_expected_points": 7.21,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -337,13 +337,13 @@
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 4,
-        "home": false,
+        "opponent": 15,
+        "home": true,
         "difficulty": 4
       }
     ],
-    "expected_points": 5.837,
-    "baseline_expected_points": 5.837,
+    "expected_points": 7.079,
+    "baseline_expected_points": 7.079,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -364,13 +364,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 13,
-          "home": false,
+          "opponent": 5,
+          "home": true,
           "difficulty": 4
         }
       ],
-      "expected_points": 2.093,
-      "baseline_expected_points": 2.093,
+      "expected_points": 2.673,
+      "baseline_expected_points": 2.673,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -388,17 +388,17 @@
       "name": "Isak",
       "team_id": 14,
       "position_id": 4,
-      "price_tenths_million": 93,
+      "price_tenths_million": 92,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 19,
-          "home": true,
+          "opponent": 11,
+          "home": false,
           "difficulty": 3
         }
       ],
-      "expected_points": 3.815,
-      "baseline_expected_points": 3.815,
+      "expected_points": 3.67,
+      "baseline_expected_points": 3.67,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -418,13 +418,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 16,
-          "home": true,
+          "opponent": 8,
+          "home": false,
           "difficulty": 2
         }
       ],
-      "expected_points": 2.934,
-      "baseline_expected_points": 3.121,
+      "expected_points": 2.822,
+      "baseline_expected_points": 3.002,
       "context_factor": 0.94,
       "context_signals": [
         {
@@ -444,13 +444,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 5,
-          "home": false,
-          "difficulty": 4
+          "opponent": 4,
+          "home": true,
+          "difficulty": 3
         }
       ],
-      "expected_points": 1.559,
-      "baseline_expected_points": 1.559,
+      "expected_points": 1.585,
+      "baseline_expected_points": 1.585,
       "context_factor": 1.0,
       "context_signals": [
         {
