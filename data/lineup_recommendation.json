@@ -1,10 +1,10 @@
 {
   "target_gw": 17,
-  "forecast_captured_at_utc": "2026-12-21T10:57:32.478470+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-21.json",
+  "forecast_captured_at_utc": "2026-12-22T10:33:59.924981+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-22.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 16,
-  "expected_xi_points_with_captain": 65.663,
+  "expected_xi_points_with_captain": 66.844,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -16,7 +16,7 @@
       "name": "Verbruggen",
       "team_id": 5,
       "position_id": 1,
-      "price_tenths_million": 49,
+      "price_tenths_million": 50,
       "availability": 1.0,
       "fixtures": [
         {
@@ -81,8 +81,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 4.665,
-      "baseline_expected_points": 4.665,
+      "expected_points": 4.555,
+      "baseline_expected_points": 4.555,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -98,7 +98,7 @@
       "name": "Calafiori",
       "team_id": 1,
       "position_id": 2,
-      "price_tenths_million": 56,
+      "price_tenths_million": 55,
       "availability": 1.0,
       "fixtures": [
         {
@@ -107,8 +107,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 2.918,
-      "baseline_expected_points": 3.008,
+      "expected_points": 2.975,
+      "baseline_expected_points": 3.067,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -133,34 +133,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 7.079,
-      "baseline_expected_points": 7.079,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 183,
-      "name": "Rudoni",
-      "team_id": 7,
-      "position_id": 3,
-      "price_tenths_million": 51,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 6,
-          "home": true,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 5.205,
-      "baseline_expected_points": 5.205,
+      "expected_points": 7.282,
+      "baseline_expected_points": 7.282,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -185,8 +159,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 4.82,
-      "baseline_expected_points": 4.82,
+      "expected_points": 5.15,
+      "baseline_expected_points": 5.15,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -198,28 +172,28 @@
       ]
     },
     {
-      "player_id": 68,
-      "name": "Tavernier",
-      "team_id": 3,
+      "player_id": 183,
+      "name": "Rudoni",
+      "team_id": 7,
       "position_id": 3,
-      "price_tenths_million": 69,
+      "price_tenths_million": 51,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 19,
-          "home": false,
+          "opponent": 6,
+          "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 4.564,
-      "baseline_expected_points": 4.705,
-      "context_factor": 0.97,
+      "expected_points": 4.71,
+      "baseline_expected_points": 4.71,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.97
+          "factor": 1.0
         }
       ]
     },
@@ -250,6 +224,32 @@
       ]
     },
     {
+      "player_id": 68,
+      "name": "Tavernier",
+      "team_id": 3,
+      "position_id": 3,
+      "price_tenths_million": 68,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 19,
+          "home": false,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 4.19,
+      "baseline_expected_points": 4.32,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
+    {
       "player_id": 411,
       "name": "Haaland",
       "team_id": 15,
@@ -263,8 +263,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 7.21,
-      "baseline_expected_points": 7.21,
+      "expected_points": 7.815,
+      "baseline_expected_points": 7.815,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -289,8 +289,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 5.085,
-      "baseline_expected_points": 5.085,
+      "expected_points": 5.445,
+      "baseline_expected_points": 5.445,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -316,8 +316,8 @@
         "difficulty": 3
       }
     ],
-    "expected_points": 7.21,
-    "baseline_expected_points": 7.21,
+    "expected_points": 7.815,
+    "baseline_expected_points": 7.815,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -342,8 +342,8 @@
         "difficulty": 4
       }
     ],
-    "expected_points": 7.079,
-    "baseline_expected_points": 7.079,
+    "expected_points": 7.282,
+    "baseline_expected_points": 7.282,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -369,8 +369,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 2.673,
-      "baseline_expected_points": 2.673,
+      "expected_points": 2.723,
+      "baseline_expected_points": 2.723,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -449,8 +449,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 1.54,
-      "baseline_expected_points": 1.54,
+      "expected_points": 1.65,
+      "baseline_expected_points": 1.65,
       "context_factor": 1.0,
       "context_signals": [
         {
