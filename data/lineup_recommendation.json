@@ -1,10 +1,10 @@
 {
   "target_gw": 17,
-  "forecast_captured_at_utc": "2026-12-22T10:33:59.924981+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-22.json",
+  "forecast_captured_at_utc": "2026-12-23T10:34:43.948002+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-23.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 16,
-  "expected_xi_points_with_captain": 66.844,
+  "expected_xi_points_with_captain": 67.753,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -25,8 +25,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 5.989,
-      "baseline_expected_points": 5.989,
+      "expected_points": 6.404,
+      "baseline_expected_points": 6.404,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -51,8 +51,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 6.425,
-      "baseline_expected_points": 6.178,
+      "expected_points": 6.919,
+      "baseline_expected_points": 6.653,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -124,7 +124,7 @@
       "name": "Barnes",
       "team_id": 17,
       "position_id": 3,
-      "price_tenths_million": 65,
+      "price_tenths_million": 66,
       "availability": 1.0,
       "fixtures": [
         {
@@ -280,7 +280,7 @@
       "name": "N.Jackson",
       "team_id": 2,
       "position_id": 4,
-      "price_tenths_million": 71,
+      "price_tenths_million": 70,
       "availability": 1.0,
       "fixtures": [
         {
@@ -333,7 +333,7 @@
     "name": "Barnes",
     "team_id": 17,
     "position_id": 3,
-    "price_tenths_million": 65,
+    "price_tenths_million": 66,
     "availability": 1.0,
     "fixtures": [
       {
@@ -397,8 +397,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 3.67,
-      "baseline_expected_points": 3.67,
+      "expected_points": 3.395,
+      "baseline_expected_points": 3.395,
       "context_factor": 1.0,
       "context_signals": [
         {
