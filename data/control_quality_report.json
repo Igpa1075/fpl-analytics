@@ -28,50 +28,50 @@
     "9": 22
   },
   "elite_overlap_valid": 0,
-  "history_managers": 4426,
+  "history_managers": 4526,
   "history_gw_coverage": {
     "1": {
-      "ok": 3518,
-      "not_available": 907,
+      "ok": 3600,
+      "not_available": 925,
       "missing": 1
     },
     "2": {
-      "ok": 3902,
-      "not_available": 523,
+      "ok": 3989,
+      "not_available": 536,
       "missing": 1
     },
     "3": {
-      "ok": 4101,
-      "not_available": 324,
+      "ok": 4193,
+      "not_available": 332,
       "missing": 1
     },
     "4": {
-      "ok": 4219,
-      "not_available": 206,
+      "ok": 4314,
+      "not_available": 211,
       "missing": 1
     },
     "5": {
-      "ok": 4275,
-      "not_available": 150,
+      "ok": 4372,
+      "not_available": 153,
       "missing": 1
     },
     "6": {
-      "ok": 4341,
-      "not_available": 84,
+      "ok": 4440,
+      "not_available": 85,
       "missing": 1
     },
     "7": {
-      "ok": 4368,
-      "not_available": 57,
+      "ok": 4467,
+      "not_available": 58,
       "missing": 1
     },
     "8": {
-      "ok": 4390,
-      "not_available": 35,
+      "ok": 4489,
+      "not_available": 36,
       "missing": 1
     },
     "9": {
-      "ok": 4408,
+      "ok": 4508,
       "not_available": 17,
       "missing": 1
     }
