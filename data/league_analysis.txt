@@ -1,37 +1,37 @@
 FPL Classic mini-league: ASG | ID 492197
-Latest published picks GW: 15 | Last officially finished GW: 15 | Managers: 13
+Latest published picks GW: 16 | Last officially finished GW: 16 | Managers: 13
 Note: totals may be live/unfinalized; rival squads from latest publicly available GW picks.\n
 Rank Team                          Points Gap to leader  Gap to me
 ------------------------------------------------------------------------
-   1 Meatball                         961             0        214
-   2 ⫷ GΛMBLΞR ⫸                      940            21        193
-   3 Maestroni                        910            51        163
-   4 S.W.A.T. LA                      910            51        163
-   5 Team_D                           893            68        146
-   6 Yerazzurri                       876            85        129
-   7 Atashka team                     866            95        119
-   8 WΞΞKΞND WΛRRIOR                  858           103        111
-   9 Kananir                          846           115         99
-  10 Team Ansar                       826           135         79
-  11 FC Barcelona SD                  804           157         57
-  12 NotLastTeam                      789           172         42
-  13 Chubais                          747           214          0
+   1 Meatball                        1066             0        227
+   2 ⫷ GΛMBLΞR ⫸                     1046            20        207
+   3 Maestroni                        998            68        159
+   4 S.W.A.T. LA                      995            71        156
+   5 Team_D                           974            92        135
+   6 Yerazzurri                       969            97        130
+   7 Atashka team                     950           116        111
+   8 Kananir                          945           121        106
+   9 WΞΞKΞND WΛRRIOR                  912           154         73
+  10 Team Ansar                       901           165         62
+  11 NotLastTeam                      876           190         37
+  12 FC Barcelona SD                  876           190         37
+  13 Chubais                          839           227          0
 
-My team: Chubais | rank 13 | 747 pts
-Points behind leader: 214
+My team: Chubais | rank 13 | 839 pts
+Points behind leader: 227
 
 Rival comparison (latest published GW):
-  Meatball: 9/15 shared players; captain Haaland
-  ⫷ GΛMBLΞR ⫸: 7/15 shared players; captain Mateta
-  Maestroni: 5/15 shared players; captain De Cuyper
-  S.W.A.T. LA: 7/15 shared players; captain Haaland
-  Team_D: 8/15 shared players; captain Isak
+  Meatball: 8/15 shared players; captain Haaland
+  ⫷ GΛMBLΞR ⫸: 6/15 shared players; captain Evanilson
+  Maestroni: 4/15 shared players; captain Haaland
+  S.W.A.T. LA: 5/15 shared players; captain Haaland
+  Team_D: 5/15 shared players; captain Haaland
   Yerazzurri: 8/15 shared players; captain Haaland
-  Atashka team: 9/15 shared players; captain N.Jackson
-  WΞΞKΞND WΛRRIOR: 4/15 shared players; captain B.Fernandes
-  Kananir: 7/15 shared players; captain Haaland
-  Team Ansar: 4/15 shared players; captain B.Fernandes
-  FC Barcelona SD: 8/15 shared players; captain Barnes
-  NotLastTeam: 7/15 shared players; captain Haaland
+  Atashka team: 7/15 shared players; captain Evanilson
+  Kananir: 6/15 shared players; captain Haaland
+  WΞΞKΞND WΛRRIOR: 3/15 shared players; captain Evanilson
+  Team Ansar: 6/15 shared players; captain Haaland
+  NotLastTeam: 5/15 shared players; captain Haaland
+  FC Barcelona SD: 6/15 shared players; captain Haaland
 
 Caution: A low-owned player is not automatically a good transfer. Evaluate expected points first.

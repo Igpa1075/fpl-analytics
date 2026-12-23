@@ -1,10 +1,10 @@
 {
   "total_espn_rows": 1100,
   "rows_checked": 1100,
-  "unique_fpl_ids_requested": 315,
+  "unique_fpl_ids_requested": 316,
   "status_counts": {
-    "MINUTES_CONFIRMED": 1062,
-    "NO_ID_CANDIDATE": 38
+    "MINUTES_CONFIRMED": 1059,
+    "NO_ID_CANDIDATE": 41
   },
   "api_errors": {},
   "note": "FPL minutes corroborate participation, not starting XI. Candidate identities remain unconfirmed. Unverified fixtures must be reviewed separately."

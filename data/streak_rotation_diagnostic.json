@@ -1,5 +1,5 @@
 {
-  "gw": 16,
+  "gw": 17,
   "status": "descriptive_diagnostic_not_calibrated",
   "sources": {
     "historical_file": "data/historical_players_gw1_10.json",
@@ -13,18 +13,18 @@
       "club": "ARS",
       "position": 2,
       "opponents": [
-        "MUN"
+        "CRY"
       ],
-      "model_points_proxy": 3.58,
+      "model_points_proxy": 2.77,
       "rest": {
         "rest_before_hours": 170.5,
-        "rest_after_hours": 170.5,
+        "rest_after_hours": 72.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 10,
+        "gf_last_five": 11,
         "ga_last_five": 7
       },
       "archived_streak": {
@@ -51,15 +51,15 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           45,
           0,
           60,
-          70
+          70,
+          0
         ],
-        "zero_minute_matches_last_five": 1,
+        "zero_minute_matches_last_five": 2,
         "cameos_under_60_last_five": 1,
         "minutes_archive_stale": false
       },
@@ -72,18 +72,18 @@
       "club": "ARS",
       "position": 2,
       "opponents": [
-        "MUN"
+        "CRY"
       ],
-      "model_points_proxy": 3.05,
+      "model_points_proxy": 2.66,
       "rest": {
         "rest_before_hours": 170.5,
-        "rest_after_hours": 170.5,
+        "rest_after_hours": 72.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 10,
+        "gf_last_five": 11,
         "ga_last_five": 7
       },
       "archived_streak": {
@@ -110,13 +110,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           90,
           0,
           90,
-          0
+          0,
+          90
         ],
         "zero_minute_matches_last_five": 2,
         "cameos_under_60_last_five": 0,
@@ -131,19 +131,19 @@
       "club": "BOU",
       "position": 3,
       "opponents": [
-        "COV"
+        "TOT"
       ],
-      "model_points_proxy": 4.84,
+      "model_points_proxy": 3.97,
       "rest": {
-        "rest_before_hours": 145.0,
-        "rest_after_hours": 168.0,
+        "rest_before_hours": 168.0,
+        "rest_after_hours": 100.5,
         "short_rest_before": false,
         "short_rest_after": false
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 5,
-        "ga_last_five": 7
+        "gf_last_five": 4,
+        "ga_last_five": 8
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -169,13 +169,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           90,
           28,
           75,
-          71
+          71,
+          80
         ],
         "zero_minute_matches_last_five": 0,
         "cameos_under_60_last_five": 1,
@@ -190,19 +190,19 @@
       "club": "BHA",
       "position": 1,
       "opponents": [
-        "IPS"
+        "FUL"
       ],
-      "model_points_proxy": 3.98,
+      "model_points_proxy": 4.04,
       "rest": {
-        "rest_before_hours": 168.0,
-        "rest_after_hours": 145.0,
+        "rest_before_hours": 145.0,
+        "rest_after_hours": 76.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 2,
-        "ga_last_five": 4
+        "gf_last_five": 6,
+        "ga_last_five": 2
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -228,7 +228,7 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
           90,
           90,
@@ -249,19 +249,19 @@
       "club": "TOT",
       "position": 2,
       "opponents": [
-        "LIV"
+        "BOU"
       ],
-      "model_points_proxy": 3.27,
+      "model_points_proxy": 3.54,
       "rest": {
-        "rest_before_hours": 117.5,
-        "rest_after_hours": 165.5,
+        "rest_before_hours": 165.5,
+        "rest_after_hours": 76.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 6,
-        "ga_last_five": 4
+        "gf_last_five": 5,
+        "ga_last_five": 6
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -287,13 +287,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           90,
           45,
           90,
-          0
+          0,
+          90
         ],
         "zero_minute_matches_last_five": 1,
         "cameos_under_60_last_five": 1,
@@ -308,19 +308,19 @@
       "club": "BHA",
       "position": 2,
       "opponents": [
-        "IPS"
+        "FUL"
       ],
-      "model_points_proxy": 5.82,
+      "model_points_proxy": 5.65,
       "rest": {
-        "rest_before_hours": 168.0,
-        "rest_after_hours": 145.0,
+        "rest_before_hours": 145.0,
+        "rest_after_hours": 76.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 2,
-        "ga_last_five": 4
+        "gf_last_five": 6,
+        "ga_last_five": 2
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -346,13 +346,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           90,
           69,
           67,
-          90
+          90,
+          86
         ],
         "zero_minute_matches_last_five": 0,
         "cameos_under_60_last_five": 0,
@@ -367,19 +367,19 @@
       "club": "CHE",
       "position": 3,
       "opponents": [
-        "AVL"
+        "COV"
       ],
-      "model_points_proxy": 3.55,
+      "model_points_proxy": 3.53,
       "rest": {
-        "rest_before_hours": 218.5,
-        "rest_after_hours": 138.0,
+        "rest_before_hours": 138.0,
+        "rest_after_hours": 78.2,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 11,
-        "ga_last_five": 11
+        "gf_last_five": 10,
+        "ga_last_five": 9
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -405,16 +405,16 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
           90,
           90,
-          90,
           82,
-          90
+          90,
+          28
         ],
         "zero_minute_matches_last_five": 0,
-        "cameos_under_60_last_five": 0,
+        "cameos_under_60_last_five": 1,
         "minutes_archive_stale": false
       },
       "fpl_status": "a",
@@ -426,19 +426,19 @@
       "club": "CHE",
       "position": 3,
       "opponents": [
-        "AVL"
+        "COV"
       ],
-      "model_points_proxy": 3.58,
+      "model_points_proxy": 3.82,
       "rest": {
-        "rest_before_hours": 218.5,
-        "rest_after_hours": 138.0,
+        "rest_before_hours": 138.0,
+        "rest_after_hours": 78.2,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 11,
-        "ga_last_five": 11
+        "gf_last_five": 10,
+        "ga_last_five": 9
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -464,16 +464,16 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          26,
           90,
           90,
           82,
+          90,
           90
         ],
         "zero_minute_matches_last_five": 0,
-        "cameos_under_60_last_five": 1,
+        "cameos_under_60_last_five": 0,
         "minutes_archive_stale": false
       },
       "fpl_status": "a",
@@ -485,18 +485,18 @@
       "club": "AVL",
       "position": 4,
       "opponents": [
-        "CHE"
+        "LEE"
       ],
-      "model_points_proxy": 4.66,
+      "model_points_proxy": 4.21,
       "rest": {
-        "rest_before_hours": 195.5,
-        "rest_after_hours": 112.5,
+        "rest_before_hours": 112.5,
+        "rest_after_hours": 103.8,
         "short_rest_before": false,
         "short_rest_after": false
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 13,
+        "gf_last_five": 15,
         "ga_last_five": 6
       },
       "archived_streak": {
@@ -523,13 +523,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          72,
           82,
           73,
           59,
-          90
+          90,
+          87
         ],
         "zero_minute_matches_last_five": 0,
         "cameos_under_60_last_five": 1,
@@ -544,19 +544,19 @@
       "club": "COV",
       "position": 3,
       "opponents": [
-        "BOU"
+        "CHE"
       ],
-      "model_points_proxy": 3.7,
+      "model_points_proxy": 3.81,
       "rest": {
-        "rest_before_hours": 142.5,
-        "rest_after_hours": 191.0,
+        "rest_before_hours": 191.0,
+        "rest_after_hours": 77.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 6,
-        "ga_last_five": 14
+        "gf_last_five": 4,
+        "ga_last_five": 13
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -582,13 +582,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           62,
           90,
           90,
-          90
+          90,
+          63
         ],
         "zero_minute_matches_last_five": 0,
         "cameos_under_60_last_five": 0,
@@ -603,19 +603,19 @@
       "club": "EVE",
       "position": 3,
       "opponents": [
-        "NFO"
+        "SUN"
       ],
-      "model_points_proxy": 3.53,
+      "model_points_proxy": 3.78,
       "rest": {
-        "rest_before_hours": 168.0,
-        "rest_after_hours": 145.0,
+        "rest_before_hours": 145.0,
+        "rest_after_hours": 77.2,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 5,
-        "ga_last_five": 11
+        "gf_last_five": 6,
+        "ga_last_five": 9
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -641,10 +641,10 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          68,
           88,
+          90,
           90,
           90,
           90
@@ -662,19 +662,19 @@
       "club": "FUL",
       "position": 1,
       "opponents": [
-        "LEE"
+        "BHA"
       ],
-      "model_points_proxy": 2.66,
+      "model_points_proxy": 2.61,
       "rest": {
         "rest_before_hours": 168.0,
-        "rest_after_hours": 168.0,
+        "rest_after_hours": 100.5,
         "short_rest_before": false,
         "short_rest_after": false
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 5,
-        "ga_last_five": 8
+        "gf_last_five": 4,
+        "ga_last_five": 10
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -700,7 +700,7 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
           90,
           90,
@@ -721,19 +721,19 @@
       "club": "LIV",
       "position": 3,
       "opponents": [
-        "TOT"
+        "HUL"
       ],
-      "model_points_proxy": 4.18,
+      "model_points_proxy": 3.72,
       "rest": {
-        "rest_before_hours": 170.5,
-        "rest_after_hours": 168.0,
+        "rest_before_hours": 168.0,
+        "rest_after_hours": 98.8,
         "short_rest_before": false,
         "short_rest_after": false
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 7,
-        "ga_last_five": 5
+        "gf_last_five": 5,
+        "ga_last_five": 6
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -759,12 +759,12 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          90,
           88,
           90,
           82,
+          90,
           90
         ],
         "zero_minute_matches_last_five": 0,
@@ -780,19 +780,19 @@
       "club": "LIV",
       "position": 4,
       "opponents": [
-        "TOT"
+        "HUL"
       ],
-      "model_points_proxy": 4.32,
+      "model_points_proxy": 3.96,
       "rest": {
-        "rest_before_hours": 170.5,
-        "rest_after_hours": 168.0,
+        "rest_before_hours": 168.0,
+        "rest_after_hours": 98.8,
         "short_rest_before": false,
         "short_rest_after": false
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 7,
-        "ga_last_five": 5
+        "gf_last_five": 5,
+        "ga_last_five": 6
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -818,13 +818,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          84,
           90,
           90,
           63,
-          79
+          79,
+          76
         ],
         "zero_minute_matches_last_five": 0,
         "cameos_under_60_last_five": 0,
@@ -839,18 +839,18 @@
       "club": "MCI",
       "position": 4,
       "opponents": [
-        "HUL"
+        "NEW"
       ],
-      "model_points_proxy": 5.09,
+      "model_points_proxy": 5.35,
       "rest": {
-        "rest_before_hours": 165.5,
-        "rest_after_hours": 173.0,
+        "rest_before_hours": 173.0,
+        "rest_after_hours": 72.2,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 9,
+        "gf_last_five": 10,
         "ga_last_five": 7
       },
       "archived_streak": {
@@ -877,7 +877,7 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
           90,
           90,
@@ -898,19 +898,19 @@
       "club": "MUN",
       "position": 3,
       "opponents": [
-        "ARS"
+        "NFO"
       ],
-      "model_points_proxy": 3.57,
+      "model_points_proxy": 4.39,
       "rest": {
-        "rest_before_hours": 165.5,
-        "rest_after_hours": 168.0,
+        "rest_before_hours": 168.0,
+        "rest_after_hours": 75.0,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 5,
-        "ga_last_five": 13
+        "gf_last_five": 7,
+        "ga_last_five": 12
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -936,16 +936,16 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          21,
           45,
           45,
           75,
-          90
+          90,
+          78
         ],
         "zero_minute_matches_last_five": 0,
-        "cameos_under_60_last_five": 3,
+        "cameos_under_60_last_five": 2,
         "minutes_archive_stale": false
       },
       "fpl_status": "a",
@@ -957,19 +957,19 @@
       "club": "NEW",
       "position": 3,
       "opponents": [
-        "BRE"
+        "MCI"
       ],
-      "model_points_proxy": 3.6,
+      "model_points_proxy": 4.31,
       "rest": {
-        "rest_before_hours": 165.5,
-        "rest_after_hours": 175.5,
+        "rest_before_hours": 175.5,
+        "rest_after_hours": 95.5,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 8,
-        "ga_last_five": 4
+        "gf_last_five": 10,
+        "ga_last_five": 3
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -995,13 +995,13 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
           90,
           90,
           90,
-          90,
-          75
+          75,
+          90
         ],
         "zero_minute_matches_last_five": 0,
         "cameos_under_60_last_five": 0,
@@ -1016,19 +1016,19 @@
       "club": "NFO",
       "position": 3,
       "opponents": [
-        "EVE"
+        "MUN"
       ],
-      "model_points_proxy": 4.77,
+      "model_points_proxy": 4.95,
       "rest": {
-        "rest_before_hours": 168.0,
-        "rest_after_hours": 170.5,
+        "rest_before_hours": 170.5,
+        "rest_after_hours": 75.0,
         "short_rest_before": false,
-        "short_rest_after": false
+        "short_rest_after": true
       },
       "team_goals": {
         "games": 5,
-        "gf_last_five": 6,
-        "ga_last_five": 7
+        "gf_last_five": 8,
+        "ga_last_five": 6
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -1054,7 +1054,66 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
+        "minutes_last_five": [
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "zero_minute_matches_last_five": 0,
+        "cameos_under_60_last_five": 0,
+        "minutes_archive_stale": false
+      },
+      "fpl_status": "a",
+      "news": ""
+    },
+    {
+      "id": 539,
+      "name": "O'Nien",
+      "club": "SUN",
+      "position": 2,
+      "opponents": [
+        "EVE"
+      ],
+      "model_points_proxy": 3.41,
+      "rest": {
+        "rest_before_hours": 145.0,
+        "rest_after_hours": 100.5,
+        "short_rest_before": false,
+        "short_rest_after": false
+      },
+      "team_goals": {
+        "games": 5,
+        "gf_last_five": 6,
+        "ga_last_five": 8
+      },
+      "archived_streak": {
+        "last_archived_gw": 10,
+        "last_played_gws": [
+          8,
+          9,
+          10
+        ],
+        "last_three_appearance_minutes": [
+          90,
+          90,
+          90
+        ],
+        "last_three_goals": [
+          0,
+          0,
+          0
+        ],
+        "last_three_xg": 0.32,
+        "last_three_xa": 0.13,
+        "three_goal_blanks": true,
+        "long_blanks_with_good_xg": false,
+        "last_archive_stale": true
+      },
+      "recent_minutes": {
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
           90,
           90,
@@ -1075,19 +1134,19 @@
       "club": "IPS",
       "position": 2,
       "opponents": [
-        "BHA"
+        "BRE"
       ],
-      "model_points_proxy": 2.38,
+      "model_points_proxy": 2.43,
       "rest": {
-        "rest_before_hours": 191.0,
-        "rest_after_hours": 145.0,
+        "rest_before_hours": 145.0,
+        "rest_after_hours": 101.2,
         "short_rest_before": false,
         "short_rest_after": false
       },
       "team_goals": {
         "games": 5,
         "gf_last_five": 3,
-        "ga_last_five": 11
+        "ga_last_five": 13
       },
       "archived_streak": {
         "last_archived_gw": 10,
@@ -1113,16 +1172,16 @@
         "last_archive_stale": true
       },
       "recent_minutes": {
-        "latest_minutes_gw": 15,
+        "latest_minutes_gw": 16,
         "minutes_last_five": [
-          55,
           90,
           84,
           87,
+          90,
           90
         ],
         "zero_minute_matches_last_five": 0,
-        "cameos_under_60_last_five": 1,
+        "cameos_under_60_last_five": 0,
         "minutes_archive_stale": false
       },
       "fpl_status": "a",

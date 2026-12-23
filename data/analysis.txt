@@ -1,25 +1,25 @@
-FPL shortlist | next GW: 16 | players: 365
+FPL shortlist | next GW: 17 | players: 370
 Score is a ranking heuristic, NOT a predicted points value.
 
 Player                   Team  Pos     £m   Form    PPG   FDR   Score
 ------------------------------------------------------------------------
-Hill                     BOU   DEF    5.9    7.0    5.1   2.3    6.25
-Wirtz                    LIV   MID    8.1    7.2    5.5   3.0    6.21
-Haaland                  MCI   FWD   15.8    6.2    6.7   3.0    5.99
-Barnes                   NEW   MID    6.5    7.2    5.3   3.3    5.99
-O.Dango                  BRE   MID    6.3    7.0    4.1   2.3    5.91
-Lewis-Potter             BRE   MID    5.6    6.4    4.7   2.3    5.73
-Tzolakis                 HUL   GKP    4.7    7.0    5.6   4.0    5.66
-Kelleher                 BRE   GKP    5.0    6.4    4.5   2.3    5.66
-Mateta                   CRY   FWD    6.4    6.6    5.1   3.3    5.57
-Neto                     CHE   MID    6.5    6.0    4.7   2.3    5.47
-Rudoni                   COV   MID    5.1    6.4    4.7   3.0    5.46
-Calvert-Lewin            LEE   FWD    6.4    6.6    4.8   2.7    5.42
-O'Nien                   SUN   DEF    3.9    5.6    4.8   2.7    5.12
-Verbruggen               BHA   GKP    4.9    5.0    5.5   2.3    5.11
-Ødegaard                 ARS   MID    6.7    5.0    5.0   2.0    5.05
-Gibbs-White              NFO   MID    8.0    5.6    4.8   3.0    5.00
-N.Jackson                AVL   FWD    7.1    5.4    5.8   3.7    4.95
-Groß                     BHA   MID    6.4    4.4    6.1   2.3    4.93
-Yeremy                   CRY   MID    5.5    6.0    4.1   3.3    4.89
-B.Fernandes              MUN   MID   11.7    5.2    5.1   3.0    4.86
+Barnes                   NEW   MID    6.6    9.4    6.1   3.3    7.56
+Haaland                  MCI   FWD   15.9    8.4    7.1   3.0    7.47
+B.Fernandes              MUN   MID   11.7    7.8    5.7   2.7    6.81
+Alysson                  AVL   MID    5.1    8.4    4.9   3.3    6.58
+Gomez                    BHA   MID    5.0    7.0    5.6   2.3    6.42
+O.Dango                  BRE   MID    6.4    7.0    4.2   2.0    6.08
+De Cuyper                BHA   DEF    5.8    5.8    6.6   2.3    6.00
+Calvert-Lewin            LEE   FWD    6.5    7.0    5.2   3.0    5.99
+Manzambi                 AVL   MID    6.2    6.8    5.8   3.3    5.91
+Verbruggen               BHA   GKP    5.0    6.2    5.6   2.3    5.91
+Neto                     CHE   MID    6.6    6.2    4.6   2.3    5.56
+Groß                     BHA   MID    6.4    5.2    6.2   2.3    5.48
+Lewis-Potter             BRE   MID    5.7    5.7    4.6   2.0    5.37
+Wirtz                    LIV   MID    8.1    5.6    5.5   2.7    5.36
+Osorio                   CRY   MID    5.4    6.6    4.6   3.7    5.27
+Hall                     NEW   DEF    5.2    6.2    4.9   3.3    5.27
+Vuskovic                 BHA   DEF    5.6    5.0    5.9   2.3    5.24
+Mateta                   CRY   FWD    6.4    7.0    4.8   3.7    5.24
+Gibbs-White              NFO   MID    8.0    5.6    4.6   2.7    5.06
+Muharemović              LEE   DEF    5.5    5.4    5.3   3.0    5.04
