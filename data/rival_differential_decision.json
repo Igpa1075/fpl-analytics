@@ -277,7 +277,7 @@
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
-      "current_market_price": 5.0,
+      "current_market_price": 5.1,
       "vs_mbeumo_next_gw_proxy": -0.84
     },
     {
@@ -443,6 +443,24 @@
       "vs_mbeumo_next_gw_proxy": -1.2
     },
     {
+      "id": 211,
+      "name": "Yeremy",
+      "club": "CRY",
+      "next_opponent": [
+        "ARS"
+      ],
+      "model_proxy_xpts": 3.18,
+      "conservative_score": 1.93,
+      "expected_minutes": 65.5,
+      "last_published_rival_ownership": 1,
+      "last_published_rival_starters": 1,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.5,
+      "vs_mbeumo_next_gw_proxy": -1.21
+    },
+    {
       "id": 591,
       "name": "Enciso",
       "club": "IPS",
@@ -454,24 +472,6 @@
       "expected_minutes": 74.6,
       "last_published_rival_ownership": 0,
       "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.5,
-      "vs_mbeumo_next_gw_proxy": -1.24
-    },
-    {
-      "id": 211,
-      "name": "Yeremy",
-      "club": "CRY",
-      "next_opponent": [
-        "ARS"
-      ],
-      "model_proxy_xpts": 3.15,
-      "conservative_score": 1.91,
-      "expected_minutes": 65.5,
-      "last_published_rival_ownership": 1,
-      "last_published_rival_starters": 1,
       "rival_sample_size": 12,
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,

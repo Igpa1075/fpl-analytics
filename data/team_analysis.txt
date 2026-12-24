@@ -10,14 +10,14 @@ Slot Player                 Club  Pos     £m  Form   PPG  Score Status
    3 O'Nien                 SUN   DEF    3.9   4.6   4.5   4.57 a
    4 Calafiori              ARS   DEF    5.5   1.4   4.6   2.36 a
    5 Barnes (VC)            NEW   MID    6.6   9.4   6.1   8.41 a
-   6 Rudoni                 COV   MID    5.1   4.8   4.6   4.74 a
+   6 Rudoni                 COV   MID    5.1   4.8   4.6   4.50 d
    7 Tavernier              BOU   MID    6.8   3.6   5.2   4.08 a
    8 Gibbs-White            NFO   MID    8.0   5.6   4.6   5.30 a
    9 Haaland (C)            MCI   FWD   15.9   8.4   7.1   8.01 a
   10 Isak                   LIV   FWD    9.2   2.0   5.1   2.93 a
   11 N.Jackson              AVL   FWD    7.0   5.4   5.5   5.43 a
   12 Leno                   FUL   GKP    4.5   2.6   3.4   2.84 a
-  13 Dewsbury-Hall          EVE   MID    6.7   3.8   4.6   4.04 a
+  13 Dewsbury-Hall          EVE   MID    6.7   4.2   4.6   4.32 a
   14 Konsa                  ARS   DEF    4.6   1.0   4.8   2.14 a
   15 Ouattara               IPS   DEF    4.0   1.2   2.2   1.50 a
 
@@ -29,9 +29,9 @@ Formation: 3-5-2
   DEF Calafiori              ARS  score 2.36
   MID Barnes                 NEW  score 8.41
   MID Gibbs-White            NFO  score 5.30
-  MID Rudoni                 COV  score 4.74
+  MID Rudoni                 COV  score 4.50
+  MID Dewsbury-Hall          EVE  score 4.32
   MID Tavernier              BOU  score 4.08
-  MID Dewsbury-Hall          EVE  score 4.04
   FWD Haaland                MCI  score 8.01
   FWD N.Jackson              AVL  score 5.43
 Heuristic captain candidate: Barnes (verify minutes and fixture)

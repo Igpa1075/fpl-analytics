@@ -26,29 +26,28 @@ OUT? Ouattara (DEF, IPS) | heuristic 1.38 | estimated budget ceiling £5.4m
   -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +3.88
   -> Hume                 SUN £4.1m | FDR 3.0 | rivals 1/12 | score +3.63
   -> Silva                BOU £5.3m | FDR 2.7 | rivals 5/12 | score +3.42
-OUT? Dewsbury-Hall (MID, EVE) | heuristic 3.74 | estimated budget ceiling £8.1m
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.84
-  -> Gomez                BHA £5.0m | FDR 2.3 | rivals 0/12 | score +2.68
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.34
+OUT? Dewsbury-Hall (MID, EVE) | heuristic 3.98 | estimated budget ceiling £8.1m
+  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.63
+  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.60
+  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +2.44
 OUT? Gibbs-White (MID, NFO) | heuristic 5.06 | estimated budget ceiling £9.4m
+  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +1.55
   -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +1.52
-  -> Gomez                BHA £5.0m | FDR 2.3 | rivals 0/12 | score +1.37
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +1.02
-OUT? Rudoni (MID, COV) | heuristic 4.34 | estimated budget ceiling £6.5m
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.24
-  -> Gomez                BHA £5.0m | FDR 2.3 | rivals 0/12 | score +2.09
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +1.74
+  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +1.37
+OUT? Rudoni (MID, COV) | heuristic 4.12 | estimated budget ceiling £6.5m
+  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.49
+  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.46
+  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +2.31
 OUT? Tavernier (MID, BOU) | heuristic 4.01 | estimated budget ceiling £8.2m
+  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.60
   -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.57
-  -> Gomez                BHA £5.0m | FDR 2.3 | rivals 0/12 | score +2.42
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.07
+  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +2.42
 OUT? Isak (FWD, LIV) | heuristic 2.97 | estimated budget ceiling £10.6m
   -> Calvert-Lewin        LEE £6.5m | FDR 3.0 | rivals 3/12 | score +3.02
-  -> Mateta               CRY £6.4m | FDR 3.7 | rivals 1/12 | score +2.27
   -> Havertz              ARS £7.5m | FDR 2.0 | rivals 0/12 | score +1.76
+  -> Delap                NFO £5.3m | FDR 2.7 | rivals 0/12 | score +1.35
 OUT? N.Jackson (FWD, AVL) | heuristic 4.98 | estimated budget ceiling £8.4m
   -> Calvert-Lewin        LEE £6.5m | FDR 3.0 | rivals 3/12 | score +1.01
-  -> Mateta               CRY £6.4m | FDR 3.7 | rivals 1/12 | score +0.26
 
 These are research candidates only. Do not execute without checking
 actual sale price, available free transfers, current squad and fixtures.
