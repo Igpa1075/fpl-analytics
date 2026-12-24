@@ -1,10 +1,10 @@
 {
   "target_gw": 17,
-  "forecast_captured_at_utc": "2026-12-23T10:34:43.948002+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-23.json",
+  "forecast_captured_at_utc": "2026-12-24T10:45:16.572950+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-24.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 16,
-  "expected_xi_points_with_captain": 67.753,
+  "expected_xi_points_with_captain": 66.72,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -107,15 +107,15 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 2.975,
+      "expected_points": 2.883,
       "baseline_expected_points": 3.067,
-      "context_factor": 0.97,
+      "context_factor": 0.94,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 3,
           "matches": 5,
-          "factor": 0.97
+          "factor": 0.94
         }
       ]
     },
@@ -172,32 +172,6 @@
       ]
     },
     {
-      "player_id": 183,
-      "name": "Rudoni",
-      "team_id": 7,
-      "position_id": 3,
-      "price_tenths_million": 51,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 6,
-          "home": true,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 4.71,
-      "baseline_expected_points": 4.71,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
       "player_id": 236,
       "name": "Dewsbury-Hall",
       "team_id": 9,
@@ -211,8 +185,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 4.493,
-      "baseline_expected_points": 4.493,
+      "expected_points": 4.73,
+      "baseline_expected_points": 4.73,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -246,6 +220,32 @@
           "starts": 4,
           "matches": 5,
           "factor": 0.97
+        }
+      ]
+    },
+    {
+      "player_id": 183,
+      "name": "Rudoni",
+      "team_id": 7,
+      "position_id": 3,
+      "price_tenths_million": 51,
+      "availability": 0.75,
+      "fixtures": [
+        {
+          "opponent": 6,
+          "home": true,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 3.532,
+      "baseline_expected_points": 3.532,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
         }
       ]
     },
