@@ -1,9 +1,9 @@
 {
   "target_gw": 17,
   "last_gw": 21,
-  "captured_at_utc": "2026-12-24T10:45:16.067419+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-24.json",
-  "snapshot_source": "data/snapshots/2026-12-24.json",
+  "captured_at_utc": "2026-12-25T10:54:26.618135+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-25.json",
+  "snapshot_source": "data/snapshots/2026-12-25.json",
   "hold_five_gw_expected_points": 331.953,
   "verified_private_inputs_used": false,
   "user_confirmed_bank_and_free_transfers": false,
@@ -110,7 +110,7 @@
           "in_name": "Muharemović"
         }
       ],
-      "remaining_bank_proxy": 5,
+      "remaining_bank_proxy": 4,
       "weekly": [
         {
           "gw": 17,
@@ -239,7 +239,7 @@
           "in_name": "Hume"
         }
       ],
-      "remaining_bank_proxy": 19,
+      "remaining_bank_proxy": 18,
       "weekly": [
         {
           "gw": 17,
@@ -522,7 +522,7 @@
           "in_name": "Vuskovic"
         }
       ],
-      "remaining_bank_proxy": 4,
+      "remaining_bank_proxy": 3,
       "weekly": [
         {
           "gw": 17,
@@ -670,7 +670,7 @@
           "in_name": "Muharemović"
         }
       ],
-      "remaining_bank_proxy": 5,
+      "remaining_bank_proxy": 4,
       "weekly": [
         {
           "gw": 17,

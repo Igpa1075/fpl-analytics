@@ -1,6 +1,6 @@
 {
   "target_gw": 17,
-  "forecast_source": "data/contextual_forecasts/2026-12-24.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-25.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 16,
   "bank_tenths_million_proxy": 14,
@@ -65,7 +65,7 @@
         ],
         "projected_xi_with_captain": 69.674,
         "gross_gain_vs_hold": 2.954,
-        "remaining_bank_proxy": 4
+        "remaining_bank_proxy": 3
       },
       {
         "transfers": [
@@ -130,7 +130,7 @@
         ],
         "projected_xi_with_captain": 69.192,
         "gross_gain_vs_hold": 2.472,
-        "remaining_bank_proxy": 5
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -202,7 +202,7 @@
         ],
         "projected_xi_with_captain": 72.54,
         "gross_gain_vs_hold": 5.82,
-        "remaining_bank_proxy": 5
+        "remaining_bank_proxy": 4
       },
       {
         "transfers": [
@@ -240,7 +240,7 @@
         ],
         "projected_xi_with_captain": 72.536,
         "gross_gain_vs_hold": 5.816,
-        "remaining_bank_proxy": 19
+        "remaining_bank_proxy": 18
       },
       {
         "transfers": [
