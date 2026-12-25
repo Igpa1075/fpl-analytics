@@ -160,7 +160,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 256,Tete,FUL,2,5,4,80.0,STABLE,601,44
 194,Thomas-Asante,COV,4,5,4,80.0,STABLE,871,50
 43,Tielemans,MUN,3,5,4,80.0,STABLE,1049,55
-455,Tonali,TOT,3,5,4,80.0,STABLE,1237,52
+455,Tonali,TOT,3,5,4,80.0,STABLE,1237,51
 188,Torp,COV,3,5,4,80.0,STABLE,628,52
 112,Van Hecke,TOT,2,5,4,80.0,STABLE,1305,52
 211,Yeremy,CRY,3,5,4,80.0,STABLE,1070,55
@@ -184,7 +184,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 123,Hinshelwood,BHA,3,5,3,60.0,MODERATE,415,58
 491,Igor Jesus,NFO,4,5,3,60.0,MODERATE,548,56
 70,Kluivert,BOU,3,5,3,60.0,MODERATE,859,59
-31,Konsa,ARS,2,5,3,60.0,MODERATE,1091,46
+31,Konsa,ARS,2,5,3,60.0,MODERATE,1091,45
 213,Lerma,CRY,3,5,3,60.0,MODERATE,508,48
 372,Mac Allister,LIV,3,5,3,60.0,MODERATE,1097,54
 432,Mainoo,MUN,3,5,3,60.0,MODERATE,937,55
@@ -422,7 +422,7 @@ fpl_id,player,team,position,matches_available,starts,start_rate_pct,reliability,
 487,Dominguez,NFO,3,5,0,0.0,ROTATION_OR_ABSENCE,74,47
 218,Doucouré,CRY,3,5,0,0.0,ROTATION_OR_ABSENCE,0,47
 171,Dovin,COV,1,5,0,0.0,ROTATION_OR_ABSENCE,0,40
-288,Dowell,HUL,3,5,0,0.0,ROTATION_OR_ABSENCE,0,43
+288,Dowell,HUL,3,5,0,0.0,ROTATION_OR_ABSENCE,0,42
 20,Dowman,ARS,3,5,0,0.0,ROTATION_OR_ABSENCE,67,52
 221,Drakes-Thomas,CRY,3,5,0,0.0,ROTATION_OR_ABSENCE,0,43
 281,Drameh,HUL,2,5,0,0.0,ROTATION_OR_ABSENCE,65,40

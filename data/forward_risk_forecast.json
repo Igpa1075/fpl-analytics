@@ -1,7 +1,7 @@
 {
   "status": "exploratory_unvalidated_forward_risk_model",
   "gw": 17,
-  "created_at_utc": "2026-12-24T11:26:39.256964+00:00",
+  "created_at_utc": "2026-12-25T11:29:20.126756+00:00",
   "model_version": "forward-risk-0.5",
   "provisional_pre_gw_results": 0,
   "provisional_result_gameweeks": [],
@@ -2497,6 +2497,39 @@
       "news": ""
     },
     {
+      "id": 591,
+      "name": "Enciso",
+      "club": "IPS",
+      "position": 3,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 3.18,
+      "conservative_score": 2.05,
+      "availability_proxy": 0.9,
+      "expected_minutes": 74.6,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 385,
       "name": "Trafford",
       "club": "LEE",
@@ -2568,47 +2601,6 @@
             "type": 2,
             "status": "s",
             "minutes": 1109.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 591,
-      "name": "Enciso",
-      "club": "IPS",
-      "position": 3,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 3.15,
-      "conservative_score": 2.03,
-      "availability_proxy": 0.9,
-      "expected_minutes": 74.6,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
           }
         ],
         "primary_gk_flag": false,
@@ -5081,6 +5073,39 @@
       "news": ""
     },
     {
+      "id": 305,
+      "name": "Davis",
+      "club": "IPS",
+      "position": 2,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.74,
+      "conservative_score": 1.55,
+      "availability_proxy": 0.9,
+      "expected_minutes": 72.3,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 315,
       "name": "Fatawu",
       "club": "IPS",
@@ -5093,29 +5118,21 @@
         "next_kickoff_gap_hours": 101.2,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 2.58,
-      "conservative_score": 1.54,
+      "expected_points_proxy": 2.6,
+      "conservative_score": 1.55,
       "availability_proxy": 0.9,
       "expected_minutes": 75.5,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -5717,22 +5734,14 @@
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -5840,22 +5849,14 @@
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -6221,6 +6222,39 @@
       "news": ""
     },
     {
+      "id": 316,
+      "name": "Emersonn",
+      "club": "IPS",
+      "position": 4,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.68,
+      "conservative_score": 1.38,
+      "availability_proxy": 0.82,
+      "expected_minutes": 60.8,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 31,
       "name": "Konsa",
       "club": "ARS",
@@ -6413,47 +6447,6 @@
         "review_required": true
       },
       "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 316,
-      "name": "Emersonn",
-      "club": "IPS",
-      "position": 4,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.67,
-      "conservative_score": 1.36,
-      "availability_proxy": 0.82,
-      "expected_minutes": 60.8,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
       "status": "a",
       "news": ""
     },
@@ -7215,22 +7208,14 @@
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -7459,29 +7444,21 @@
         "next_kickoff_gap_hours": 101.2,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 2.26,
+      "expected_points_proxy": 2.27,
       "conservative_score": 1.15,
       "availability_proxy": 0.9,
       "expected_minutes": 75.7,
       "sixty_plus_minute_rate_proxy": 0.71,
       "cameo_rate": 0.2,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -7784,6 +7761,39 @@
       "news": ""
     },
     {
+      "id": 313,
+      "name": "Clarke",
+      "club": "IPS",
+      "position": 3,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.68,
+      "conservative_score": 1.04,
+      "availability_proxy": 0.88,
+      "expected_minutes": 49.7,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.8,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 32,
       "name": "Cash",
       "club": "AVL",
@@ -7852,47 +7862,6 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
-      },
-      "trend_label": "downturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 313,
-      "name": "Clarke",
-      "club": "IPS",
-      "position": 3,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.66,
-      "conservative_score": 1.02,
-      "availability_proxy": 0.88,
-      "expected_minutes": 49.7,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.8,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
       },
       "trend_label": "downturn",
       "status": "a",
@@ -8141,28 +8110,20 @@
         "short_rest_rotation_watch": false
       },
       "expected_points_proxy": 2.25,
-      "conservative_score": 0.97,
+      "conservative_score": 0.98,
       "availability_proxy": 0.89,
       "expected_minutes": 63.5,
       "sixty_plus_minute_rate_proxy": 0.57,
       "cameo_rate": 0.4,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -9056,6 +9017,39 @@
       "news": ""
     },
     {
+      "id": 640,
+      "name": "Flemming",
+      "club": "IPS",
+      "position": 4,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 2.36,
+      "conservative_score": 0.77,
+      "availability_proxy": 0.88,
+      "expected_minutes": 46.6,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.8,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 162,
       "name": "Andrey Santos",
       "club": "MUN",
@@ -9134,47 +9128,6 @@
         "review_required": true
       },
       "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 640,
-      "name": "Flemming",
-      "club": "IPS",
-      "position": 4,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 2.34,
-      "conservative_score": 0.75,
-      "availability_proxy": 0.88,
-      "expected_minutes": 46.6,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.8,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
       "status": "a",
       "news": ""
     },
@@ -9568,29 +9521,21 @@
         "next_kickoff_gap_hours": 101.2,
         "short_rest_rotation_watch": false
       },
-      "expected_points_proxy": 1.79,
+      "expected_points_proxy": 1.8,
       "conservative_score": 0.65,
       "availability_proxy": 0.82,
       "expected_minutes": 65.3,
       "sixty_plus_minute_rate_proxy": 0.57,
       "cameo_rate": 0.2,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -9616,22 +9561,14 @@
       "sixty_plus_minute_rate_proxy": 0.57,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -10309,6 +10246,39 @@
       "news": "Groin injury - 50% chance of playing"
     },
     {
+      "id": 562,
+      "name": "Maeda",
+      "club": "IPS",
+      "position": 3,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.82,
+      "conservative_score": 0.44,
+      "availability_proxy": 0.66,
+      "expected_minutes": 40.2,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 641,
       "name": "Bard",
       "club": "LEE",
@@ -10338,47 +10308,6 @@
         "review_required": false
       },
       "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 562,
-      "name": "Maeda",
-      "club": "IPS",
-      "position": 3,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.81,
-      "conservative_score": 0.43,
-      "availability_proxy": 0.66,
-      "expected_minutes": 40.2,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
       "status": "a",
       "news": ""
     },
@@ -10726,47 +10655,6 @@
       "news": ""
     },
     {
-      "id": 305,
-      "name": "Davis",
-      "club": "IPS",
-      "position": 2,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.83,
-      "conservative_score": 0.33,
-      "availability_proxy": 0.59,
-      "expected_minutes": 47.0,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
-      "status": "d",
-      "news": "Illness - 75% chance of playing"
-    },
-    {
       "id": 422,
       "name": "Mazraoui",
       "club": "MUN",
@@ -10839,6 +10727,47 @@
       "trend_label": "upturn",
       "status": "i",
       "news": "Thigh injury - Expected back 30 Dec"
+    },
+    {
+      "id": 635,
+      "name": "Larsson",
+      "club": "FUL",
+      "position": 3,
+      "opponents": [
+        "BHA"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 168.0,
+        "next_kickoff_gap_hours": 100.5,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.96,
+      "conservative_score": 0.31,
+      "availability_proxy": 0.7,
+      "expected_minutes": 38.1,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 1,
+      "teammate_attack_factor_experimental": 0.975,
+      "attack_trend": 0.999,
+      "defense_trend": 1.091,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 254,
+            "name": "Robinson",
+            "type": 2,
+            "status": "s",
+            "minutes": 1157.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
     },
     {
       "id": 421,
@@ -11845,22 +11774,47 @@
       "sixty_plus_minute_rate_proxy": 0.29,
       "cameo_rate": 0.6,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 320,
+      "name": "Akpom",
+      "club": "IPS",
+      "position": 4,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.68,
+      "conservative_score": 0.12,
+      "availability_proxy": 0.62,
+      "expected_minutes": 26.5,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.4,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -11906,47 +11860,6 @@
       "trend_label": "upturn",
       "status": "i",
       "news": "Concussion - Expected back 29 Dec"
-    },
-    {
-      "id": 320,
-      "name": "Akpom",
-      "club": "IPS",
-      "position": 4,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.66,
-      "conservative_score": 0.1,
-      "availability_proxy": 0.62,
-      "expected_minutes": 26.5,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.4,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
-      "status": "a",
-      "news": ""
     },
     {
       "id": 182,
@@ -12556,6 +12469,39 @@
       "trend_label": "upturn",
       "status": "i",
       "news": "Hamstring injury - Expected back 16 Jan"
+    },
+    {
+      "id": 318,
+      "name": "Philogene",
+      "club": "IPS",
+      "position": 3,
+      "opponents": [
+        "BRE"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 145.0,
+        "next_kickoff_gap_hours": 101.2,
+        "short_rest_rotation_watch": false
+      },
+      "expected_points_proxy": 1.44,
+      "conservative_score": -0.04,
+      "availability_proxy": 0.64,
+      "expected_minutes": 38.9,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.4,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
+      "attack_trend": 0.887,
+      "defense_trend": 1.024,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [],
+        "primary_gk_flag": false,
+        "review_required": false
+      },
+      "trend_label": "downturn",
+      "status": "a",
+      "news": ""
     },
     {
       "id": 395,
@@ -13664,22 +13610,14 @@
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
@@ -14179,22 +14117,14 @@
       "sixty_plus_minute_rate_proxy": 0.43,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "i",
@@ -14619,67 +14549,18 @@
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.4,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",
       "news": ""
-    },
-    {
-      "id": 635,
-      "name": "Larsson",
-      "club": "FUL",
-      "position": 3,
-      "opponents": [
-        "BHA"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 168.0,
-        "next_kickoff_gap_hours": 100.5,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 1.28,
-      "conservative_score": -0.58,
-      "availability_proxy": 0.45,
-      "expected_minutes": 24.8,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.999,
-      "defense_trend": 1.091,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 254,
-            "name": "Robinson",
-            "type": 2,
-            "status": "s",
-            "minutes": 1157.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "d",
-      "news": "Muscular injury - 75% chance of playing"
     },
     {
       "id": 532,
@@ -15026,47 +14907,6 @@
       "news": "Ankle injury - Expected back 2 Jan"
     },
     {
-      "id": 318,
-      "name": "Philogene",
-      "club": "IPS",
-      "position": 3,
-      "opponents": [
-        "BRE"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 145.0,
-        "next_kickoff_gap_hours": 101.2,
-        "short_rest_rotation_watch": false
-      },
-      "expected_points_proxy": 0.94,
-      "conservative_score": -0.76,
-      "availability_proxy": 0.42,
-      "expected_minutes": 25.3,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.4,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 0.887,
-      "defense_trend": 1.024,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "downturn",
-      "status": "d",
-      "news": "Illness - 75% chance of playing"
-    },
-    {
       "id": 371,
       "name": "Gravenberch",
       "club": "LIV",
@@ -15331,22 +15171,14 @@
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "i",
@@ -15783,22 +15615,14 @@
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 0,
+      "teammate_attack_factor_experimental": 1.0,
       "attack_trend": 0.887,
       "defense_trend": 1.024,
       "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 305,
-            "name": "Davis",
-            "type": 2,
-            "status": "d",
-            "minutes": 1361.0
-          }
-        ],
+        "key_defensive_absences": [],
         "primary_gk_flag": false,
-        "review_required": true
+        "review_required": false
       },
       "trend_label": "downturn",
       "status": "a",

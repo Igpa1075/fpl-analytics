@@ -14,7 +14,7 @@ OUT? Calafiori (DEF, ARS) | heuristic 2.55 | estimated budget ceiling £6.9m
   -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +2.72
   -> Vuskovic             BHA £5.6m | FDR 2.3 | rivals 2/12 | score +2.70
   -> Muharemović          LEE £5.5m | FDR 3.0 | rivals 2/12 | score +2.50
-OUT? Konsa (DEF, ARS) | heuristic 2.35 | estimated budget ceiling £6.0m
+OUT? Konsa (DEF, ARS) | heuristic 2.35 | estimated budget ceiling £5.9m
   -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +2.91
   -> Vuskovic             BHA £5.6m | FDR 2.3 | rivals 2/12 | score +2.89
   -> Muharemović          LEE £5.5m | FDR 3.0 | rivals 2/12 | score +2.69

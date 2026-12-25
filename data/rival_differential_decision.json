@@ -443,6 +443,24 @@
       "vs_mbeumo_next_gw_proxy": -1.2
     },
     {
+      "id": 591,
+      "name": "Enciso",
+      "club": "IPS",
+      "next_opponent": [
+        "BRE"
+      ],
+      "model_proxy_xpts": 3.18,
+      "conservative_score": 2.05,
+      "expected_minutes": 74.6,
+      "last_published_rival_ownership": 0,
+      "last_published_rival_starters": 0,
+      "rival_sample_size": 12,
+      "owned_by_nearest_rival": false,
+      "owned_by_leader": false,
+      "current_market_price": 5.5,
+      "vs_mbeumo_next_gw_proxy": -1.21
+    },
+    {
       "id": 211,
       "name": "Yeremy",
       "club": "CRY",
@@ -459,24 +477,6 @@
       "owned_by_leader": false,
       "current_market_price": 5.5,
       "vs_mbeumo_next_gw_proxy": -1.21
-    },
-    {
-      "id": 591,
-      "name": "Enciso",
-      "club": "IPS",
-      "next_opponent": [
-        "BRE"
-      ],
-      "model_proxy_xpts": 3.15,
-      "conservative_score": 2.03,
-      "expected_minutes": 74.6,
-      "last_published_rival_ownership": 0,
-      "last_published_rival_starters": 0,
-      "rival_sample_size": 12,
-      "owned_by_nearest_rival": false,
-      "owned_by_leader": false,
-      "current_market_price": 5.5,
-      "vs_mbeumo_next_gw_proxy": -1.24
     },
     {
       "id": 339,

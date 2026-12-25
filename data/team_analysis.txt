@@ -18,7 +18,7 @@ Slot Player                 Club  Pos     £m  Form   PPG  Score Status
   11 N.Jackson              AVL   FWD    7.0   5.4   5.5   5.43 a
   12 Leno                   FUL   GKP    4.5   2.6   3.4   2.84 a
   13 Dewsbury-Hall          EVE   MID    6.7   4.2   4.6   4.32 a
-  14 Konsa                  ARS   DEF    4.6   1.0   4.8   2.14 a
+  14 Konsa                  ARS   DEF    4.5   1.0   4.8   2.14 a
   15 Ouattara               IPS   DEF    4.0   1.2   2.2   1.50 a
 
 Suggested XI based on the heuristic (review injury/news before deadline):

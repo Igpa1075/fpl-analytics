@@ -13,4 +13,4 @@ fpl_id,player,team,fpl_position,matches_available,starts_with_position,most_comm
 592,Ouattara,IPS,DEF,5,5,2,WIDE_DEFENSIVE_SLOT,0,NONE,"2,2,2,2,2",40,35
 109,Verbruggen,BHA,GK,5,5,1,GOALKEEPER,0,NONE,"1,1,1,1,1",50,90
 8,Calafiori,ARS,DEF,5,3,3,WIDE_DEFENSIVE_SLOT,0,NONE,"3,3,3",55,65
-31,Konsa,ARS,DEF,5,3,5,CENTRAL_DEFENSIVE_SLOT,0,NONE,"5,5,5",46,63
+31,Konsa,ARS,DEF,5,3,5,CENTRAL_DEFENSIVE_SLOT,0,NONE,"5,5,5",45,63
