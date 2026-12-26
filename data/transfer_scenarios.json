@@ -1,6 +1,6 @@
 {
   "target_gw": 17,
-  "forecast_source": "data/contextual_forecasts/2026-12-25.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-26.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 16,
   "bank_tenths_million_proxy": 14,
