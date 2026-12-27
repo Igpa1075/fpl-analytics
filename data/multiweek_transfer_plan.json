@@ -1,13 +1,142 @@
 {
-  "target_gw": 17,
-  "last_gw": 21,
-  "captured_at_utc": "2026-12-26T10:24:32.658253+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-26.json",
-  "snapshot_source": "data/snapshots/2026-12-26.json",
-  "hold_five_gw_expected_points": 331.953,
+  "target_gw": 18,
+  "last_gw": 22,
+  "captured_at_utc": "2026-12-27T10:34:39.674169+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-27.json",
+  "snapshot_source": "data/snapshots/2026-12-27.json",
+  "hold_five_gw_expected_points": 342.035,
   "verified_private_inputs_used": false,
   "user_confirmed_bank_and_free_transfers": false,
   "ranked_scenarios": [
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 8,
+          "out_name": "Calafiori",
+          "in": 534,
+          "in_name": "Hume"
+        },
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 53,
+          "in_name": "Manzambi"
+        }
+      ],
+      "remaining_bank_proxy": 30,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 73.964
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 75.366
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 71.58
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 74.188
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 71.926
+        }
+      ],
+      "five_gw_gross_points": 367.024,
+      "gross_gain_vs_hold": 24.989,
+      "net_gain_if_all_transfers_cost_4": 16.989
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 53,
+          "in_name": "Manzambi"
+        },
+        {
+          "out": 31,
+          "out_name": "Konsa",
+          "in": 534,
+          "in_name": "Hume"
+        }
+      ],
+      "remaining_bank_proxy": 20,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 73.964
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 75.366
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 71.58
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 74.188
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 71.926
+        }
+      ],
+      "five_gw_gross_points": 367.024,
+      "gross_gain_vs_hold": 24.989,
+      "net_gain_if_all_transfers_cost_4": 16.989
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 8,
+          "out_name": "Calafiori",
+          "in": 60,
+          "in_name": "Hill"
+        },
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 53,
+          "in_name": "Manzambi"
+        }
+      ],
+      "remaining_bank_proxy": 12,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 74.13
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 75.128
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 71.362
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 74.776
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 71.266
+        }
+      ],
+      "five_gw_gross_points": 366.662,
+      "gross_gain_vs_hold": 24.627,
+      "net_gain_if_all_transfers_cost_4": 16.627
+    },
     {
       "transfer_count": 2,
       "transfers": [
@@ -18,38 +147,124 @@
           "in_name": "Hall"
         },
         {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 53,
+          "in_name": "Manzambi"
         }
       ],
-      "remaining_bank_proxy": 17,
+      "remaining_bank_proxy": 20,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 72.351
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 72.952
+          "expected_xi_with_captain": 74.065
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 72.062
+          "expected_xi_with_captain": 74.669
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 70.362
+          "expected_xi_with_captain": 71.705
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 72.464
+          "expected_xi_with_captain": 74.712
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 70.409
         }
       ],
-      "five_gw_gross_points": 360.191,
-      "gross_gain_vs_hold": 28.238,
-      "net_gain_if_all_transfers_cost_4": 20.238
+      "five_gw_gross_points": 365.56,
+      "gross_gain_vs_hold": 23.525,
+      "net_gain_if_all_transfers_cost_4": 15.525
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 53,
+          "in_name": "Manzambi"
+        },
+        {
+          "out": 31,
+          "out_name": "Konsa",
+          "in": 449,
+          "in_name": "Hall"
+        }
+      ],
+      "remaining_bank_proxy": 10,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 74.065
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 74.669
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 71.705
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 74.712
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 70.409
+        }
+      ],
+      "five_gw_gross_points": 365.56,
+      "gross_gain_vs_hold": 23.525,
+      "net_gain_if_all_transfers_cost_4": 15.525
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 53,
+          "in_name": "Manzambi"
+        },
+        {
+          "out": 592,
+          "out_name": "Ouattara",
+          "in": 449,
+          "in_name": "Hall"
+        }
+      ],
+      "remaining_bank_proxy": 5,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 74.065
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 74.669
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 71.705
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 74.712
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 70.409
+        }
+      ],
+      "five_gw_gross_points": 365.56,
+      "gross_gain_vs_hold": 23.525,
+      "net_gain_if_all_transfers_cost_4": 15.525
     },
     {
       "transfer_count": 2,
@@ -57,181 +272,212 @@
         {
           "out": 8,
           "out_name": "Calafiori",
-          "in": 334,
-          "in_name": "Muharemović"
+          "in": 60,
+          "in_name": "Hill"
         },
         {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 95,
+          "in_name": "O.Dango"
         }
       ],
-      "remaining_bank_proxy": 14,
+      "remaining_bank_proxy": 11,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 72.54
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 72.242
+          "expected_xi_with_captain": 74.117
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 72.251
+          "expected_xi_with_captain": 74.595
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 69.673
+          "expected_xi_with_captain": 69.501
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 71.754
+          "expected_xi_with_captain": 72.838
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 69.77
         }
       ],
-      "five_gw_gross_points": 358.46,
-      "gross_gain_vs_hold": 26.507,
-      "net_gain_if_all_transfers_cost_4": 18.507
+      "five_gw_gross_points": 360.821,
+      "gross_gain_vs_hold": 18.786,
+      "net_gain_if_all_transfers_cost_4": 10.786
     },
     {
       "transfer_count": 2,
       "transfers": [
         {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
+          "out": 8,
+          "out_name": "Calafiori",
+          "in": 449,
+          "in_name": "Hall"
+        },
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 95,
+          "in_name": "O.Dango"
+        }
+      ],
+      "remaining_bank_proxy": 19,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 74.052
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 74.136
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 69.845
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 72.773
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.912
+        }
+      ],
+      "five_gw_gross_points": 359.718,
+      "gross_gain_vs_hold": 17.683,
+      "net_gain_if_all_transfers_cost_4": 9.683
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 95,
+          "in_name": "O.Dango"
         },
         {
           "out": 31,
           "out_name": "Konsa",
-          "in": 334,
-          "in_name": "Muharemović"
+          "in": 449,
+          "in_name": "Hall"
+        }
+      ],
+      "remaining_bank_proxy": 9,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 74.052
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 74.136
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 69.845
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 72.773
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.912
+        }
+      ],
+      "five_gw_gross_points": 359.718,
+      "gross_gain_vs_hold": 17.683,
+      "net_gain_if_all_transfers_cost_4": 9.683
+    },
+    {
+      "transfer_count": 2,
+      "transfers": [
+        {
+          "out": 236,
+          "out_name": "Dewsbury-Hall",
+          "in": 95,
+          "in_name": "O.Dango"
+        },
+        {
+          "out": 592,
+          "out_name": "Ouattara",
+          "in": 449,
+          "in_name": "Hall"
         }
       ],
       "remaining_bank_proxy": 4,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 72.54
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 72.242
+          "expected_xi_with_captain": 74.052
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 72.251
+          "expected_xi_with_captain": 74.136
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 69.673
+          "expected_xi_with_captain": 69.845
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 71.754
+          "expected_xi_with_captain": 72.773
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.912
         }
       ],
-      "five_gw_gross_points": 358.46,
-      "gross_gain_vs_hold": 26.507,
-      "net_gain_if_all_transfers_cost_4": 18.507
+      "five_gw_gross_points": 359.718,
+      "gross_gain_vs_hold": 17.683,
+      "net_gain_if_all_transfers_cost_4": 9.683
     },
     {
-      "transfer_count": 2,
-      "transfers": [
-        {
-          "out": 8,
-          "out_name": "Calafiori",
-          "in": 504,
-          "in_name": "Vuskovic"
-        },
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 53,
-          "in_name": "Manzambi"
-        }
-      ],
-      "remaining_bank_proxy": 2,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 72.352
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 71.635
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 72.063
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 69.991
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 72.218
-        }
-      ],
-      "five_gw_gross_points": 358.259,
-      "gross_gain_vs_hold": 26.306,
-      "net_gain_if_all_transfers_cost_4": 18.306
-    },
-    {
-      "transfer_count": 2,
+      "transfer_count": 1,
       "transfers": [
         {
           "out": 8,
           "out_name": "Calafiori",
           "in": 534,
           "in_name": "Hume"
-        },
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
         }
       ],
-      "remaining_bank_proxy": 28,
+      "remaining_bank_proxy": 26,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 72.536
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 72.238
+          "expected_xi_with_captain": 71.723
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 72.247
+          "expected_xi_with_captain": 72.604
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 69.67
+          "expected_xi_with_captain": 69.144
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 71.322
+          "expected_xi_with_captain": 71.557
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.97
         }
       ],
-      "five_gw_gross_points": 358.013,
-      "gross_gain_vs_hold": 26.06,
-      "net_gain_if_all_transfers_cost_4": 18.06
+      "five_gw_gross_points": 353.998,
+      "gross_gain_vs_hold": 11.963,
+      "net_gain_if_all_transfers_cost_4": 7.963
     },
     {
-      "transfer_count": 2,
+      "transfer_count": 1,
       "transfers": [
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
-        },
         {
           "out": 31,
           "out_name": "Konsa",
@@ -239,42 +485,36 @@
           "in_name": "Hume"
         }
       ],
-      "remaining_bank_proxy": 18,
+      "remaining_bank_proxy": 16,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 72.536
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 72.238
+          "expected_xi_with_captain": 71.723
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 72.247
+          "expected_xi_with_captain": 72.604
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 69.67
+          "expected_xi_with_captain": 69.144
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 71.322
+          "expected_xi_with_captain": 71.557
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.97
         }
       ],
-      "five_gw_gross_points": 358.013,
-      "gross_gain_vs_hold": 26.06,
-      "net_gain_if_all_transfers_cost_4": 18.06
+      "five_gw_gross_points": 353.998,
+      "gross_gain_vs_hold": 11.963,
+      "net_gain_if_all_transfers_cost_4": 7.963
     },
     {
-      "transfer_count": 2,
+      "transfer_count": 1,
       "transfers": [
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
-        },
         {
           "out": 592,
           "out_name": "Ouattara",
@@ -282,198 +522,32 @@
           "in_name": "Hume"
         }
       ],
-      "remaining_bank_proxy": 13,
+      "remaining_bank_proxy": 11,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 72.536
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 72.238
+          "expected_xi_with_captain": 71.723
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 72.247
+          "expected_xi_with_captain": 72.604
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 69.67
+          "expected_xi_with_captain": 69.144
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 71.322
+          "expected_xi_with_captain": 71.557
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.97
         }
       ],
-      "five_gw_gross_points": 358.013,
-      "gross_gain_vs_hold": 26.06,
-      "net_gain_if_all_transfers_cost_4": 18.06
-    },
-    {
-      "transfer_count": 2,
-      "transfers": [
-        {
-          "out": 8,
-          "out_name": "Calafiori",
-          "in": 504,
-          "in_name": "Vuskovic"
-        },
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 95,
-          "in_name": "O.Dango"
-        }
-      ],
-      "remaining_bank_proxy": 0,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 72.781
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 72.56
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 72.492
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 68.945
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 71.166
-        }
-      ],
-      "five_gw_gross_points": 357.944,
-      "gross_gain_vs_hold": 25.991,
-      "net_gain_if_all_transfers_cost_4": 17.991
-    },
-    {
-      "transfer_count": 2,
-      "transfers": [
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
-        },
-        {
-          "out": 68,
-          "out_name": "Tavernier",
-          "in": 95,
-          "in_name": "O.Dango"
-        }
-      ],
-      "remaining_bank_proxy": 18,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 72.517
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 71.884
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 72.228
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 68.725
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 70.199
-        }
-      ],
-      "five_gw_gross_points": 355.553,
-      "gross_gain_vs_hold": 23.6,
-      "net_gain_if_all_transfers_cost_4": 15.6
-    },
-    {
-      "transfer_count": 2,
-      "transfers": [
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 95,
-          "in_name": "O.Dango"
-        },
-        {
-          "out": 68,
-          "out_name": "Tavernier",
-          "in": 127,
-          "in_name": "Gomez"
-        }
-      ],
-      "remaining_bank_proxy": 18,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 72.517
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 71.884
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 72.228
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 68.725
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 70.199
-        }
-      ],
-      "five_gw_gross_points": 355.553,
-      "gross_gain_vs_hold": 23.6,
-      "net_gain_if_all_transfers_cost_4": 15.6
-    },
-    {
-      "transfer_count": 1,
-      "transfers": [
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 127,
-          "in_name": "Gomez"
-        }
-      ],
-      "remaining_bank_proxy": 14,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 70.068
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 69.77
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 69.779
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 67.416
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 69.069
-        }
-      ],
-      "five_gw_gross_points": 346.102,
-      "gross_gain_vs_hold": 14.149,
-      "net_gain_if_all_transfers_cost_4": 10.149
+      "five_gw_gross_points": 353.998,
+      "gross_gain_vs_hold": 11.963,
+      "net_gain_if_all_transfers_cost_4": 7.963
     },
     {
       "transfer_count": 1,
@@ -481,36 +555,73 @@
         {
           "out": 8,
           "out_name": "Calafiori",
-          "in": 504,
-          "in_name": "Vuskovic"
+          "in": 60,
+          "in_name": "Hill"
         }
       ],
-      "remaining_bank_proxy": 13,
+      "remaining_bank_proxy": 8,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 69.674
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 69.453
+          "expected_xi_with_captain": 71.889
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 69.52
+          "expected_xi_with_captain": 72.367
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 67.596
+          "expected_xi_with_captain": 68.926
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 69.178
+          "expected_xi_with_captain": 72.146
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 68.31
         }
       ],
-      "five_gw_gross_points": 345.421,
-      "gross_gain_vs_hold": 13.468,
-      "net_gain_if_all_transfers_cost_4": 9.468
+      "five_gw_gross_points": 353.638,
+      "gross_gain_vs_hold": 11.603,
+      "net_gain_if_all_transfers_cost_4": 7.603
+    },
+    {
+      "transfer_count": 1,
+      "transfers": [
+        {
+          "out": 8,
+          "out_name": "Calafiori",
+          "in": 449,
+          "in_name": "Hall"
+        }
+      ],
+      "remaining_bank_proxy": 16,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 71.824
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 71.908
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 69.269
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 72.081
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 67.452
+        }
+      ],
+      "five_gw_gross_points": 352.534,
+      "gross_gain_vs_hold": 10.499,
+      "net_gain_if_all_transfers_cost_4": 6.499
     },
     {
       "transfer_count": 1,
@@ -518,110 +629,73 @@
         {
           "out": 31,
           "out_name": "Konsa",
-          "in": 504,
-          "in_name": "Vuskovic"
+          "in": 449,
+          "in_name": "Hall"
         }
       ],
-      "remaining_bank_proxy": 3,
+      "remaining_bank_proxy": 6,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 69.674
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 69.453
+          "expected_xi_with_captain": 71.824
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 69.52
+          "expected_xi_with_captain": 71.908
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 67.596
+          "expected_xi_with_captain": 69.269
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 69.178
+          "expected_xi_with_captain": 72.081
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 67.452
         }
       ],
-      "five_gw_gross_points": 345.421,
-      "gross_gain_vs_hold": 13.468,
-      "net_gain_if_all_transfers_cost_4": 9.468
+      "five_gw_gross_points": 352.534,
+      "gross_gain_vs_hold": 10.499,
+      "net_gain_if_all_transfers_cost_4": 6.499
     },
     {
       "transfer_count": 1,
       "transfers": [
         {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 53,
-          "in_name": "Manzambi"
-        }
-      ],
-      "remaining_bank_proxy": 3,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 69.398
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 69.113
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 69.109
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 67.256
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 69.915
-        }
-      ],
-      "five_gw_gross_points": 344.791,
-      "gross_gain_vs_hold": 12.838,
-      "net_gain_if_all_transfers_cost_4": 8.838
-    },
-    {
-      "transfer_count": 1,
-      "transfers": [
-        {
-          "out": 183,
-          "out_name": "Rudoni",
-          "in": 95,
-          "in_name": "O.Dango"
+          "out": 592,
+          "out_name": "Ouattara",
+          "in": 449,
+          "in_name": "Hall"
         }
       ],
       "remaining_bank_proxy": 1,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 69.827
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 70.039
+          "expected_xi_with_captain": 71.824
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 69.538
+          "expected_xi_with_captain": 71.908
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 66.209
+          "expected_xi_with_captain": 69.269
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 68.864
+          "expected_xi_with_captain": 72.081
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 67.452
         }
       ],
-      "five_gw_gross_points": 344.477,
-      "gross_gain_vs_hold": 12.524,
-      "net_gain_if_all_transfers_cost_4": 8.524
+      "five_gw_gross_points": 352.534,
+      "gross_gain_vs_hold": 10.499,
+      "net_gain_if_all_transfers_cost_4": 6.499
     },
     {
       "transfer_count": 1,
@@ -629,36 +703,36 @@
         {
           "out": 8,
           "out_name": "Calafiori",
-          "in": 334,
-          "in_name": "Muharemović"
+          "in": 85,
+          "in_name": "Van den Berg"
         }
       ],
-      "remaining_bank_proxy": 14,
+      "remaining_bank_proxy": 19,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 69.192
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 69.404
+          "expected_xi_with_captain": 71.478
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 69.038
+          "expected_xi_with_captain": 72.359
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 67.118
+          "expected_xi_with_captain": 68.203
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 69.56
+          "expected_xi_with_captain": 70.988
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 67.929
         }
       ],
-      "five_gw_gross_points": 344.312,
-      "gross_gain_vs_hold": 12.359,
-      "net_gain_if_all_transfers_cost_4": 8.359
+      "five_gw_gross_points": 350.957,
+      "gross_gain_vs_hold": 8.922,
+      "net_gain_if_all_transfers_cost_4": 4.922
     },
     {
       "transfer_count": 1,
@@ -666,175 +740,101 @@
         {
           "out": 31,
           "out_name": "Konsa",
-          "in": 334,
-          "in_name": "Muharemović"
+          "in": 85,
+          "in_name": "Van den Berg"
+        }
+      ],
+      "remaining_bank_proxy": 9,
+      "weekly": [
+        {
+          "gw": 18,
+          "expected_xi_with_captain": 71.478
+        },
+        {
+          "gw": 19,
+          "expected_xi_with_captain": 72.359
+        },
+        {
+          "gw": 20,
+          "expected_xi_with_captain": 68.203
+        },
+        {
+          "gw": 21,
+          "expected_xi_with_captain": 70.988
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 67.929
+        }
+      ],
+      "five_gw_gross_points": 350.957,
+      "gross_gain_vs_hold": 8.922,
+      "net_gain_if_all_transfers_cost_4": 4.922
+    },
+    {
+      "transfer_count": 1,
+      "transfers": [
+        {
+          "out": 592,
+          "out_name": "Ouattara",
+          "in": 85,
+          "in_name": "Van den Berg"
         }
       ],
       "remaining_bank_proxy": 4,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 69.192
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 69.404
+          "expected_xi_with_captain": 71.478
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 69.038
+          "expected_xi_with_captain": 72.359
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 67.118
+          "expected_xi_with_captain": 68.203
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 69.56
+          "expected_xi_with_captain": 70.988
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 67.929
         }
       ],
-      "five_gw_gross_points": 344.312,
-      "gross_gain_vs_hold": 12.359,
-      "net_gain_if_all_transfers_cost_4": 8.359
-    },
-    {
-      "transfer_count": 1,
-      "transfers": [
-        {
-          "out": 379,
-          "out_name": "Isak",
-          "in": 346,
-          "in_name": "Calvert-Lewin"
-        }
-      ],
-      "remaining_bank_proxy": 41,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 69.378
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 69.59
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 69.089
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 66.74
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 69.398
-        }
-      ],
-      "five_gw_gross_points": 344.195,
-      "gross_gain_vs_hold": 12.242,
-      "net_gain_if_all_transfers_cost_4": 8.242
-    },
-    {
-      "transfer_count": 1,
-      "transfers": [
-        {
-          "out": 8,
-          "out_name": "Calafiori",
-          "in": 534,
-          "in_name": "Hume"
-        }
-      ],
-      "remaining_bank_proxy": 28,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 69.188
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 69.4
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 69.034
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 67.114
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 69.128
-        }
-      ],
-      "five_gw_gross_points": 343.864,
-      "gross_gain_vs_hold": 11.911,
-      "net_gain_if_all_transfers_cost_4": 7.911
-    },
-    {
-      "transfer_count": 1,
-      "transfers": [
-        {
-          "out": 68,
-          "out_name": "Tavernier",
-          "in": 127,
-          "in_name": "Gomez"
-        }
-      ],
-      "remaining_bank_proxy": 31,
-      "weekly": [
-        {
-          "gw": 17,
-          "expected_xi_with_captain": 69.41
-        },
-        {
-          "gw": 18,
-          "expected_xi_with_captain": 68.777
-        },
-        {
-          "gw": 19,
-          "expected_xi_with_captain": 69.256
-        },
-        {
-          "gw": 20,
-          "expected_xi_with_captain": 67.376
-        },
-        {
-          "gw": 21,
-          "expected_xi_with_captain": 68.21
-        }
-      ],
-      "five_gw_gross_points": 343.029,
-      "gross_gain_vs_hold": 11.076,
-      "net_gain_if_all_transfers_cost_4": 7.076
+      "five_gw_gross_points": 350.957,
+      "gross_gain_vs_hold": 8.922,
+      "net_gain_if_all_transfers_cost_4": 4.922
     },
     {
       "transfer_count": 0,
       "transfers": [],
-      "remaining_bank_proxy": 14,
+      "remaining_bank_proxy": 13,
       "weekly": [
         {
-          "gw": 17,
-          "expected_xi_with_captain": 66.72
-        },
-        {
           "gw": 18,
-          "expected_xi_with_captain": 66.932
+          "expected_xi_with_captain": 69.211
         },
         {
           "gw": 19,
-          "expected_xi_with_captain": 66.566
+          "expected_xi_with_captain": 70.092
         },
         {
           "gw": 20,
-          "expected_xi_with_captain": 64.86
+          "expected_xi_with_captain": 67.26
         },
         {
           "gw": 21,
-          "expected_xi_with_captain": 66.875
+          "expected_xi_with_captain": 69.452
+        },
+        {
+          "gw": 22,
+          "expected_xi_with_captain": 66.02
         }
       ],
-      "five_gw_gross_points": 331.953,
+      "five_gw_gross_points": 342.035,
       "gross_gain_vs_hold": 0.0,
       "net_gain_if_all_transfers_cost_4": 0.0
     }
