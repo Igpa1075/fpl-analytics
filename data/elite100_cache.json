@@ -714,6 +714,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        504,
+        362,
+        566,
+        127,
+        426,
+        156,
+        480,
+        124,
+        106,
+        411,
+        496,
+        346,
+        112,
+        334
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
     }
   },
   "3783180": {
@@ -989,6 +1012,75 @@
         31
       ],
       "captain": 336,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "15": {
+      "players": [
+        597,
+        115,
+        499,
+        449,
+        4,
+        53,
+        40,
+        368,
+        249,
+        411,
+        166,
+        385,
+        112,
+        336,
+        627
+      ],
+      "captain": 115,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        115,
+        4,
+        449,
+        124,
+        368,
+        40,
+        53,
+        249,
+        411,
+        166,
+        597,
+        499,
+        112,
+        336
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        597,
+        112,
+        499,
+        115,
+        4,
+        40,
+        368,
+        53,
+        166,
+        411,
+        165,
+        385,
+        124,
+        449,
+        336
+      ],
+      "captain": 166,
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
@@ -5645,6 +5737,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        504,
+        4,
+        566,
+        362,
+        366,
+        124,
+        40,
+        53,
+        165,
+        411,
+        496,
+        346,
+        68,
+        173
+      ],
+      "captain": 165,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "5333454": {
@@ -8234,6 +8349,29 @@
         176
       ],
       "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        60,
+        334,
+        115,
+        453,
+        124,
+        40,
+        426,
+        411,
+        166,
+        249,
+        497,
+        70,
+        31,
+        176
+      ],
+      "captain": 426,
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
@@ -11249,6 +11387,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        4,
+        115,
+        87,
+        40,
+        426,
+        366,
+        124,
+        411,
+        106,
+        249,
+        497,
+        534,
+        613,
+        175
+      ],
+      "captain": 411,
+      "chip": "freehit",
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "374639": {
@@ -12802,6 +12963,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        4,
+        504,
+        87,
+        366,
+        124,
+        95,
+        40,
+        411,
+        346,
+        166,
+        496,
+        183,
+        334,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
     }
   },
   "433296": {
@@ -13589,6 +13773,75 @@
       "captain": 411,
       "chip": null,
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "15": {
+      "players": [
+        109,
+        115,
+        356,
+        4,
+        124,
+        601,
+        366,
+        154,
+        346,
+        411,
+        166,
+        251,
+        112,
+        40,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        4,
+        334,
+        115,
+        566,
+        40,
+        154,
+        366,
+        124,
+        346,
+        411,
+        251,
+        356,
+        166,
+        601
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        334,
+        4,
+        566,
+        124,
+        40,
+        366,
+        154,
+        411,
+        165,
+        497,
+        356,
+        346,
+        601
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -17902,6 +18155,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        60,
+        112,
+        366,
+        15,
+        480,
+        124,
+        453,
+        411,
+        106,
+        385,
+        566,
+        79,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "1937257": {
@@ -21241,6 +21517,29 @@
       "captain": 411,
       "chip": "3xc",
       "transfers": 3,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        4,
+        115,
+        504,
+        334,
+        60,
+        154,
+        40,
+        124,
+        106,
+        411,
+        497,
+        346,
+        183,
+        290
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -26294,6 +26593,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        8,
+        115,
+        566,
+        68,
+        124,
+        453,
+        366,
+        166,
+        106,
+        411,
+        497,
+        40,
+        334,
+        330
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "2371270": {
@@ -28474,6 +28796,29 @@
       "chip": "3xc",
       "transfers": 3,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        504,
+        566,
+        40,
+        15,
+        366,
+        124,
+        106,
+        379,
+        411,
+        496,
+        334,
+        112,
+        558
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "106739": {
@@ -29826,6 +30171,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        362,
+        4,
+        15,
+        127,
+        366,
+        40,
+        411,
+        106,
+        165,
+        497,
+        94,
+        334,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
     }
   },
   "2597500": {
@@ -30363,6 +30731,29 @@
       "chip": "freehit",
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        362,
+        60,
+        504,
+        366,
+        68,
+        53,
+        124,
+        166,
+        411,
+        165,
+        496,
+        334,
+        112,
+        512
+      ],
+      "captain": 366,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "112097": {
@@ -30780,6 +31171,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        8,
+        40,
+        366,
+        124,
+        453,
+        15,
+        106,
+        411,
+        301,
+        346,
+        334,
+        60
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -32927,6 +33341,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        504,
+        115,
+        4,
+        566,
+        426,
+        366,
+        124,
+        53,
+        411,
+        249,
+        385,
+        334,
+        346,
+        183
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "1512272": {
@@ -34490,6 +34927,52 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        566,
+        504,
+        4,
+        334,
+        68,
+        480,
+        124,
+        346,
+        379,
+        411,
+        496,
+        53,
+        183,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        504,
+        4,
+        112,
+        53,
+        40,
+        480,
+        124,
+        346,
+        106,
+        411,
+        385,
+        183,
+        566,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "2953815": {
@@ -34861,6 +35344,29 @@
       "captain": 411,
       "chip": "3xc",
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        115,
+        112,
+        4,
+        366,
+        15,
+        40,
+        124,
+        346,
+        106,
+        411,
+        83,
+        453,
+        334,
+        566
+      ],
+      "captain": 411,
+      "chip": "bboost",
+      "transfers": 3,
       "transfer_cost": 0
     }
   },
@@ -35632,6 +36138,29 @@
       "captain": 411,
       "chip": "3xc",
       "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        504,
+        112,
+        566,
+        124,
+        480,
+        366,
+        40,
+        411,
+        106,
+        165,
+        497,
+        60,
+        334,
+        68
+      ],
+      "captain": 106,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -36639,6 +37168,29 @@
       "captain": 411,
       "chip": "3xc",
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        362,
+        366,
+        40,
+        480,
+        124,
+        346,
+        106,
+        411,
+        623,
+        68,
+        60,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
       "transfer_cost": 0
     }
   },
@@ -38600,6 +39152,29 @@
       "chip": null,
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        504,
+        60,
+        566,
+        362,
+        124,
+        40,
+        154,
+        480,
+        411,
+        346,
+        385,
+        183,
+        79,
+        334
+      ],
+      "captain": 154,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
     }
   },
   "899794": {
@@ -39302,6 +39877,52 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        1,
+        566,
+        4,
+        334,
+        115,
+        68,
+        154,
+        40,
+        124,
+        106,
+        411,
+        273,
+        112,
+        183,
+        321
+      ],
+      "captain": 115,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        4,
+        112,
+        334,
+        154,
+        124,
+        40,
+        411,
+        165,
+        106,
+        273,
+        183,
+        566,
+        323
+      ],
+      "captain": 154,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "5807061": {
@@ -39818,6 +40439,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        85,
+        115,
+        112,
+        426,
+        124,
+        480,
+        154,
+        346,
+        411,
+        249,
+        252,
+        68,
+        566,
+        334
+      ],
+      "captain": 249,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
     }
   },
   "3171889": {
@@ -40311,6 +40955,52 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        350,
+        334,
+        504,
+        115,
+        480,
+        366,
+        40,
+        124,
+        68,
+        379,
+        411,
+        623,
+        166,
+        173,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        350,
+        112,
+        504,
+        115,
+        480,
+        366,
+        40,
+        124,
+        106,
+        165,
+        411,
+        623,
+        334,
+        68,
+        173
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "695378": {
@@ -40496,6 +41186,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        115,
+        504,
+        362,
+        366,
+        124,
+        154,
+        480,
+        40,
+        411,
+        106,
+        623,
+        346,
+        112,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -41433,6 +42146,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        4,
+        60,
+        366,
+        15,
+        368,
+        105,
+        411,
+        249,
+        166,
+        496,
+        124,
+        566,
+        330
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "226013": {
@@ -41926,6 +42662,75 @@
       "chip": null,
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "15": {
+      "players": [
+        496,
+        115,
+        449,
+        362,
+        453,
+        124,
+        480,
+        366,
+        346,
+        166,
+        411,
+        385,
+        112,
+        68,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        334,
+        362,
+        115,
+        124,
+        366,
+        480,
+        68,
+        411,
+        346,
+        79,
+        496,
+        453,
+        112,
+        449
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        4,
+        87,
+        115,
+        124,
+        154,
+        40,
+        15,
+        411,
+        106,
+        165,
+        301,
+        127,
+        88,
+        173
+      ],
+      "captain": 411,
+      "chip": "freehit",
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "1844550": {
@@ -42345,6 +43150,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        566,
+        334,
+        504,
+        40,
+        480,
+        366,
+        124,
+        346,
+        106,
+        411,
+        412,
+        356,
+        68,
+        60
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -43656,6 +44484,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        115,
+        362,
+        112,
+        154,
+        366,
+        40,
+        124,
+        106,
+        411,
+        346,
+        497,
+        566,
+        334,
+        68
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "703096": {
@@ -43749,6 +44600,75 @@
       "captain": 411,
       "chip": null,
       "transfers": 1,
+      "transfer_cost": 0
+    },
+    "15": {
+      "players": [
+        109,
+        334,
+        115,
+        504,
+        480,
+        453,
+        366,
+        183,
+        411,
+        346,
+        166,
+        385,
+        112,
+        60,
+        68
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        504,
+        115,
+        60,
+        334,
+        533,
+        68,
+        480,
+        366,
+        166,
+        411,
+        385,
+        453,
+        183,
+        346
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        504,
+        115,
+        533,
+        60,
+        453,
+        15,
+        480,
+        366,
+        106,
+        411,
+        385,
+        346,
+        334,
+        183
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -44029,6 +44949,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        504,
+        115,
+        566,
+        156,
+        368,
+        426,
+        453,
+        411,
+        166,
+        346,
+        57,
+        334,
+        68,
+        173
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 0,
       "transfer_cost": 0
     }
   },
@@ -44421,6 +45364,29 @@
         109,
         453,
         112,
+        173
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        4,
+        112,
+        366,
+        40,
+        15,
+        124,
+        453,
+        411,
+        346,
+        109,
+        79,
+        334,
         173
       ],
       "captain": 411,
@@ -45626,6 +46592,29 @@
       "chip": "bboost",
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        504,
+        115,
+        362,
+        366,
+        15,
+        124,
+        480,
+        165,
+        411,
+        346,
+        385,
+        334,
+        60,
+        68
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
     }
   },
   "212819": {
@@ -45954,6 +46943,29 @@
       "chip": null,
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        4,
+        115,
+        334,
+        127,
+        154,
+        366,
+        40,
+        346,
+        411,
+        106,
+        412,
+        423,
+        31,
+        212
+      ],
+      "captain": 154,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "129802": {
@@ -46213,6 +47225,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        112,
+        566,
+        115,
+        426,
+        124,
+        366,
+        480,
+        346,
+        411,
+        106,
+        301,
+        52,
+        334,
+        330
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "2089946": {
@@ -46306,6 +47341,52 @@
       "captain": 453,
       "chip": null,
       "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        82,
+        115,
+        4,
+        579,
+        60,
+        366,
+        15,
+        124,
+        453,
+        79,
+        411,
+        572,
+        183,
+        346,
+        449
+      ],
+      "captain": 115,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        362,
+        88,
+        115,
+        95,
+        53,
+        124,
+        40,
+        165,
+        106,
+        411,
+        350,
+        453,
+        60,
+        533
+      ],
+      "captain": 106,
+      "chip": "wildcard",
+      "transfers": 0,
       "transfer_cost": 0
     }
   },
@@ -46637,6 +47718,52 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        4,
+        115,
+        334,
+        566,
+        15,
+        368,
+        68,
+        411,
+        346,
+        166,
+        497,
+        453,
+        53,
+        586
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        4,
+        115,
+        566,
+        15,
+        368,
+        40,
+        53,
+        453,
+        411,
+        165,
+        497,
+        346,
+        334,
+        586
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 4
     }
   },
   "936917": {
@@ -46754,6 +47881,29 @@
       "chip": null,
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        362,
+        236,
+        124,
+        366,
+        40,
+        166,
+        411,
+        165,
+        1,
+        453,
+        8,
+        334
+      ],
+      "captain": 165,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
     }
   },
   "8050576": {
@@ -46866,6 +48016,29 @@
         453,
         31,
         112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        566,
+        366,
+        124,
+        40,
+        15,
+        453,
+        411,
+        106,
+        57,
+        346,
+        334,
+        31
       ],
       "captain": 411,
       "chip": null,
@@ -47529,6 +48702,29 @@
       "chip": null,
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        334,
+        115,
+        566,
+        40,
+        366,
+        124,
+        426,
+        411,
+        346,
+        249,
+        496,
+        453,
+        586,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "375939": {
@@ -47717,6 +48913,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        60,
+        115,
+        566,
+        426,
+        40,
+        124,
+        453,
+        106,
+        346,
+        411,
+        623,
+        334,
+        598,
+        183
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "1367416": {
@@ -47806,6 +49025,52 @@
         79,
         112,
         233
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        566,
+        115,
+        68,
+        154,
+        480,
+        366,
+        124,
+        79,
+        411,
+        497,
+        166,
+        362,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        362,
+        112,
+        115,
+        68,
+        154,
+        480,
+        366,
+        124,
+        165,
+        411,
+        497,
+        79,
+        566,
+        334
       ],
       "captain": 411,
       "chip": null,
@@ -48140,6 +49405,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        112,
+        115,
+        504,
+        40,
+        366,
+        124,
+        236,
+        453,
+        106,
+        411,
+        496,
+        346,
+        566,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
       "transfer_cost": 0
     }
   },
@@ -48517,6 +49805,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        57,
+        362,
+        115,
+        113,
+        426,
+        366,
+        124,
+        95,
+        165,
+        106,
+        411,
+        83,
+        52,
+        534,
+        501
+      ],
+      "captain": 426,
+      "chip": "freehit",
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "1929106": {
@@ -48705,6 +50016,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        362,
+        334,
+        566,
+        112,
+        124,
+        426,
+        40,
+        106,
+        411,
+        251,
+        346,
+        68,
+        53
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
     }
   },
   "876095": {
@@ -48794,6 +50128,29 @@
         366,
         362,
         87
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        362,
+        87,
+        154,
+        366,
+        124,
+        40,
+        106,
+        346,
+        411,
+        385,
+        68,
+        566,
+        334
       ],
       "captain": 411,
       "chip": null,
@@ -49223,6 +50580,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        8,
+        362,
+        115,
+        40,
+        124,
+        366,
+        453,
+        166,
+        346,
+        411,
+        496,
+        68,
+        60,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "558174": {
@@ -49387,6 +50767,29 @@
       "captain": 411,
       "chip": "3xc",
       "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        28,
+        4,
+        504,
+        115,
+        53,
+        366,
+        40,
+        480,
+        411,
+        166,
+        249,
+        109,
+        52,
+        334,
+        449
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
       "transfer_cost": 0
     }
   },
@@ -49695,6 +51098,52 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        334,
+        115,
+        504,
+        124,
+        40,
+        154,
+        68,
+        366,
+        411,
+        346,
+        572,
+        8,
+        112,
+        166
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        112,
+        115,
+        504,
+        124,
+        40,
+        154,
+        15,
+        366,
+        411,
+        165,
+        572,
+        346,
+        334,
+        87
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
     }
   },
   "765710": {
@@ -49788,6 +51237,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        334,
+        362,
+        115,
+        366,
+        480,
+        124,
+        40,
+        165,
+        411,
+        346,
+        623,
+        68,
+        566,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -50024,6 +51496,29 @@
       "captain": 115,
       "chip": "3xc",
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        115,
+        504,
+        362,
+        154,
+        366,
+        124,
+        40,
+        106,
+        411,
+        249,
+        623,
+        112,
+        334,
+        68
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -51017,6 +52512,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        60,
+        362,
+        480,
+        124,
+        426,
+        453,
+        411,
+        346,
+        166,
+        623,
+        566,
+        127,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "263454": {
@@ -51087,6 +52605,29 @@
       "captain": 411,
       "chip": "bboost",
       "transfers": 3,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        60,
+        504,
+        85,
+        334,
+        566,
+        426,
+        40,
+        236,
+        68,
+        411,
+        385,
+        138,
+        346,
+        52
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 0,
       "transfer_cost": 0
     }
   },
@@ -51230,6 +52771,29 @@
       "chip": "3xc",
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        4,
+        504,
+        112,
+        368,
+        480,
+        453,
+        127,
+        411,
+        166,
+        496,
+        346,
+        481,
+        60
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "151010": {
@@ -51367,6 +52931,29 @@
         8,
         166,
         112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        8,
+        4,
+        115,
+        453,
+        40,
+        366,
+        124,
+        166,
+        411,
+        346,
+        497,
+        112,
+        334,
+        68
       ],
       "captain": 411,
       "chip": null,
@@ -51514,6 +53101,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        8,
+        115,
+        362,
+        366,
+        124,
+        426,
+        53,
+        411,
+        166,
+        346,
+        111,
+        31,
+        183,
+        566
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "7940727": {
@@ -51585,6 +53195,29 @@
       "chip": null,
       "transfers": 1,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        4,
+        115,
+        112,
+        60,
+        453,
+        124,
+        426,
+        411,
+        346,
+        249,
+        625,
+        68,
+        566,
+        565
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "892186": {
@@ -51654,6 +53287,29 @@
       ],
       "captain": 411,
       "chip": "3xc",
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        28,
+        115,
+        504,
+        112,
+        366,
+        40,
+        368,
+        124,
+        411,
+        249,
+        346,
+        572,
+        453,
+        362,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
       "transfers": 1,
       "transfer_cost": 0
     }
@@ -51796,6 +53452,29 @@
       ],
       "captain": 411,
       "chip": "3xc",
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        4,
+        115,
+        112,
+        60,
+        124,
+        426,
+        53,
+        453,
+        368,
+        411,
+        302,
+        346,
+        79,
+        31
+      ],
+      "captain": 426,
+      "chip": null,
       "transfers": 0,
       "transfer_cost": 0
     }
@@ -52082,6 +53761,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        362,
+        115,
+        566,
+        95,
+        426,
+        124,
+        53,
+        427,
+        411,
+        106,
+        302,
+        346,
+        8,
+        332
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
     }
   },
   "2332819": {
@@ -52152,6 +53854,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        4,
+        366,
+        124,
+        453,
+        40,
+        106,
+        411,
+        346,
+        496,
+        334,
+        566,
+        98
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
       "transfer_cost": 0
     }
   },
@@ -52224,6 +53949,29 @@
       "chip": null,
       "transfers": 2,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        566,
+        4,
+        115,
+        368,
+        480,
+        124,
+        127,
+        453,
+        166,
+        411,
+        496,
+        346,
+        112,
+        173
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "820114": {
@@ -52293,6 +54041,29 @@
       ],
       "captain": 411,
       "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        230,
+        115,
+        87,
+        154,
+        426,
+        40,
+        124,
+        95,
+        411,
+        166,
+        623,
+        272,
+        175,
+        303
+      ],
+      "captain": 411,
+      "chip": "freehit",
       "transfers": 0,
       "transfer_cost": 0
     }
@@ -52365,6 +54136,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        112,
+        334,
+        236,
+        366,
+        124,
+        40,
+        165,
+        346,
+        411,
+        109,
+        566,
+        453,
+        305
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
       "transfer_cost": 0
     }
   },
@@ -52579,6 +54373,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        362,
+        115,
+        112,
+        426,
+        124,
+        40,
+        127,
+        346,
+        411,
+        106,
+        496,
+        566,
+        334,
+        68
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "1052778": {
@@ -52721,6 +54538,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        115,
+        4,
+        504,
+        124,
+        86,
+        366,
+        40,
+        411,
+        165,
+        346,
+        572,
+        68,
+        566,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
     }
   },
   "5831": {
@@ -52791,6 +54631,29 @@
       "captain": 411,
       "chip": null,
       "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        504,
+        87,
+        362,
+        124,
+        366,
+        426,
+        453,
+        106,
+        411,
+        165,
+        496,
+        566,
+        334,
+        183
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 3,
       "transfer_cost": 0
     }
   },
@@ -53004,6 +54867,29 @@
       "captain": 411,
       "chip": "bboost",
       "transfers": 4,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        87,
+        115,
+        60,
+        40,
+        453,
+        124,
+        15,
+        411,
+        346,
+        106,
+        384,
+        68,
+        334,
+        330
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
       "transfer_cost": 0
     }
   },
@@ -53502,6 +55388,29 @@
       "chip": null,
       "transfers": 0,
       "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        566,
+        87,
+        426,
+        366,
+        15,
+        127,
+        411,
+        165,
+        106,
+        572,
+        52,
+        362,
+        175
+      ],
+      "captain": 426,
+      "chip": "wildcard",
+      "transfers": 0,
+      "transfer_cost": 0
     }
   },
   "953182": {
@@ -53785,6 +55694,2278 @@
       "captain": 411,
       "chip": null,
       "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "1349025": {
+    "15": {
+      "players": [
+        109,
+        362,
+        115,
+        334,
+        366,
+        124,
+        40,
+        15,
+        154,
+        411,
+        166,
+        57,
+        79,
+        112,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        115,
+        566,
+        334,
+        154,
+        15,
+        366,
+        124,
+        40,
+        79,
+        411,
+        57,
+        166,
+        362,
+        85
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        362,
+        85,
+        154,
+        15,
+        366,
+        124,
+        40,
+        165,
+        411,
+        57,
+        566,
+        334,
+        79
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "2916308": {
+    "15": {
+      "players": [
+        1,
+        60,
+        115,
+        504,
+        40,
+        124,
+        366,
+        480,
+        346,
+        411,
+        166,
+        385,
+        68,
+        566,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        60,
+        504,
+        566,
+        115,
+        334,
+        480,
+        124,
+        68,
+        40,
+        411,
+        1,
+        366,
+        346,
+        166
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        60,
+        504,
+        115,
+        236,
+        15,
+        124,
+        366,
+        40,
+        165,
+        411,
+        385,
+        334,
+        346,
+        566
+      ],
+      "captain": 165,
+      "chip": "3xc",
+      "transfers": 3,
+      "transfer_cost": 0
+    }
+  },
+  "591952": {
+    "15": {
+      "players": [
+        109,
+        4,
+        504,
+        334,
+        68,
+        480,
+        52,
+        426,
+        124,
+        411,
+        166,
+        301,
+        31,
+        79,
+        175
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        566,
+        334,
+        504,
+        426,
+        124,
+        480,
+        68,
+        411,
+        106,
+        79,
+        301,
+        52,
+        31,
+        175
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        87,
+        115,
+        229,
+        426,
+        124,
+        40,
+        15,
+        411,
+        106,
+        165,
+        301,
+        52,
+        534,
+        175
+      ],
+      "captain": 411,
+      "chip": "freehit",
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "549016": {
+    "15": {
+      "players": [
+        109,
+        566,
+        115,
+        334,
+        124,
+        453,
+        183,
+        426,
+        379,
+        411,
+        166,
+        629,
+        68,
+        112,
+        87
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        566,
+        334,
+        115,
+        87,
+        426,
+        15,
+        68,
+        124,
+        379,
+        411,
+        629,
+        183,
+        112,
+        165
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        87,
+        112,
+        453,
+        426,
+        15,
+        124,
+        165,
+        379,
+        411,
+        629,
+        334,
+        566,
+        183
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "3825157": {
+    "15": {
+      "players": [
+        496,
+        115,
+        334,
+        566,
+        40,
+        368,
+        124,
+        453,
+        411,
+        166,
+        346,
+        109,
+        68,
+        31,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        124,
+        453,
+        40,
+        368,
+        68,
+        346,
+        411,
+        496,
+        166,
+        112,
+        31
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        115,
+        334,
+        112,
+        366,
+        40,
+        368,
+        124,
+        411,
+        165,
+        346,
+        109,
+        453,
+        31,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "2425213": {
+    "15": {
+      "players": [
+        496,
+        115,
+        334,
+        60,
+        426,
+        124,
+        368,
+        15,
+        346,
+        411,
+        166,
+        497,
+        40,
+        31,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        57,
+        115,
+        334,
+        60,
+        124,
+        426,
+        15,
+        40,
+        166,
+        346,
+        411,
+        496,
+        368,
+        112,
+        31
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        115,
+        334,
+        87,
+        426,
+        40,
+        124,
+        95,
+        15,
+        411,
+        165,
+        57,
+        346,
+        31,
+        60
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
+    }
+  },
+  "5864538": {
+    "15": {
+      "players": [
+        109,
+        362,
+        115,
+        334,
+        124,
+        15,
+        453,
+        40,
+        411,
+        166,
+        346,
+        57,
+        68,
+        112,
+        566
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        57,
+        115,
+        566,
+        334,
+        15,
+        124,
+        453,
+        40,
+        68,
+        411,
+        346,
+        109,
+        362,
+        166,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        4,
+        362,
+        15,
+        124,
+        40,
+        453,
+        411,
+        165,
+        346,
+        57,
+        334,
+        68,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "786058": {
+    "15": {
+      "players": [
+        109,
+        334,
+        115,
+        8,
+        124,
+        426,
+        68,
+        53,
+        40,
+        166,
+        411,
+        623,
+        79,
+        566,
+        277
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        4,
+        566,
+        124,
+        15,
+        68,
+        40,
+        411,
+        79,
+        623,
+        53,
+        166,
+        277
+      ],
+      "captain": 115,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        566,
+        115,
+        4,
+        124,
+        15,
+        68,
+        40,
+        53,
+        411,
+        165,
+        623,
+        79,
+        334,
+        277
+      ],
+      "captain": 165,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "6301731": {
+    "15": {
+      "players": [
+        496,
+        334,
+        115,
+        8,
+        366,
+        124,
+        40,
+        480,
+        411,
+        166,
+        346,
+        302,
+        68,
+        112,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        366,
+        124,
+        40,
+        480,
+        68,
+        411,
+        346,
+        496,
+        166,
+        8,
+        112
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        334,
+        115,
+        362,
+        366,
+        124,
+        40,
+        480,
+        411,
+        346,
+        106,
+        496,
+        112,
+        566,
+        68
+      ],
+      "captain": 411,
+      "chip": "bboost",
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "1273879": {
+    "15": {
+      "players": [
+        109,
+        115,
+        362,
+        534,
+        426,
+        53,
+        480,
+        453,
+        124,
+        166,
+        411,
+        496,
+        346,
+        566,
+        334
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        115,
+        566,
+        334,
+        15,
+        480,
+        453,
+        124,
+        166,
+        346,
+        411,
+        496,
+        426,
+        362,
+        534
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        87,
+        362,
+        154,
+        480,
+        453,
+        40,
+        165,
+        106,
+        411,
+        497,
+        124,
+        566,
+        304
+      ],
+      "captain": 411,
+      "chip": "wildcard",
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "21354": {
+    "15": {
+      "players": [
+        496,
+        504,
+        334,
+        115,
+        368,
+        124,
+        480,
+        366,
+        411,
+        166,
+        346,
+        385,
+        112,
+        68,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        115,
+        504,
+        334,
+        566,
+        124,
+        480,
+        366,
+        68,
+        411,
+        346,
+        496,
+        368,
+        166,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        115,
+        504,
+        112,
+        40,
+        124,
+        368,
+        366,
+        480,
+        165,
+        411,
+        496,
+        346,
+        334,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "198528": {
+    "15": {
+      "players": [
+        109,
+        115,
+        8,
+        334,
+        236,
+        426,
+        124,
+        183,
+        366,
+        166,
+        411,
+        110,
+        346,
+        60,
+        175
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        115,
+        60,
+        334,
+        68,
+        124,
+        86,
+        366,
+        346,
+        79,
+        411,
+        110,
+        426,
+        8,
+        175
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        87,
+        112,
+        480,
+        124,
+        86,
+        366,
+        426,
+        166,
+        411,
+        110,
+        346,
+        334,
+        175
+      ],
+      "captain": 411,
+      "chip": "wildcard",
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "1741245": {
+    "15": {
+      "players": [
+        109,
+        115,
+        4,
+        334,
+        40,
+        124,
+        366,
+        480,
+        166,
+        346,
+        411,
+        496,
+        68,
+        112,
+        305
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        4,
+        334,
+        115,
+        40,
+        366,
+        480,
+        124,
+        68,
+        346,
+        411,
+        496,
+        166,
+        112,
+        305
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        4,
+        112,
+        115,
+        40,
+        366,
+        480,
+        124,
+        15,
+        165,
+        411,
+        496,
+        346,
+        334,
+        305
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "1690": {
+    "15": {
+      "players": [
+        109,
+        334,
+        566,
+        362,
+        368,
+        453,
+        426,
+        124,
+        411,
+        346,
+        166,
+        111,
+        40,
+        112,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        362,
+        566,
+        40,
+        368,
+        124,
+        453,
+        166,
+        411,
+        346,
+        111,
+        426,
+        112,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        112,
+        362,
+        566,
+        426,
+        40,
+        368,
+        124,
+        453,
+        411,
+        166,
+        111,
+        346,
+        334,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "2711622": {
+    "15": {
+      "players": [
+        109,
+        8,
+        334,
+        115,
+        426,
+        368,
+        53,
+        124,
+        411,
+        166,
+        346,
+        58,
+        40,
+        87,
+        173
+      ],
+      "captain": 166,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        87,
+        334,
+        115,
+        124,
+        15,
+        426,
+        368,
+        411,
+        79,
+        346,
+        58,
+        40,
+        8,
+        173
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        87,
+        334,
+        115,
+        124,
+        15,
+        426,
+        368,
+        40,
+        411,
+        346,
+        58,
+        79,
+        8,
+        173
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "904783": {
+    "15": {
+      "players": [
+        109,
+        334,
+        115,
+        173,
+        124,
+        480,
+        426,
+        40,
+        366,
+        411,
+        166,
+        496,
+        346,
+        112,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        115,
+        566,
+        334,
+        124,
+        480,
+        366,
+        154,
+        40,
+        411,
+        346,
+        496,
+        166,
+        173,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        87,
+        124,
+        480,
+        366,
+        154,
+        40,
+        411,
+        106,
+        496,
+        346,
+        334,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "7466513": {
+    "15": {
+      "players": [
+        496,
+        449,
+        334,
+        115,
+        40,
+        53,
+        453,
+        366,
+        411,
+        379,
+        166,
+        109,
+        68,
+        31,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        15,
+        124,
+        366,
+        68,
+        411,
+        166,
+        79,
+        496,
+        40,
+        31,
+        449
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 4,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        566,
+        115,
+        334,
+        40,
+        15,
+        124,
+        366,
+        411,
+        106,
+        165,
+        496,
+        68,
+        31,
+        449
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 4
+    }
+  },
+  "614444": {
+    "15": {
+      "players": [
+        385,
+        115,
+        362,
+        504,
+        366,
+        124,
+        480,
+        426,
+        166,
+        346,
+        411,
+        302,
+        112,
+        68,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        115,
+        504,
+        566,
+        366,
+        480,
+        124,
+        68,
+        166,
+        346,
+        411,
+        302,
+        362,
+        426,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        385,
+        115,
+        504,
+        362,
+        366,
+        480,
+        124,
+        426,
+        95,
+        165,
+        411,
+        302,
+        346,
+        566,
+        598
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
+    }
+  },
+  "59030": {
+    "15": {
+      "players": [
+        109,
+        334,
+        362,
+        504,
+        236,
+        183,
+        15,
+        426,
+        480,
+        411,
+        346,
+        497,
+        112,
+        566,
+        165
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        362,
+        504,
+        566,
+        334,
+        124,
+        15,
+        366,
+        480,
+        346,
+        411,
+        497,
+        165,
+        183,
+        112
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        362,
+        504,
+        112,
+        15,
+        366,
+        480,
+        105,
+        124,
+        165,
+        411,
+        497,
+        346,
+        334,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "3102364": {
+    "15": {
+      "players": [
+        1,
+        334,
+        60,
+        115,
+        366,
+        453,
+        368,
+        127,
+        526,
+        411,
+        166,
+        109,
+        68,
+        31,
+        112
+      ],
+      "captain": 366,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        60,
+        368,
+        453,
+        366,
+        127,
+        68,
+        411,
+        346,
+        1,
+        166,
+        31,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        87,
+        115,
+        362,
+        40,
+        366,
+        127,
+        95,
+        106,
+        411,
+        165,
+        109,
+        334,
+        453,
+        60
+      ],
+      "captain": 411,
+      "chip": "wildcard",
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "5431804": {
+    "15": {
+      "players": [
+        109,
+        8,
+        60,
+        504,
+        426,
+        366,
+        453,
+        53,
+        124,
+        411,
+        166,
+        496,
+        346,
+        31,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        504,
+        60,
+        426,
+        366,
+        453,
+        124,
+        411,
+        166,
+        346,
+        496,
+        8,
+        53,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        504,
+        362,
+        87,
+        60,
+        366,
+        453,
+        53,
+        426,
+        411,
+        165,
+        497,
+        124,
+        346,
+        334
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 4,
+      "transfer_cost": 0
+    }
+  },
+  "563466": {
+    "15": {
+      "players": [
+        109,
+        115,
+        362,
+        334,
+        426,
+        124,
+        40,
+        368,
+        411,
+        346,
+        166,
+        496,
+        68,
+        31,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        115,
+        334,
+        362,
+        124,
+        368,
+        40,
+        68,
+        411,
+        346,
+        79,
+        496,
+        426,
+        31,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        112,
+        362,
+        426,
+        124,
+        40,
+        95,
+        411,
+        346,
+        165,
+        496,
+        68,
+        31,
+        334
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "8222800": {
+    "15": {
+      "players": [
+        109,
+        334,
+        566,
+        115,
+        366,
+        453,
+        480,
+        124,
+        95,
+        166,
+        411,
+        226,
+        31,
+        346,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        453,
+        124,
+        366,
+        480,
+        95,
+        411,
+        346,
+        226,
+        6,
+        112,
+        166
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        334,
+        115,
+        6,
+        480,
+        366,
+        95,
+        124,
+        411,
+        346,
+        165,
+        226,
+        453,
+        566,
+        112
+      ],
+      "captain": 165,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "4145910": {
+    "15": {
+      "players": [
+        496,
+        60,
+        115,
+        334,
+        426,
+        53,
+        366,
+        124,
+        166,
+        411,
+        346,
+        1,
+        68,
+        31,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        1,
+        115,
+        566,
+        60,
+        334,
+        68,
+        366,
+        124,
+        346,
+        411,
+        106,
+        496,
+        96,
+        53,
+        31
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        1,
+        115,
+        566,
+        60,
+        96,
+        366,
+        124,
+        53,
+        411,
+        106,
+        165,
+        496,
+        334,
+        68,
+        31
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "4923597": {
+    "15": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        480,
+        426,
+        366,
+        124,
+        346,
+        166,
+        411,
+        301,
+        68,
+        112,
+        175
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        124,
+        480,
+        366,
+        68,
+        15,
+        411,
+        346,
+        301,
+        166,
+        112,
+        175
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        334,
+        115,
+        4,
+        124,
+        480,
+        366,
+        15,
+        411,
+        165,
+        346,
+        301,
+        68,
+        566,
+        175
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "6298711": {
+    "15": {
+      "players": [
+        109,
+        566,
+        115,
+        334,
+        366,
+        480,
+        426,
+        124,
+        411,
+        166,
+        346,
+        623,
+        68,
+        112,
+        87
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        566,
+        480,
+        366,
+        124,
+        68,
+        346,
+        411,
+        166,
+        623,
+        426,
+        87,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        87,
+        115,
+        112,
+        480,
+        366,
+        124,
+        154,
+        40,
+        411,
+        165,
+        623,
+        346,
+        566,
+        334
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 3,
+      "transfer_cost": 0
+    }
+  },
+  "219292": {
+    "15": {
+      "players": [
+        109,
+        115,
+        334,
+        4,
+        426,
+        368,
+        124,
+        453,
+        166,
+        411,
+        346,
+        623,
+        112,
+        68,
+        277
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        334,
+        115,
+        4,
+        68,
+        453,
+        368,
+        124,
+        346,
+        411,
+        166,
+        623,
+        426,
+        112,
+        277
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        112,
+        115,
+        4,
+        426,
+        453,
+        368,
+        124,
+        346,
+        411,
+        166,
+        623,
+        68,
+        334,
+        277
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "1479": {
+    "15": {
+      "players": [
+        496,
+        115,
+        334,
+        362,
+        426,
+        124,
+        368,
+        53,
+        480,
+        411,
+        166,
+        385,
+        346,
+        112,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        115,
+        334,
+        362,
+        566,
+        480,
+        368,
+        426,
+        124,
+        346,
+        411,
+        496,
+        166,
+        53,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        115,
+        362,
+        566,
+        480,
+        368,
+        426,
+        124,
+        53,
+        411,
+        166,
+        385,
+        346,
+        334,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "5003758": {
+    "15": {
+      "players": [
+        109,
+        8,
+        334,
+        115,
+        453,
+        480,
+        124,
+        366,
+        411,
+        166,
+        346,
+        412,
+        112,
+        68,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        115,
+        566,
+        334,
+        40,
+        68,
+        366,
+        480,
+        124,
+        346,
+        411,
+        412,
+        166,
+        8,
+        112
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        115,
+        362,
+        112,
+        95,
+        40,
+        366,
+        124,
+        165,
+        106,
+        411,
+        623,
+        480,
+        566,
+        334
+      ],
+      "captain": 411,
+      "chip": "wildcard",
+      "transfers": 0,
+      "transfer_cost": 0
+    }
+  },
+  "1306820": {
+    "15": {
+      "players": [
+        496,
+        334,
+        115,
+        504,
+        4,
+        480,
+        366,
+        183,
+        53,
+        124,
+        411,
+        385,
+        346,
+        566,
+        79
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        385,
+        566,
+        115,
+        504,
+        4,
+        480,
+        366,
+        53,
+        124,
+        411,
+        346,
+        496,
+        79,
+        334,
+        183
+      ],
+      "captain": 411,
+      "chip": "bboost",
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        496,
+        566,
+        115,
+        504,
+        4,
+        15,
+        366,
+        53,
+        124,
+        411,
+        165,
+        385,
+        346,
+        334,
+        183
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 2,
+      "transfer_cost": 0
+    }
+  },
+  "1009010": {
+    "15": {
+      "players": [
+        496,
+        598,
+        36,
+        362,
+        15,
+        480,
+        426,
+        368,
+        346,
+        166,
+        411,
+        300,
+        591,
+        112,
+        566
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 0,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        384,
+        115,
+        566,
+        362,
+        15,
+        480,
+        40,
+        368,
+        411,
+        346,
+        166,
+        496,
+        598,
+        591,
+        36
+      ],
+      "captain": 411,
+      "chip": "3xc",
+      "transfers": 3,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        384,
+        115,
+        504,
+        362,
+        40,
+        15,
+        368,
+        480,
+        411,
+        166,
+        346,
+        496,
+        591,
+        36,
+        598
+      ],
+      "captain": 411,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    }
+  },
+  "3389528": {
+    "15": {
+      "players": [
+        109,
+        115,
+        504,
+        498,
+        366,
+        53,
+        426,
+        13,
+        166,
+        346,
+        79,
+        385,
+        368,
+        112,
+        31
+      ],
+      "captain": 426,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "16": {
+      "players": [
+        109,
+        504,
+        391,
+        115,
+        368,
+        366,
+        426,
+        13,
+        166,
+        79,
+        346,
+        385,
+        53,
+        112,
+        31
+      ],
+      "captain": 115,
+      "chip": null,
+      "transfers": 1,
+      "transfer_cost": 0
+    },
+    "17": {
+      "players": [
+        109,
+        112,
+        115,
+        504,
+        366,
+        53,
+        426,
+        13,
+        166,
+        346,
+        165,
+        385,
+        368,
+        31,
+        391
+      ],
+      "captain": 165,
+      "chip": null,
+      "transfers": 1,
       "transfer_cost": 0
     }
   }

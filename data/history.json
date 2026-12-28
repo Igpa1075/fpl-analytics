@@ -239,6 +239,21 @@
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 9
+    },
+    {
+      "event": 17,
+      "points": 70,
+      "total_points": 909,
+      "rank": 2850230,
+      "rank_sort": 2878936,
+      "overall_rank": 5498899,
+      "percentile_rank": 25,
+      "overall_rank_percentage": "48",
+      "bank": 13,
+      "value": 998,
+      "event_transfers": 1,
+      "event_transfers_cost": 0,
+      "points_on_bench": 14
     }
   ],
   "past": [

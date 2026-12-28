@@ -1,53 +1,45 @@
-Chubais provisional transfer watchlist | next GW17
-Based on last completed GW16 picks; bank then £1.4m.
+Chubais provisional transfer watchlist | next GW18
+Based on last completed GW17 picks; bank then £1.3m.
 IMPORTANT: the purchase budget below is an UPPER-BOUND ESTIMATE,
 using current market price rather than your actual selling price.
 Your current squad, bank, free transfers, selling prices, and
 injury news MUST be confirmed before any real transfer.
 Scores are heuristics, NOT predicted points or rank probabilities.
 
-OUT? Leno (GKP, FUL) | heuristic 2.57 | estimated budget ceiling £5.9m
-  -> Trafford             LEE £5.2m | FDR 3.0 | rivals 1/12 | score +2.44
-  -> Tzolakis             HUL £4.7m | FDR 3.3 | rivals 5/12 | score +2.07
-  -> Horníček             NEW £5.0m | FDR 3.3 | rivals 1/12 | score +1.26
-OUT? Calafiori (DEF, ARS) | heuristic 2.55 | estimated budget ceiling £6.9m
-  -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +2.72
-  -> Vuskovic             BHA £5.6m | FDR 2.3 | rivals 2/12 | score +2.70
-  -> Muharemović          LEE £5.5m | FDR 3.0 | rivals 2/12 | score +2.50
-OUT? Konsa (DEF, ARS) | heuristic 2.35 | estimated budget ceiling £5.9m
-  -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +2.91
-  -> Vuskovic             BHA £5.6m | FDR 2.3 | rivals 2/12 | score +2.89
-  -> Muharemović          LEE £5.5m | FDR 3.0 | rivals 2/12 | score +2.69
-OUT? O'Nien (DEF, SUN) | heuristic 4.29 | estimated budget ceiling £5.3m
-  -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +0.98
-  -> Hume                 SUN £4.1m | FDR 3.0 | rivals 1/12 | score +0.72
-  -> Silva                BOU £5.3m | FDR 2.7 | rivals 5/12 | score +0.52
-OUT? Ouattara (DEF, IPS) | heuristic 1.38 | estimated budget ceiling £5.4m
-  -> Hall                 NEW £5.2m | FDR 3.3 | rivals 3/12 | score +3.88
-  -> Hume                 SUN £4.1m | FDR 3.0 | rivals 1/12 | score +3.63
-  -> Silva                BOU £5.3m | FDR 2.7 | rivals 5/12 | score +3.42
-OUT? Dewsbury-Hall (MID, EVE) | heuristic 3.98 | estimated budget ceiling £8.1m
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.63
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.60
-  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +2.44
-OUT? Gibbs-White (MID, NFO) | heuristic 5.06 | estimated budget ceiling £9.4m
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +1.55
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +1.52
-  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +1.37
-OUT? Rudoni (MID, COV) | heuristic 4.12 | estimated budget ceiling £6.5m
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.49
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.46
-  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +2.31
-OUT? Tavernier (MID, BOU) | heuristic 4.01 | estimated budget ceiling £8.2m
-  -> O.Dango              BRE £6.4m | FDR 2.0 | rivals 1/12 | score +2.60
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 0/12 | score +2.57
-  -> Gomez                BHA £5.1m | FDR 2.3 | rivals 0/12 | score +2.42
-OUT? Isak (FWD, LIV) | heuristic 2.97 | estimated budget ceiling £10.6m
-  -> Calvert-Lewin        LEE £6.5m | FDR 3.0 | rivals 3/12 | score +3.02
-  -> Havertz              ARS £7.5m | FDR 2.0 | rivals 0/12 | score +1.76
-  -> Delap                NFO £5.3m | FDR 2.7 | rivals 0/12 | score +1.35
-OUT? N.Jackson (FWD, AVL) | heuristic 4.98 | estimated budget ceiling £8.4m
-  -> Calvert-Lewin        LEE £6.5m | FDR 3.0 | rivals 3/12 | score +1.01
+OUT? Leno (GKP, FUL) | heuristic 2.40 | estimated budget ceiling £5.8m
+  -> Tzolakis             HUL £4.7m | FDR 3.0 | rivals 4/12 | score +2.25
+  -> Trafford             LEE £5.2m | FDR 3.3 | rivals 1/12 | score +2.07
+  -> Suzuki               AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.42
+OUT? Calafiori (DEF, ARS) | heuristic 2.25 | estimated budget ceiling £6.8m
+  -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.55
+  -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +2.50
+  -> Hill                 BOU £6.0m | FDR 3.0 | rivals 2/12 | score +2.48
+OUT? Konsa (DEF, ARS) | heuristic 2.17 | estimated budget ceiling £5.8m
+  -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.63
+  -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +2.58
+  -> Muharemović          LEE £5.5m | FDR 3.3 | rivals 2/12 | score +2.27
+OUT? Ouattara (DEF, IPS) | heuristic 2.53 | estimated budget ceiling £5.3m
+  -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.27
+  -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +2.22
+  -> Elvedi               LEE £4.5m | FDR 3.3 | rivals 0/12 | score +1.88
+OUT? Dewsbury-Hall (MID, EVE) | heuristic 3.58 | estimated budget ceiling £7.9m
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.48
+  -> O.Dango              BRE £6.4m | FDR 3.0 | rivals 2/12 | score +1.86
+  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.83
+OUT? Gibbs-White (MID, NFO) | heuristic 3.61 | estimated budget ceiling £9.2m
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.45
+  -> O.Dango              BRE £6.4m | FDR 3.0 | rivals 2/12 | score +1.83
+  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.80
+OUT? Gomez (MID, BHA) | heuristic 5.70 | estimated budget ceiling £6.4m
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +0.36
+OUT? Tavernier (MID, BOU) | heuristic 3.69 | estimated budget ceiling £8.0m
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.37
+  -> O.Dango              BRE £6.4m | FDR 3.0 | rivals 2/12 | score +1.75
+  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.72
+OUT? Isak (FWD, LIV) | heuristic 2.90 | estimated budget ceiling £10.4m
+  -> Calvert-Lewin        LEE £6.5m | FDR 3.3 | rivals 3/12 | score +2.39
+  -> Havertz              ARS £7.5m | FDR 2.3 | rivals 0/12 | score +2.27
+  -> João Pedro           CHE £7.7m | FDR 2.3 | rivals 4/12 | score +2.02
 
 These are research candidates only. Do not execute without checking
 actual sale price, available free transfers, current squad and fixtures.
