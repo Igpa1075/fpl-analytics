@@ -1,15 +1,15 @@
 {
   "target_gw": 18,
-  "forecast_source": "data/contextual_forecasts/2026-12-27.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-28.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 17,
   "bank_tenths_million_proxy": 13,
-  "baseline_expected_xi_with_captain": 69.211,
+  "baseline_expected_xi_with_captain": 68.39,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 69.211,
+        "projected_xi_with_captain": 68.39,
         "gross_gain_vs_hold": 0.0,
         "remaining_bank_proxy": 13
       }
@@ -24,8 +24,8 @@
             "in_name": "Hill"
           }
         ],
-        "projected_xi_with_captain": 71.889,
-        "gross_gain_vs_hold": 2.678,
+        "projected_xi_with_captain": 71.084,
+        "gross_gain_vs_hold": 2.694,
         "remaining_bank_proxy": 8
       },
       {
@@ -37,8 +37,8 @@
             "in_name": "Hall"
           }
         ],
-        "projected_xi_with_captain": 71.824,
-        "gross_gain_vs_hold": 2.613,
+        "projected_xi_with_captain": 71.019,
+        "gross_gain_vs_hold": 2.629,
         "remaining_bank_proxy": 16
       },
       {
@@ -50,8 +50,8 @@
             "in_name": "Hall"
           }
         ],
-        "projected_xi_with_captain": 71.824,
-        "gross_gain_vs_hold": 2.613,
+        "projected_xi_with_captain": 71.019,
+        "gross_gain_vs_hold": 2.629,
         "remaining_bank_proxy": 6
       },
       {
@@ -63,8 +63,8 @@
             "in_name": "Hall"
           }
         ],
-        "projected_xi_with_captain": 71.824,
-        "gross_gain_vs_hold": 2.613,
+        "projected_xi_with_captain": 71.019,
+        "gross_gain_vs_hold": 2.629,
         "remaining_bank_proxy": 1
       },
       {
@@ -76,8 +76,8 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 71.723,
-        "gross_gain_vs_hold": 2.512,
+        "projected_xi_with_captain": 70.918,
+        "gross_gain_vs_hold": 2.528,
         "remaining_bank_proxy": 26
       },
       {
@@ -89,8 +89,8 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 71.723,
-        "gross_gain_vs_hold": 2.512,
+        "projected_xi_with_captain": 70.918,
+        "gross_gain_vs_hold": 2.528,
         "remaining_bank_proxy": 16
       },
       {
@@ -102,8 +102,8 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 71.723,
-        "gross_gain_vs_hold": 2.512,
+        "projected_xi_with_captain": 70.918,
+        "gross_gain_vs_hold": 2.528,
         "remaining_bank_proxy": 11
       },
       {
@@ -115,8 +115,8 @@
             "in_name": "Van den Berg"
           }
         ],
-        "projected_xi_with_captain": 71.478,
-        "gross_gain_vs_hold": 2.267,
+        "projected_xi_with_captain": 70.673,
+        "gross_gain_vs_hold": 2.283,
         "remaining_bank_proxy": 19
       },
       {
@@ -128,8 +128,8 @@
             "in_name": "Van den Berg"
           }
         ],
-        "projected_xi_with_captain": 71.478,
-        "gross_gain_vs_hold": 2.267,
+        "projected_xi_with_captain": 70.673,
+        "gross_gain_vs_hold": 2.283,
         "remaining_bank_proxy": 9
       },
       {
@@ -141,8 +141,8 @@
             "in_name": "Van den Berg"
           }
         ],
-        "projected_xi_with_captain": 71.478,
-        "gross_gain_vs_hold": 2.267,
+        "projected_xi_with_captain": 70.673,
+        "gross_gain_vs_hold": 2.283,
         "remaining_bank_proxy": 4
       }
     ],
@@ -162,9 +162,9 @@
             "in_name": "Manzambi"
           }
         ],
-        "projected_xi_with_captain": 74.13,
-        "gross_gain_vs_hold": 4.919,
-        "remaining_bank_proxy": 12
+        "projected_xi_with_captain": 73.325,
+        "gross_gain_vs_hold": 4.935,
+        "remaining_bank_proxy": 11
       },
       {
         "transfers": [
@@ -181,70 +181,13 @@
             "in_name": "O.Dango"
           }
         ],
-        "projected_xi_with_captain": 74.117,
-        "gross_gain_vs_hold": 4.906,
-        "remaining_bank_proxy": 11
-      },
-      {
-        "transfers": [
-          {
-            "out": 8,
-            "out_name": "Calafiori",
-            "in": 449,
-            "in_name": "Hall"
-          },
-          {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
-            "in": 53,
-            "in_name": "Manzambi"
-          }
-        ],
-        "projected_xi_with_captain": 74.065,
-        "gross_gain_vs_hold": 4.854,
-        "remaining_bank_proxy": 20
-      },
-      {
-        "transfers": [
-          {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
-            "in": 53,
-            "in_name": "Manzambi"
-          },
-          {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 449,
-            "in_name": "Hall"
-          }
-        ],
-        "projected_xi_with_captain": 74.065,
-        "gross_gain_vs_hold": 4.854,
+        "projected_xi_with_captain": 73.312,
+        "gross_gain_vs_hold": 4.922,
         "remaining_bank_proxy": 10
       },
       {
         "transfers": [
           {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
-            "in": 53,
-            "in_name": "Manzambi"
-          },
-          {
-            "out": 592,
-            "out_name": "Ouattara",
-            "in": 449,
-            "in_name": "Hall"
-          }
-        ],
-        "projected_xi_with_captain": 74.065,
-        "gross_gain_vs_hold": 4.854,
-        "remaining_bank_proxy": 5
-      },
-      {
-        "transfers": [
-          {
             "out": 8,
             "out_name": "Calafiori",
             "in": 449,
@@ -253,12 +196,12 @@
           {
             "out": 236,
             "out_name": "Dewsbury-Hall",
-            "in": 95,
-            "in_name": "O.Dango"
+            "in": 53,
+            "in_name": "Manzambi"
           }
         ],
-        "projected_xi_with_captain": 74.052,
-        "gross_gain_vs_hold": 4.841,
+        "projected_xi_with_captain": 73.26,
+        "gross_gain_vs_hold": 4.87,
         "remaining_bank_proxy": 19
       },
       {
@@ -266,6 +209,63 @@
           {
             "out": 236,
             "out_name": "Dewsbury-Hall",
+            "in": 53,
+            "in_name": "Manzambi"
+          },
+          {
+            "out": 31,
+            "out_name": "Konsa",
+            "in": 449,
+            "in_name": "Hall"
+          }
+        ],
+        "projected_xi_with_captain": 73.26,
+        "gross_gain_vs_hold": 4.87,
+        "remaining_bank_proxy": 9
+      },
+      {
+        "transfers": [
+          {
+            "out": 236,
+            "out_name": "Dewsbury-Hall",
+            "in": 53,
+            "in_name": "Manzambi"
+          },
+          {
+            "out": 592,
+            "out_name": "Ouattara",
+            "in": 449,
+            "in_name": "Hall"
+          }
+        ],
+        "projected_xi_with_captain": 73.26,
+        "gross_gain_vs_hold": 4.87,
+        "remaining_bank_proxy": 4
+      },
+      {
+        "transfers": [
+          {
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 449,
+            "in_name": "Hall"
+          },
+          {
+            "out": 236,
+            "out_name": "Dewsbury-Hall",
+            "in": 95,
+            "in_name": "O.Dango"
+          }
+        ],
+        "projected_xi_with_captain": 73.247,
+        "gross_gain_vs_hold": 4.857,
+        "remaining_bank_proxy": 18
+      },
+      {
+        "transfers": [
+          {
+            "out": 236,
+            "out_name": "Dewsbury-Hall",
             "in": 95,
             "in_name": "O.Dango"
           },
@@ -276,9 +276,9 @@
             "in_name": "Hall"
           }
         ],
-        "projected_xi_with_captain": 74.052,
-        "gross_gain_vs_hold": 4.841,
-        "remaining_bank_proxy": 9
+        "projected_xi_with_captain": 73.247,
+        "gross_gain_vs_hold": 4.857,
+        "remaining_bank_proxy": 8
       },
       {
         "transfers": [
@@ -295,47 +295,47 @@
             "in_name": "Hall"
           }
         ],
-        "projected_xi_with_captain": 74.052,
-        "gross_gain_vs_hold": 4.841,
-        "remaining_bank_proxy": 4
+        "projected_xi_with_captain": 73.247,
+        "gross_gain_vs_hold": 4.857,
+        "remaining_bank_proxy": 3
       },
       {
         "transfers": [
           {
             "out": 8,
             "out_name": "Calafiori",
-            "in": 534,
-            "in_name": "Hume"
+            "in": 60,
+            "in_name": "Hill"
           },
           {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
+            "out": 480,
+            "out_name": "Gibbs-White",
             "in": 53,
             "in_name": "Manzambi"
           }
         ],
-        "projected_xi_with_captain": 73.964,
-        "gross_gain_vs_hold": 4.753,
-        "remaining_bank_proxy": 30
+        "projected_xi_with_captain": 73.219,
+        "gross_gain_vs_hold": 4.829,
+        "remaining_bank_proxy": 24
       },
       {
         "transfers": [
           {
-            "out": 236,
-            "out_name": "Dewsbury-Hall",
-            "in": 53,
-            "in_name": "Manzambi"
+            "out": 8,
+            "out_name": "Calafiori",
+            "in": 60,
+            "in_name": "Hill"
           },
           {
-            "out": 31,
-            "out_name": "Konsa",
-            "in": 534,
-            "in_name": "Hume"
+            "out": 480,
+            "out_name": "Gibbs-White",
+            "in": 95,
+            "in_name": "O.Dango"
           }
         ],
-        "projected_xi_with_captain": 73.964,
-        "gross_gain_vs_hold": 4.753,
-        "remaining_bank_proxy": 20
+        "projected_xi_with_captain": 73.206,
+        "gross_gain_vs_hold": 4.816,
+        "remaining_bank_proxy": 23
       }
     ]
   },

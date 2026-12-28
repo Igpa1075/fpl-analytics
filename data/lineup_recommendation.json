@@ -1,10 +1,10 @@
 {
   "target_gw": 18,
-  "forecast_captured_at_utc": "2026-12-27T10:34:40.381821+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-27.json",
+  "forecast_captured_at_utc": "2026-12-28T11:59:32.599896+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-28.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 17,
-  "expected_xi_points_with_captain": 69.211,
+  "expected_xi_points_with_captain": 68.39,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -94,28 +94,28 @@
       ]
     },
     {
-      "player_id": 8,
-      "name": "Calafiori",
-      "team_id": 1,
+      "player_id": 592,
+      "name": "Ouattara",
+      "team_id": 12,
       "position_id": 2,
-      "price_tenths_million": 55,
+      "price_tenths_million": 40,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 10,
-          "home": false,
-          "difficulty": 2
+          "opponent": 6,
+          "home": true,
+          "difficulty": 3
         }
       ],
-      "expected_points": 2.771,
-      "baseline_expected_points": 2.948,
-      "context_factor": 0.94,
+      "expected_points": 2.755,
+      "baseline_expected_points": 2.755,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 3,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.94
+          "factor": 1.0
         }
       ]
     },
@@ -124,7 +124,7 @@
       "name": "Barnes",
       "team_id": 17,
       "position_id": 3,
-      "price_tenths_million": 66,
+      "price_tenths_million": 67,
       "availability": 1.0,
       "fixtures": [
         {
@@ -172,32 +172,6 @@
       ]
     },
     {
-      "player_id": 480,
-      "name": "Gibbs-White",
-      "team_id": 18,
-      "position_id": 3,
-      "price_tenths_million": 80,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 17,
-          "home": false,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 4.655,
-      "baseline_expected_points": 4.655,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
       "player_id": 68,
       "name": "Tavernier",
       "team_id": 3,
@@ -224,11 +198,37 @@
       ]
     },
     {
+      "player_id": 480,
+      "name": "Gibbs-White",
+      "team_id": 18,
+      "position_id": 3,
+      "price_tenths_million": 79,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 17,
+          "home": false,
+          "difficulty": 3
+        }
+      ],
+      "expected_points": 3.85,
+      "baseline_expected_points": 3.85,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
       "player_id": 236,
       "name": "Dewsbury-Hall",
       "team_id": 9,
       "position_id": 3,
-      "price_tenths_million": 67,
+      "price_tenths_million": 66,
       "availability": 1.0,
       "fixtures": [
         {
@@ -333,7 +333,7 @@
     "name": "Barnes",
     "team_id": 17,
     "position_id": 3,
-    "price_tenths_million": 66,
+    "price_tenths_million": 67,
     "availability": 1.0,
     "fixtures": [
       {
@@ -410,32 +410,6 @@
       ]
     },
     {
-      "player_id": 592,
-      "name": "Ouattara",
-      "team_id": 12,
-      "position_id": 2,
-      "price_tenths_million": 40,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 6,
-          "home": true,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 2.755,
-      "baseline_expected_points": 2.755,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
       "player_id": 31,
       "name": "Konsa",
       "team_id": 1,
@@ -451,6 +425,32 @@
       ],
       "expected_points": 2.64,
       "baseline_expected_points": 2.808,
+      "context_factor": 0.94,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 3,
+          "matches": 5,
+          "factor": 0.94
+        }
+      ]
+    },
+    {
+      "player_id": 8,
+      "name": "Calafiori",
+      "team_id": 1,
+      "position_id": 2,
+      "price_tenths_million": 55,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 10,
+          "home": false,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 2.635,
+      "baseline_expected_points": 2.803,
       "context_factor": 0.94,
       "context_signals": [
         {
