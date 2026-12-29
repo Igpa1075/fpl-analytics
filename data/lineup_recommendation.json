@@ -1,10 +1,10 @@
 {
   "target_gw": 18,
-  "forecast_captured_at_utc": "2026-12-28T11:59:32.599896+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-28.json",
+  "forecast_captured_at_utc": "2026-12-29T11:24:26.326891+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-29.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 17,
-  "expected_xi_points_with_captain": 68.39,
+  "expected_xi_points_with_captain": 69.015,
   "formation": {
     "defenders": 3,
     "midfielders": 5,
@@ -107,8 +107,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 2.755,
-      "baseline_expected_points": 2.755,
+      "expected_points": 2.975,
+      "baseline_expected_points": 2.975,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -289,8 +289,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 5.437,
-      "baseline_expected_points": 5.437,
+      "expected_points": 5.842,
+      "baseline_expected_points": 5.842,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -410,32 +410,6 @@
       ]
     },
     {
-      "player_id": 31,
-      "name": "Konsa",
-      "team_id": 1,
-      "position_id": 2,
-      "price_tenths_million": 45,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 10,
-          "home": false,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 2.64,
-      "baseline_expected_points": 2.808,
-      "context_factor": 0.94,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 3,
-          "matches": 5,
-          "factor": 0.94
-        }
-      ]
-    },
-    {
       "player_id": 8,
       "name": "Calafiori",
       "team_id": 1,
@@ -458,6 +432,32 @@
           "starts": 3,
           "matches": 5,
           "factor": 0.94
+        }
+      ]
+    },
+    {
+      "player_id": 31,
+      "name": "Konsa",
+      "team_id": 1,
+      "position_id": 2,
+      "price_tenths_million": 45,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 10,
+          "home": false,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 2.555,
+      "baseline_expected_points": 2.808,
+      "context_factor": 0.91,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 2,
+          "matches": 5,
+          "factor": 0.91
         }
       ]
     }
