@@ -11,17 +11,17 @@ Rival captain choices in the completed GW:
   Ødegaard: 1/12
   B.Fernandes: 1/12
 \nYour owned players: rival ownership and heuristic
-  Ouattara               DEF rivals  0/12 | score  2.77
+  Ouattara               DEF rivals  0/12 | score  3.03
   O'Nien                 DEF rivals  0/12 | score  5.29
   Gibbs-White            MID rivals  1/12 | score  3.75
-  Dewsbury-Hall          MID rivals  1/12 | score  4.01
+  Dewsbury-Hall          MID rivals  1/12 | score  3.75
   Leno                   GKP rivals  1/12 | score  2.61
   Gomez                  MID rivals  1/12 | score  5.92
   Isak                   FWD rivals  3/12 | score  3.02
   Calafiori              DEF rivals  4/12 | score  2.29
   Konsa                  DEF rivals  4/12 | score  2.20
   Barnes                 MID rivals  5/12 | score  7.39
-  N.Jackson              FWD rivals  5/12 | score  5.93
+  N.Jackson              FWD rivals  5/12 | score  6.45
   Tavernier              MID rivals  7/12 | score  3.93
   Verbruggen             GKP rivals  8/12 | score  6.09
   De Cuyper              DEF rivals 10/12 | score  6.60
@@ -34,35 +34,35 @@ Only players with >=180 season minutes and non-unavailable status.
     Hall                NEW £5.2m | rivals  3/12 | score 5.05
     Hill                BOU £6.0m | rivals  2/12 | score 5.04
     F.Kadıoğlu          BHA £4.3m | rivals  0/12 | score 4.98
-    Muharemović         LEE £5.5m | rivals  2/12 | score 4.84
-    Elvedi              LEE £4.5m | rivals  0/12 | score 4.82
-    Van den Berg        BRE £4.9m | rivals  0/12 | score 4.70
+    Ajayi               HUL £4.2m | rivals  0/12 | score 4.70
+    Mukiele             SUN £5.3m | rivals  0/12 | score 4.66
+    Silva               BOU £5.3m | rivals  5/12 | score 4.63
   MID:
-    B.Fernandes         MUN £11.7m | rivals  2/12 | score 6.90
-    Manzambi            AVL £6.3m | rivals  3/12 | score 6.62
+    B.Fernandes         MUN £11.7m | rivals  2/12 | score 7.36
+    Manzambi            AVL £6.3m | rivals  3/12 | score 6.36
     Alysson             AVL £5.1m | rivals  1/12 | score 5.91
     Maddison            TOT £6.3m | rivals  0/12 | score 5.83
-    O.Dango             BRE £6.4m | rivals  2/12 | score 5.79
     Groß                BHA £6.4m | rivals 11/12 | score 5.25
     Osorio              CRY £5.4m | rivals  0/12 | score 5.18
-    Wirtz               LIV £8.1m | rivals  9/12 | score 4.94
+    O.Dango             BRE £6.4m | rivals  2/12 | score 4.82
+    Ødegaard            ARS £6.8m | rivals  5/12 | score 4.77
   FWD:
-    Calvert-Lewin       LEE £6.5m | rivals  3/12 | score 5.78
+    Calvert-Lewin       LEE £6.5m | rivals  3/12 | score 5.65
     Havertz             ARS £7.5m | rivals  0/12 | score 5.25
     João Pedro          CHE £7.7m | rivals  4/12 | score 5.00
+    Barry               EVE £5.7m | rivals  1/12 | score 4.08
     Kostoulas           BHA £5.4m | rivals  0/12 | score 4.07
+    Thomas-Asante       COV £5.0m | rivals  0/12 | score 4.04
     Delap               NFO £5.3m | rivals  0/12 | score 4.03
-    Barry               EVE £5.7m | rivals  1/12 | score 3.88
-    Thomas-Asante       COV £5.0m | rivals  0/12 | score 3.65
     Muniz               FUL £5.3m | rivals  0/12 | score 3.65
   GKP:
     Tzolakis            HUL £4.7m | rivals  4/12 | score 4.94
-    Trafford            LEE £5.2m | rivals  1/12 | score 4.87
-    Suzuki              AVL £5.1m | rivals  1/12 | score 4.16
+    Trafford            LEE £5.2m | rivals  1/12 | score 4.61
+    Suzuki              AVL £5.1m | rivals  1/12 | score 4.49
     Kinsky              TOT £4.5m | rivals  0/12 | score 4.07
     Horníček            NEW £5.0m | rivals  1/12 | score 3.88
-    Kelleher            BRE £5.0m | rivals  0/12 | score 3.77
     A.Becker            LIV £5.5m | rivals  1/12 | score 3.48
     Roefs               SUN £4.8m | rivals  0/12 | score 3.47
+    Kelleher            BRE £5.0m | rivals  0/12 | score 3.31
 \nNEXT: model transfers with current selling prices, free transfers,
 future fixtures, minutes risk, and uncertainty before estimating rank gains.

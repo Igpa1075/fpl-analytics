@@ -380,8 +380,8 @@
       "next_opponent": [
         "NEW"
       ],
-      "model_proxy_xpts": 3.5,
-      "conservative_score": 2.06,
+      "model_proxy_xpts": 3.46,
+      "conservative_score": 2.03,
       "expected_minutes": 61.8,
       "last_published_rival_ownership": 0,
       "last_published_rival_starters": 0,
@@ -389,7 +389,7 @@
       "owned_by_nearest_rival": false,
       "owned_by_leader": false,
       "current_market_price": 5.4,
-      "vs_mbeumo_next_gw_proxy": -1.22
+      "vs_mbeumo_next_gw_proxy": -1.26
     },
     {
       "id": 400,

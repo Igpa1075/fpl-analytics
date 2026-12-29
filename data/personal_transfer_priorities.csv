@@ -1,10 +1,10 @@
 out,out_id,out_team,in,in_id,in_team,position,out_market_price,in_price,gain_3gw_proxy,budget_status
-Gibbs-White,480,NFO,Manzambi,53,AVL,MID,7.9,6.3,6.8,UNVERIFIED
-Dewsbury-Hall,236,EVE,Manzambi,53,AVL,MID,6.6,6.3,6.8,UNVERIFIED
-Tavernier,68,BOU,Manzambi,53,AVL,MID,6.7,6.3,5.9,UNVERIFIED
+Gibbs-White,480,NFO,Manzambi,53,AVL,MID,7.9,6.3,6.47,UNVERIFIED
+Dewsbury-Hall,236,EVE,Manzambi,53,AVL,MID,6.6,6.3,6.47,UNVERIFIED
+Tavernier,68,BOU,Manzambi,53,AVL,MID,6.7,6.3,5.57,UNVERIFIED
 Gomez,127,BHA,Hinshelwood,123,BHA,MID,5.1,5.8,3.34,UNVERIFIED
 Calafiori,8,ARS,Hume,534,SUN,DEF,5.5,4.2,2.87,UNVERIFIED
 Ouattara,592,IPS,Hume,534,SUN,DEF,4.0,4.2,2.87,UNVERIFIED
 Konsa,31,ARS,Hume,534,SUN,DEF,4.5,4.2,2.87,UNVERIFIED
 Isak,379,LIV,Havertz,26,ARS,FWD,9.1,7.5,2.68,UNVERIFIED
-Barnes,453,NEW,Manzambi,53,AVL,MID,6.7,6.3,1.02,UNVERIFIED
+Barnes,453,NEW,Manzambi,53,AVL,MID,6.7,6.3,0.69,UNVERIFIED

@@ -7,7 +7,7 @@
   "best_expected_lineups": [
     {
       "formation": "3-4-3",
-      "score": 46.87,
+      "score": 46.81,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -34,7 +34,7 @@
     },
     {
       "formation": "3-5-2",
-      "score": 46.18,
+      "score": 46.12,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -61,7 +61,7 @@
     },
     {
       "formation": "4-3-3",
-      "score": 45.86,
+      "score": 45.8,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -89,7 +89,7 @@
     },
     {
       "formation": "4-4-2",
-      "score": 45.22,
+      "score": 45.16,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -117,7 +117,7 @@
     },
     {
       "formation": "4-5-1",
-      "score": 44.27,
+      "score": 44.21,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -145,7 +145,7 @@
     },
     {
       "formation": "5-2-3",
-      "score": 44.27,
+      "score": 44.21,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -173,7 +173,7 @@
     },
     {
       "formation": "5-3-2",
-      "score": 44.16,
+      "score": 44.1,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -201,7 +201,7 @@
     },
     {
       "formation": "5-4-1",
-      "score": 43.26,
+      "score": 43.2,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -231,7 +231,7 @@
   "best_conservative_lineups": [
     {
       "formation": "3-4-3",
-      "score": 32.18,
+      "score": 32.14,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -258,7 +258,7 @@
     },
     {
       "formation": "3-5-2",
-      "score": 31.6,
+      "score": 31.56,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -285,7 +285,7 @@
     },
     {
       "formation": "4-3-3",
-      "score": 31.28,
+      "score": 31.24,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -312,7 +312,7 @@
     },
     {
       "formation": "4-4-2",
-      "score": 30.74,
+      "score": 30.7,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -339,7 +339,7 @@
     },
     {
       "formation": "4-5-1",
-      "score": 30.07,
+      "score": 30.03,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -366,7 +366,7 @@
     },
     {
       "formation": "5-2-3",
-      "score": 29.77,
+      "score": 29.73,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -394,7 +394,7 @@
     },
     {
       "formation": "5-3-2",
-      "score": 29.54,
+      "score": 29.5,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -422,7 +422,7 @@
     },
     {
       "formation": "5-4-1",
-      "score": 28.91,
+      "score": 28.87,
       "starting_xi": [
         "Verbruggen",
         "De Cuyper",
@@ -472,8 +472,8 @@
     },
     {
       "name": "Gibbs-White",
-      "model_xpts": 4.31,
-      "conservative": 3.02
+      "model_xpts": 4.25,
+      "conservative": 2.98
     }
   ],
   "hypothetical_transfers": [
@@ -582,18 +582,18 @@
       "sale_price_unknown": true
     },
     {
-      "out": "O'Nien",
-      "in": "Araujo",
+      "out": "Gibbs-White",
+      "in": "Wirtz",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.66,
+      "next_gw_xi_gain": -0.63,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     },
     {
-      "out": "Isak",
-      "in": "Evanilson",
+      "out": "O'Nien",
+      "in": "Araujo",
       "new_formation": "3-4-3",
-      "next_gw_xi_gain": -0.68,
+      "next_gw_xi_gain": -0.66,
       "candidate_buy_price_check_required": true,
       "sale_price_unknown": true
     }

@@ -6,7 +6,7 @@
     20
   ],
   "saved_bank_m": 1.3,
-  "baseline_3gw_proxy": 171.64,
+  "baseline_3gw_proxy": 172.3,
   "positive_candidates": 70,
   "outgoing_players_with_options": 9,
   "best_candidate": {
@@ -19,7 +19,7 @@
     "position": "MID",
     "out_market_price": 7.9,
     "in_price": 6.3,
-    "gain_3gw_proxy": 6.8,
+    "gain_3gw_proxy": 6.47,
     "budget_status": "UNVERIFIED"
   },
   "limitations": [

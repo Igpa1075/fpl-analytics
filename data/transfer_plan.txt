@@ -8,8 +8,8 @@ Scores are heuristics, NOT predicted points or rank probabilities.
 
 OUT? Leno (GKP, FUL) | heuristic 2.40 | estimated budget ceiling £5.8m
   -> Tzolakis             HUL £4.7m | FDR 3.0 | rivals 4/12 | score +2.25
-  -> Trafford             LEE £5.2m | FDR 3.3 | rivals 1/12 | score +2.07
-  -> Suzuki               AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.42
+  -> Trafford             LEE £5.2m | FDR 3.3 | rivals 1/12 | score +1.83
+  -> Suzuki               AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.71
 OUT? Calafiori (DEF, ARS) | heuristic 2.25 | estimated budget ceiling £6.8m
   -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.55
   -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +2.50
@@ -17,27 +17,27 @@ OUT? Calafiori (DEF, ARS) | heuristic 2.25 | estimated budget ceiling £6.8m
 OUT? Konsa (DEF, ARS) | heuristic 2.17 | estimated budget ceiling £5.8m
   -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.63
   -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +2.58
-  -> Muharemović          LEE £5.5m | FDR 3.3 | rivals 2/12 | score +2.27
-OUT? Ouattara (DEF, IPS) | heuristic 2.53 | estimated budget ceiling £5.3m
-  -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.27
-  -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +2.22
-  -> Elvedi               LEE £4.5m | FDR 3.3 | rivals 0/12 | score +1.88
-OUT? Dewsbury-Hall (MID, EVE) | heuristic 3.58 | estimated budget ceiling £7.9m
+  -> Ajayi                HUL £4.2m | FDR 3.0 | rivals 0/12 | score +2.24
+OUT? Ouattara (DEF, IPS) | heuristic 2.77 | estimated budget ceiling £5.3m
+  -> Hume                 SUN £4.2m | FDR 3.3 | rivals 1/12 | score +2.03
+  -> Hall                 NEW £5.2m | FDR 3.0 | rivals 3/12 | score +1.98
+  -> Ajayi                HUL £4.2m | FDR 3.0 | rivals 0/12 | score +1.64
+OUT? Dewsbury-Hall (MID, EVE) | heuristic 3.35 | estimated budget ceiling £7.9m
   -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.48
-  -> O.Dango              BRE £6.4m | FDR 3.0 | rivals 2/12 | score +1.86
-  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.83
+  -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +2.06
+  -> Maddison             TOT £6.3m | FDR 3.7 | rivals 0/12 | score +1.86
 OUT? Gibbs-White (MID, NFO) | heuristic 3.61 | estimated budget ceiling £9.2m
-  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.45
-  -> O.Dango              BRE £6.4m | FDR 3.0 | rivals 2/12 | score +1.83
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.21
   -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.80
+  -> Maddison             TOT £6.3m | FDR 3.7 | rivals 0/12 | score +1.60
 OUT? Gomez (MID, BHA) | heuristic 5.70 | estimated budget ceiling £6.4m
-  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +0.36
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +0.12
 OUT? Tavernier (MID, BOU) | heuristic 3.69 | estimated budget ceiling £8.0m
-  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.37
-  -> O.Dango              BRE £6.4m | FDR 3.0 | rivals 2/12 | score +1.75
+  -> Manzambi             AVL £6.3m | FDR 3.3 | rivals 3/12 | score +2.13
   -> Alysson              AVL £5.1m | FDR 3.3 | rivals 1/12 | score +1.72
+  -> Maddison             TOT £6.3m | FDR 3.7 | rivals 0/12 | score +1.52
 OUT? Isak (FWD, LIV) | heuristic 2.90 | estimated budget ceiling £10.4m
-  -> Calvert-Lewin        LEE £6.5m | FDR 3.3 | rivals 3/12 | score +2.39
+  -> Calvert-Lewin        LEE £6.5m | FDR 3.3 | rivals 3/12 | score +2.27
   -> Havertz              ARS £7.5m | FDR 2.3 | rivals 0/12 | score +2.27
   -> João Pedro           CHE £7.7m | FDR 2.3 | rivals 4/12 | score +2.02
 

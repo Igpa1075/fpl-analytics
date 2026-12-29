@@ -1,7 +1,7 @@
 {
   "status": "exploratory_unvalidated_forward_risk_model",
   "gw": 18,
-  "created_at_utc": "2026-12-28T13:00:16.987254+00:00",
+  "created_at_utc": "2026-12-29T12:27:13.044928+00:00",
   "model_version": "forward-risk-0.5",
   "provisional_pre_gw_results": 0,
   "provisional_result_gameweeks": [],
@@ -463,47 +463,6 @@
       "news": ""
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "position": 3,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 4.31,
-      "conservative_score": 3.02,
-      "availability_proxy": 0.91,
-      "expected_minutes": 79.3,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 249,
       "name": "Barry",
       "club": "EVE",
@@ -531,6 +490,54 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "club": "NFO",
+      "position": 3,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 4.25,
+      "conservative_score": 2.98,
+      "availability_proxy": 0.91,
+      "expected_minutes": 79.3,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
       },
       "trend_label": "neutral",
       "status": "a",
@@ -1098,7 +1105,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -1268,7 +1275,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -2385,7 +2392,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -2463,47 +2470,6 @@
       "news": ""
     },
     {
-      "id": 483,
-      "name": "Ndoye",
-      "club": "NFO",
-      "position": 3,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 3.5,
-      "conservative_score": 2.06,
-      "availability_proxy": 0.82,
-      "expected_minutes": 61.8,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 60,
       "name": "Hill",
       "club": "BOU",
@@ -2541,6 +2507,54 @@
         "review_required": true
       },
       "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 483,
+      "name": "Ndoye",
+      "club": "NFO",
+      "position": 3,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 3.46,
+      "conservative_score": 2.03,
+      "availability_proxy": 0.82,
+      "expected_minutes": 61.8,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
       "status": "a",
       "news": ""
     },
@@ -3445,7 +3459,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -3469,15 +3483,15 @@
         "next_kickoff_gap_hours": 67.5,
         "short_rest_rotation_watch": true
       },
-      "expected_points_proxy": 2.92,
-      "conservative_score": 1.82,
+      "expected_points_proxy": 2.91,
+      "conservative_score": 1.81,
       "availability_proxy": 0.89,
       "expected_minutes": 79.5,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.03,
       "defense_trend": 0.974,
       "defensive_absence_flags": {
@@ -3488,6 +3502,13 @@
             "type": 2,
             "status": "d",
             "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
           }
         ],
         "primary_gk_flag": false,
@@ -3858,47 +3879,6 @@
       "news": ""
     },
     {
-      "id": 201,
-      "name": "Muñoz",
-      "club": "NFO",
-      "position": 2,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.99,
-      "conservative_score": 1.75,
-      "availability_proxy": 0.9,
-      "expected_minutes": 75.3,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 14,
       "name": "Eze",
       "club": "ARS",
@@ -3994,47 +3974,6 @@
         "review_required": false
       },
       "trend_label": "upturn",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 167,
-      "name": "Delap",
-      "club": "NFO",
-      "position": 4,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 3.09,
-      "conservative_score": 1.72,
-      "availability_proxy": 0.83,
-      "expected_minutes": 64.5,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
       "status": "a",
       "news": ""
     },
@@ -4179,6 +4118,54 @@
       "news": ""
     },
     {
+      "id": 167,
+      "name": "Delap",
+      "club": "NFO",
+      "position": 4,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 3.06,
+      "conservative_score": 1.7,
+      "availability_proxy": 0.83,
+      "expected_minutes": 64.5,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 173,
       "name": "Thomas",
       "club": "COV",
@@ -4314,7 +4301,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -4787,47 +4774,6 @@
       "news": ""
     },
     {
-      "id": 472,
-      "name": "Murillo",
-      "club": "NFO",
-      "position": 2,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.79,
-      "conservative_score": 1.62,
-      "availability_proxy": 0.83,
-      "expected_minutes": 72.7,
-      "sixty_plus_minute_rate_proxy": 0.71,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 188,
       "name": "Torp",
       "club": "COV",
@@ -5020,6 +4966,54 @@
         "review_required": false
       },
       "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 472,
+      "name": "Murillo",
+      "club": "NFO",
+      "position": 2,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 2.78,
+      "conservative_score": 1.61,
+      "availability_proxy": 0.83,
+      "expected_minutes": 72.7,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
       "status": "a",
       "news": ""
     },
@@ -5469,7 +5463,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -5935,8 +5929,8 @@
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.03,
       "defense_trend": 0.974,
       "defensive_absence_flags": {
@@ -5947,6 +5941,13 @@
             "type": 2,
             "status": "d",
             "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
           }
         ],
         "primary_gk_flag": false,
@@ -6311,47 +6312,6 @@
       "news": ""
     },
     {
-      "id": 469,
-      "name": "N.Williams",
-      "club": "NFO",
-      "position": 2,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.74,
-      "conservative_score": 1.4,
-      "availability_proxy": 0.9,
-      "expected_minutes": 64.1,
-      "sixty_plus_minute_rate_proxy": 0.57,
-      "cameo_rate": 0.4,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 226,
       "name": "Pickford",
       "club": "EVE",
@@ -6418,6 +6378,54 @@
       "news": ""
     },
     {
+      "id": 469,
+      "name": "N.Williams",
+      "club": "NFO",
+      "position": 2,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 2.72,
+      "conservative_score": 1.39,
+      "availability_proxy": 0.9,
+      "expected_minutes": 64.1,
+      "sixty_plus_minute_rate_proxy": 0.57,
+      "cameo_rate": 0.4,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 110,
       "name": "Rushworth",
       "club": "COV",
@@ -6478,47 +6486,6 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 558,
-      "name": "Schlager",
-      "club": "NFO",
-      "position": 3,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.37,
-      "conservative_score": 1.37,
-      "availability_proxy": 0.9,
-      "expected_minutes": 76.0,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
       },
       "trend_label": "neutral",
       "status": "a",
@@ -6841,7 +6808,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -7682,47 +7649,6 @@
       "news": ""
     },
     {
-      "id": 491,
-      "name": "Igor Jesus",
-      "club": "NFO",
-      "position": 4,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.49,
-      "conservative_score": 1.05,
-      "availability_proxy": 0.81,
-      "expected_minutes": 51.8,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.4,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 247,
       "name": "Hackney",
       "club": "EVE",
@@ -7783,6 +7709,54 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 491,
+      "name": "Igor Jesus",
+      "club": "NFO",
+      "position": 4,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 2.47,
+      "conservative_score": 1.04,
+      "availability_proxy": 0.81,
+      "expected_minutes": 51.8,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.4,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
       },
       "trend_label": "neutral",
       "status": "a",
@@ -8160,47 +8134,6 @@
       "news": ""
     },
     {
-      "id": 489,
-      "name": "Yates",
-      "club": "NFO",
-      "position": 3,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.37,
-      "conservative_score": 0.93,
-      "availability_proxy": 0.79,
-      "expected_minutes": 55.0,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.4,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 445,
       "name": "Thiaw",
       "club": "NEW",
@@ -8240,6 +8173,54 @@
       "trend_label": "upturn",
       "status": "d",
       "news": "Head injury - 75% chance of playing"
+    },
+    {
+      "id": 489,
+      "name": "Yates",
+      "club": "NFO",
+      "position": 3,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 2.36,
+      "conservative_score": 0.92,
+      "availability_proxy": 0.79,
+      "expected_minutes": 55.0,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.4,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
     },
     {
       "id": 162,
@@ -8475,7 +8456,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -8899,47 +8880,6 @@
       "news": ""
     },
     {
-      "id": 488,
-      "name": "I.Sangaré",
-      "club": "NFO",
-      "position": 3,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 2.2,
-      "conservative_score": 0.78,
-      "availability_proxy": 0.88,
-      "expected_minutes": 56.3,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.6,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 641,
       "name": "Bard",
       "club": "LEE",
@@ -9002,6 +8942,54 @@
         "review_required": false
       },
       "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 488,
+      "name": "I.Sangaré",
+      "club": "NFO",
+      "position": 3,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 2.2,
+      "conservative_score": 0.77,
+      "availability_proxy": 0.88,
+      "expected_minutes": 56.3,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.6,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
       "status": "a",
       "news": ""
     },
@@ -9075,7 +9063,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -9531,47 +9519,6 @@
       "news": ""
     },
     {
-      "id": 478,
-      "name": "Netz",
-      "club": "NFO",
-      "position": 2,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 1.95,
-      "conservative_score": 0.61,
-      "availability_proxy": 0.71,
-      "expected_minutes": 53.9,
-      "sixty_plus_minute_rate_proxy": 0.43,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 343,
       "name": "James",
       "club": "LEE",
@@ -9601,6 +9548,54 @@
         "review_required": false
       },
       "trend_label": "downturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 478,
+      "name": "Netz",
+      "club": "NFO",
+      "position": 2,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 1.95,
+      "conservative_score": 0.6,
+      "availability_proxy": 0.71,
+      "expected_minutes": 53.9,
+      "sixty_plus_minute_rate_proxy": 0.43,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
       "status": "a",
       "news": ""
     },
@@ -9929,7 +9924,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -10010,7 +10005,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -10020,6 +10015,54 @@
       "trend_label": "neutral",
       "status": "a",
       "news": ""
+    },
+    {
+      "id": 201,
+      "name": "Muñoz",
+      "club": "NFO",
+      "position": 2,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 2.03,
+      "conservative_score": 0.48,
+      "availability_proxy": 0.59,
+      "expected_minutes": 48.9,
+      "sixty_plus_minute_rate_proxy": 0.71,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing"
     },
     {
       "id": 165,
@@ -10049,47 +10092,6 @@
         "key_defensive_absences": [],
         "primary_gk_flag": false,
         "review_required": false
-      },
-      "trend_label": "neutral",
-      "status": "d",
-      "news": "Knee injury - 75% chance of playing"
-    },
-    {
-      "id": 474,
-      "name": "Jair Cunha",
-      "club": "NFO",
-      "position": 2,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 1.83,
-      "conservative_score": 0.47,
-      "availability_proxy": 0.59,
-      "expected_minutes": 49.3,
-      "sixty_plus_minute_rate_proxy": 0.86,
-      "cameo_rate": 0.0,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 0,
-      "teammate_attack_factor_experimental": 1.0,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
       },
       "trend_label": "neutral",
       "status": "d",
@@ -10175,6 +10177,54 @@
       "trend_label": "downturn",
       "status": "a",
       "news": ""
+    },
+    {
+      "id": 474,
+      "name": "Jair Cunha",
+      "club": "NFO",
+      "position": 2,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 1.83,
+      "conservative_score": 0.46,
+      "availability_proxy": 0.59,
+      "expected_minutes": 49.3,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 1,
+      "teammate_attack_factor_experimental": 0.975,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing"
     },
     {
       "id": 200,
@@ -10394,7 +10444,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -10513,47 +10563,6 @@
       "news": ""
     },
     {
-      "id": 471,
-      "name": "Milenković",
-      "club": "NFO",
-      "position": 2,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 1.75,
-      "conservative_score": 0.39,
-      "availability_proxy": 0.67,
-      "expected_minutes": 46.1,
-      "sixty_plus_minute_rate_proxy": 0.29,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 435,
       "name": "Lacey",
       "club": "MUN",
@@ -10624,6 +10633,54 @@
         "review_required": false
       },
       "trend_label": "upturn",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 471,
+      "name": "Milenković",
+      "club": "NFO",
+      "position": 2,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 1.75,
+      "conservative_score": 0.38,
+      "availability_proxy": 0.67,
+      "expected_minutes": 46.1,
+      "sixty_plus_minute_rate_proxy": 0.29,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
       "status": "a",
       "news": ""
     },
@@ -11134,6 +11191,54 @@
       "news": ""
     },
     {
+      "id": 558,
+      "name": "Schlager",
+      "club": "NFO",
+      "position": 3,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 1.54,
+      "conservative_score": 0.24,
+      "availability_proxy": 0.59,
+      "expected_minutes": 49.4,
+      "sixty_plus_minute_rate_proxy": 0.86,
+      "cameo_rate": 0.0,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 1,
+      "teammate_attack_factor_experimental": 0.975,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing"
+    },
+    {
       "id": 266,
       "name": "Cairney",
       "club": "FUL",
@@ -11343,7 +11448,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -11492,7 +11597,7 @@
       },
       "trend_label": "neutral",
       "status": "i",
-      "news": "Thigh injury - Expected back 30 Dec"
+      "news": "Thigh injury - Expected back 2 Jan"
     },
     {
       "id": 589,
@@ -11531,7 +11636,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -11579,7 +11684,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -11587,8 +11692,8 @@
         "review_required": true
       },
       "trend_label": "neutral",
-      "status": "i",
-      "news": "Concussion - Expected back 29 Dec"
+      "status": "d",
+      "news": "Concussion - 25% chance of playing"
     },
     {
       "id": 635,
@@ -11701,7 +11806,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -11942,47 +12047,6 @@
       "news": ""
     },
     {
-      "id": 486,
-      "name": "McAtee",
-      "club": "NFO",
-      "position": 3,
-      "opponents": [
-        "NEW"
-      ],
-      "fixture_rest": {
-        "rest_before_kickoff_hours": 75.0,
-        "next_kickoff_gap_hours": 67.5,
-        "short_rest_rotation_watch": true
-      },
-      "expected_points_proxy": 1.43,
-      "conservative_score": 0.03,
-      "availability_proxy": 0.6,
-      "expected_minutes": 30.8,
-      "sixty_plus_minute_rate_proxy": 0.14,
-      "cameo_rate": 0.2,
-      "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
-      "attack_trend": 1.03,
-      "defense_trend": 0.974,
-      "defensive_absence_flags": {
-        "key_defensive_absences": [
-          {
-            "id": 474,
-            "name": "Jair Cunha",
-            "type": 2,
-            "status": "d",
-            "minutes": 1319.0
-          }
-        ],
-        "primary_gk_flag": false,
-        "review_required": true
-      },
-      "trend_label": "neutral",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 316,
       "name": "Emersonn",
       "club": "IPS",
@@ -12115,6 +12179,54 @@
       "news": ""
     },
     {
+      "id": 486,
+      "name": "McAtee",
+      "club": "NFO",
+      "position": 3,
+      "opponents": [
+        "NEW"
+      ],
+      "fixture_rest": {
+        "rest_before_kickoff_hours": 75.0,
+        "next_kickoff_gap_hours": 67.5,
+        "short_rest_rotation_watch": true
+      },
+      "expected_points_proxy": 1.42,
+      "conservative_score": 0.02,
+      "availability_proxy": 0.6,
+      "expected_minutes": 30.8,
+      "sixty_plus_minute_rate_proxy": 0.14,
+      "cameo_rate": 0.2,
+      "recent_minutes_sample": 5,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
+      "attack_trend": 1.03,
+      "defense_trend": 0.974,
+      "defensive_absence_flags": {
+        "key_defensive_absences": [
+          {
+            "id": 474,
+            "name": "Jair Cunha",
+            "type": 2,
+            "status": "d",
+            "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
+          }
+        ],
+        "primary_gk_flag": false,
+        "review_required": true
+      },
+      "trend_label": "neutral",
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 54,
       "name": "Gomes",
       "club": "AVL",
@@ -12225,7 +12337,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -12496,15 +12608,15 @@
         "next_kickoff_gap_hours": 67.5,
         "short_rest_rotation_watch": true
       },
-      "expected_points_proxy": 1.29,
+      "expected_points_proxy": 1.28,
       "conservative_score": -0.09,
       "availability_proxy": 0.5,
       "expected_minutes": 44.1,
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.03,
       "defense_trend": 0.974,
       "defensive_absence_flags": {
@@ -12515,6 +12627,13 @@
             "type": 2,
             "status": "d",
             "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
           }
         ],
         "primary_gk_flag": false,
@@ -13835,15 +13954,15 @@
         "next_kickoff_gap_hours": 67.5,
         "short_rest_rotation_watch": true
       },
-      "expected_points_proxy": 1.5,
-      "conservative_score": -0.41,
+      "expected_points_proxy": 1.48,
+      "conservative_score": -0.43,
       "availability_proxy": 0.45,
       "expected_minutes": 24.0,
       "sixty_plus_minute_rate_proxy": 0.14,
       "cameo_rate": 0.6,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.03,
       "defense_trend": 0.974,
       "defensive_absence_flags": {
@@ -13854,6 +13973,13 @@
             "type": 2,
             "status": "d",
             "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
           }
         ],
         "primary_gk_flag": false,
@@ -14295,7 +14421,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -14557,7 +14683,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -14966,7 +15092,7 @@
             "id": 280,
             "name": "Coyle",
             "type": 2,
-            "status": "i",
+            "status": "d",
             "minutes": 1027.0
           }
         ],
@@ -15173,15 +15299,15 @@
         "next_kickoff_gap_hours": 67.5,
         "short_rest_rotation_watch": true
       },
-      "expected_points_proxy": 4.31,
-      "conservative_score": 3.02,
+      "expected_points_proxy": 4.25,
+      "conservative_score": 2.98,
       "availability_proxy": 0.91,
       "expected_minutes": 79.3,
       "sixty_plus_minute_rate_proxy": 0.86,
       "cameo_rate": 0.0,
       "recent_minutes_sample": 5,
-      "key_teammates_unavailable": 1,
-      "teammate_attack_factor_experimental": 0.975,
+      "key_teammates_unavailable": 2,
+      "teammate_attack_factor_experimental": 0.95,
       "attack_trend": 1.03,
       "defense_trend": 0.974,
       "defensive_absence_flags": {
@@ -15192,6 +15318,13 @@
             "type": 2,
             "status": "d",
             "minutes": 1319.0
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "status": "d",
+            "minutes": 1212.0
           }
         ],
         "primary_gk_flag": false,
