@@ -1,32 +1,32 @@
 {
-  "target_gw": 18,
-  "forecast_captured_at_utc": "2026-12-29T11:24:26.326891+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-29.json",
+  "target_gw": 19,
+  "forecast_captured_at_utc": "2026-12-30T10:59:37.901809+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-30.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
-  "squad_event": 17,
-  "expected_xi_points_with_captain": 69.015,
+  "squad_event": 18,
+  "expected_xi_points_with_captain": 65.981,
   "formation": {
-    "defenders": 3,
-    "midfielders": 5,
+    "defenders": 4,
+    "midfielders": 4,
     "forwards": 2
   },
   "starting_xi": [
     {
-      "player_id": 109,
-      "name": "Verbruggen",
-      "team_id": 5,
+      "player_id": 385,
+      "name": "Trafford",
+      "team_id": 13,
       "position_id": 1,
-      "price_tenths_million": 50,
+      "price_tenths_million": 52,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 19,
-          "home": false,
+          "opponent": 9,
+          "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 6.03,
-      "baseline_expected_points": 6.03,
+      "expected_points": 4.88,
+      "baseline_expected_points": 4.88,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -42,17 +42,17 @@
       "name": "De Cuyper",
       "team_id": 5,
       "position_id": 2,
-      "price_tenths_million": 58,
+      "price_tenths_million": 59,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 19,
-          "home": false,
-          "difficulty": 3
+          "opponent": 16,
+          "home": true,
+          "difficulty": 2
         }
       ],
-      "expected_points": 6.9,
-      "baseline_expected_points": 6.635,
+      "expected_points": 7.301,
+      "baseline_expected_points": 7.02,
       "context_factor": 1.04,
       "context_signals": [
         {
@@ -68,21 +68,47 @@
       ]
     },
     {
-      "player_id": 539,
-      "name": "O'Nien",
-      "team_id": 20,
+      "player_id": 277,
+      "name": "Egan",
+      "team_id": 11,
       "position_id": 2,
       "price_tenths_million": 39,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 16,
+          "opponent": 20,
           "home": false,
           "difficulty": 3
         }
       ],
-      "expected_points": 5.23,
-      "baseline_expected_points": 5.23,
+      "expected_points": 3.836,
+      "baseline_expected_points": 3.955,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
+    {
+      "player_id": 449,
+      "name": "Hall",
+      "team_id": 17,
+      "position_id": 2,
+      "price_tenths_million": 53,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 6,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 3.777,
+      "baseline_expected_points": 3.777,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -94,21 +120,73 @@
       ]
     },
     {
-      "player_id": 592,
-      "name": "Ouattara",
-      "team_id": 12,
+      "player_id": 87,
+      "name": "Ajer",
+      "team_id": 4,
       "position_id": 2,
-      "price_tenths_million": 40,
+      "price_tenths_million": 48,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 6,
+          "opponent": 8,
           "home": true,
-          "difficulty": 3
+          "difficulty": 2
         }
       ],
-      "expected_points": 2.975,
-      "baseline_expected_points": 2.975,
+      "expected_points": 3.483,
+      "baseline_expected_points": 3.591,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
+    {
+      "player_id": 127,
+      "name": "Gomez",
+      "team_id": 5,
+      "position_id": 3,
+      "price_tenths_million": 51,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 16,
+          "home": true,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 6.269,
+      "baseline_expected_points": 6.269,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
+      "player_id": 426,
+      "name": "B.Fernandes",
+      "team_id": 16,
+      "position_id": 3,
+      "price_tenths_million": 118,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 5,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 5.842,
+      "baseline_expected_points": 5.842,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -128,13 +206,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 18,
-          "home": true,
-          "difficulty": 2
+          "opponent": 6,
+          "home": false,
+          "difficulty": 4
         }
       ],
-      "expected_points": 7.738,
-      "baseline_expected_points": 7.738,
+      "expected_points": 5.833,
+      "baseline_expected_points": 5.833,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -146,99 +224,21 @@
       ]
     },
     {
-      "player_id": 127,
-      "name": "Gomez",
-      "team_id": 5,
+      "player_id": 40,
+      "name": "Rogers",
+      "team_id": 6,
       "position_id": 3,
-      "price_tenths_million": 51,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 19,
-          "home": false,
-          "difficulty": 3
-        }
-      ],
-      "expected_points": 5.84,
-      "baseline_expected_points": 5.84,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 68,
-      "name": "Tavernier",
-      "team_id": 3,
-      "position_id": 3,
-      "price_tenths_million": 67,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 8,
-          "home": false,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 4.306,
-      "baseline_expected_points": 4.439,
-      "context_factor": 0.97,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 4,
-          "matches": 5,
-          "factor": 0.97
-        }
-      ]
-    },
-    {
-      "player_id": 480,
-      "name": "Gibbs-White",
-      "team_id": 18,
-      "position_id": 3,
-      "price_tenths_million": 79,
+      "price_tenths_million": 81,
       "availability": 1.0,
       "fixtures": [
         {
           "opponent": 17,
-          "home": false,
+          "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 3.85,
-      "baseline_expected_points": 3.85,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 236,
-      "name": "Dewsbury-Hall",
-      "team_id": 9,
-      "position_id": 3,
-      "price_tenths_million": 66,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 15,
-          "home": true,
-          "difficulty": 4
-        }
-      ],
-      "expected_points": 3.744,
-      "baseline_expected_points": 3.744,
+      "expected_points": 4.195,
+      "baseline_expected_points": 4.195,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -258,13 +258,13 @@
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 9,
-          "home": false,
+          "opponent": 19,
+          "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 8.28,
-      "baseline_expected_points": 8.28,
+      "expected_points": 7.485,
+      "baseline_expected_points": 7.485,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -276,21 +276,21 @@
       ]
     },
     {
-      "player_id": 166,
-      "name": "N.Jackson",
-      "team_id": 2,
+      "player_id": 346,
+      "name": "Calvert-Lewin",
+      "team_id": 13,
       "position_id": 4,
-      "price_tenths_million": 70,
+      "price_tenths_million": 66,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 14,
+          "opponent": 9,
           "home": true,
-          "difficulty": 4
+          "difficulty": 3
         }
       ],
-      "expected_points": 5.842,
-      "baseline_expected_points": 5.842,
+      "expected_points": 5.595,
+      "baseline_expected_points": 5.595,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -311,13 +311,13 @@
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 9,
-        "home": false,
+        "opponent": 19,
+        "home": true,
         "difficulty": 3
       }
     ],
-    "expected_points": 8.28,
-    "baseline_expected_points": 8.28,
+    "expected_points": 7.485,
+    "baseline_expected_points": 7.485,
     "context_factor": 1.0,
     "context_signals": [
       {
@@ -329,76 +329,106 @@
     ]
   },
   "vice_captain": {
-    "player_id": 453,
-    "name": "Barnes",
-    "team_id": 17,
-    "position_id": 3,
-    "price_tenths_million": 67,
+    "player_id": 115,
+    "name": "De Cuyper",
+    "team_id": 5,
+    "position_id": 2,
+    "price_tenths_million": 59,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 18,
+        "opponent": 16,
         "home": true,
         "difficulty": 2
       }
     ],
-    "expected_points": 7.738,
-    "baseline_expected_points": 7.738,
-    "context_factor": 1.0,
+    "expected_points": 7.301,
+    "baseline_expected_points": 7.02,
+    "context_factor": 1.04,
     "context_signals": [
       {
         "kind": "verified_espn_starts",
         "starts": 5,
         "matches": 5,
         "factor": 1.0
+      },
+      {
+        "kind": "advanced_defender_slot_proxy",
+        "factor": 1.04
       }
     ]
   },
   "bench_goalkeeper": [
     {
-      "player_id": 250,
-      "name": "Leno",
-      "team_id": 10,
+      "player_id": 111,
+      "name": "Steele",
+      "team_id": 5,
       "position_id": 1,
-      "price_tenths_million": 45,
+      "price_tenths_million": 38,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 1,
+          "opponent": 16,
           "home": true,
-          "difficulty": 4
+          "difficulty": 2
         }
       ],
-      "expected_points": 2.489,
-      "baseline_expected_points": 2.489,
-      "context_factor": 1.0,
+      "expected_points": 1.836,
+      "baseline_expected_points": 2.16,
+      "context_factor": 0.85,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 5,
+          "starts": 0,
           "matches": 5,
-          "factor": 1.0
+          "factor": 0.85
         }
       ]
     }
   ],
   "bench_outfield_order": [
     {
-      "player_id": 379,
-      "name": "Isak",
-      "team_id": 14,
+      "player_id": 106,
+      "name": "Thiago",
+      "team_id": 4,
       "position_id": 4,
-      "price_tenths_million": 91,
+      "price_tenths_million": 80,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 2,
-          "home": false,
+          "opponent": 8,
+          "home": true,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 3.331,
+      "baseline_expected_points": 3.434,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
+    },
+    {
+      "player_id": 613,
+      "name": "Ahoka",
+      "team_id": 20,
+      "position_id": 3,
+      "price_tenths_million": 44,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 11,
+          "home": true,
           "difficulty": 3
         }
       ],
-      "expected_points": 3.305,
-      "baseline_expected_points": 3.305,
+      "expected_points": 3.062,
+      "baseline_expected_points": 3.062,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -410,54 +440,28 @@
       ]
     },
     {
-      "player_id": 8,
-      "name": "Calafiori",
-      "team_id": 1,
+      "player_id": 173,
+      "name": "Thomas",
+      "team_id": 7,
       "position_id": 2,
-      "price_tenths_million": 55,
+      "price_tenths_million": 39,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 10,
+          "opponent": 14,
           "home": false,
-          "difficulty": 2
+          "difficulty": 4
         }
       ],
-      "expected_points": 2.635,
-      "baseline_expected_points": 2.803,
-      "context_factor": 0.94,
+      "expected_points": 2.673,
+      "baseline_expected_points": 2.673,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 3,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.94
-        }
-      ]
-    },
-    {
-      "player_id": 31,
-      "name": "Konsa",
-      "team_id": 1,
-      "position_id": 2,
-      "price_tenths_million": 45,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 10,
-          "home": false,
-          "difficulty": 2
-        }
-      ],
-      "expected_points": 2.555,
-      "baseline_expected_points": 2.808,
-      "context_factor": 0.91,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 2,
-          "matches": 5,
-          "factor": 0.91
+          "factor": 1.0
         }
       ]
     }
