@@ -17,13 +17,13 @@
   "checks": {
     "lineup_formation": {
       "1": 1,
-      "2": 4,
+      "2": 3,
       "3": 4,
-      "4": 2
+      "4": 3
     },
     "contextual_forecast_used": true,
     "elite_and_control_cohorts_used_for_points": false,
-    "starting_xi_expected_points": 65.981,
+    "starting_xi_expected_points": 71.822,
     "transfer_scenarios": 21,
     "multiweek_scenarios": 21
   }

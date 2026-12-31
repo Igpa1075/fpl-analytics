@@ -1,33 +1,20 @@
 {
   "target_gw": 19,
-  "forecast_source": "data/contextual_forecasts/2026-12-30.json",
+  "forecast_source": "data/contextual_forecasts/2026-12-31.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 18,
   "bank_tenths_million_proxy": 13,
-  "baseline_expected_xi_with_captain": 65.981,
+  "baseline_expected_xi_with_captain": 71.822,
   "scenarios": {
     "0": [
       {
         "transfers": [],
-        "projected_xi_with_captain": 65.981,
+        "projected_xi_with_captain": 71.822,
         "gross_gain_vs_hold": 0.0,
         "remaining_bank_proxy": 13
       }
     ],
     "1": [
-      {
-        "transfers": [
-          {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
-          }
-        ],
-        "projected_xi_with_captain": 68.243,
-        "gross_gain_vs_hold": 2.262,
-        "remaining_bank_proxy": 23
-      },
       {
         "transfers": [
           {
@@ -37,8 +24,8 @@
             "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 68.023,
-        "gross_gain_vs_hold": 2.042,
+        "projected_xi_with_captain": 73.511,
+        "gross_gain_vs_hold": 1.689,
         "remaining_bank_proxy": 16
       },
       {
@@ -50,22 +37,9 @@
             "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 68.023,
-        "gross_gain_vs_hold": 2.042,
+        "projected_xi_with_captain": 73.511,
+        "gross_gain_vs_hold": 1.689,
         "remaining_bank_proxy": 7
-      },
-      {
-        "transfers": [
-          {
-            "out": 449,
-            "out_name": "Hall",
-            "in": 598,
-            "in_name": "Elvedi"
-          }
-        ],
-        "projected_xi_with_captain": 67.729,
-        "gross_gain_vs_hold": 1.748,
-        "remaining_bank_proxy": 21
       },
       {
         "transfers": [
@@ -76,9 +50,48 @@
             "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 67.67,
+        "projected_xi_with_captain": 73.511,
         "gross_gain_vs_hold": 1.689,
         "remaining_bank_proxy": 7
+      },
+      {
+        "transfers": [
+          {
+            "out": 111,
+            "out_name": "Steele",
+            "in": 109,
+            "in_name": "Verbruggen"
+          }
+        ],
+        "projected_xi_with_captain": 73.357,
+        "gross_gain_vs_hold": 1.535,
+        "remaining_bank_proxy": 1
+      },
+      {
+        "transfers": [
+          {
+            "out": 449,
+            "out_name": "Hall",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 73.317,
+        "gross_gain_vs_hold": 1.495,
+        "remaining_bank_proxy": 21
+      },
+      {
+        "transfers": [
+          {
+            "out": 87,
+            "out_name": "Ajer",
+            "in": 566,
+            "in_name": "Silva"
+          }
+        ],
+        "projected_xi_with_captain": 73.126,
+        "gross_gain_vs_hold": 1.304,
+        "remaining_bank_proxy": 8
       },
       {
         "transfers": [
@@ -89,8 +102,8 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 67.578,
-        "gross_gain_vs_hold": 1.597,
+        "projected_xi_with_captain": 73.086,
+        "gross_gain_vs_hold": 1.264,
         "remaining_bank_proxy": 19
       },
       {
@@ -102,12 +115,46 @@
             "in_name": "Hume"
           }
         ],
-        "projected_xi_with_captain": 67.578,
-        "gross_gain_vs_hold": 1.597,
+        "projected_xi_with_captain": 73.086,
+        "gross_gain_vs_hold": 1.264,
         "remaining_bank_proxy": 10
       },
       {
         "transfers": [
+          {
+            "out": 277,
+            "out_name": "Egan",
+            "in": 534,
+            "in_name": "Hume"
+          }
+        ],
+        "projected_xi_with_captain": 73.086,
+        "gross_gain_vs_hold": 1.264,
+        "remaining_bank_proxy": 10
+      },
+      {
+        "transfers": [
+          {
+            "out": 449,
+            "out_name": "Hall",
+            "in": 566,
+            "in_name": "Silva"
+          }
+        ],
+        "projected_xi_with_captain": 72.932,
+        "gross_gain_vs_hold": 1.11,
+        "remaining_bank_proxy": 13
+      }
+    ],
+    "2": [
+      {
+        "transfers": [
+          {
+            "out": 87,
+            "out_name": "Ajer",
+            "in": 598,
+            "in_name": "Elvedi"
+          },
           {
             "out": 111,
             "out_name": "Steele",
@@ -115,38 +162,10 @@
             "in_name": "Verbruggen"
           }
         ],
-        "projected_xi_with_captain": 67.516,
-        "gross_gain_vs_hold": 1.535,
-        "remaining_bank_proxy": 1
+        "projected_xi_with_captain": 75.046,
+        "gross_gain_vs_hold": 3.224,
+        "remaining_bank_proxy": 4
       },
-      {
-        "transfers": [
-          {
-            "out": 40,
-            "out_name": "Rogers",
-            "in": 53,
-            "in_name": "Manzambi"
-          }
-        ],
-        "projected_xi_with_captain": 67.466,
-        "gross_gain_vs_hold": 1.485,
-        "remaining_bank_proxy": 31
-      },
-      {
-        "transfers": [
-          {
-            "out": 87,
-            "out_name": "Ajer",
-            "in": 539,
-            "in_name": "O'Nien"
-          }
-        ],
-        "projected_xi_with_captain": 67.453,
-        "gross_gain_vs_hold": 1.472,
-        "remaining_bank_proxy": 22
-      }
-    ],
-    "2": [
       {
         "transfers": [
           {
@@ -156,15 +175,34 @@
             "in_name": "Elvedi"
           },
           {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
+            "out": 111,
+            "out_name": "Steele",
+            "in": 109,
+            "in_name": "Verbruggen"
           }
         ],
-        "projected_xi_with_captain": 69.991,
-        "gross_gain_vs_hold": 4.01,
-        "remaining_bank_proxy": 31
+        "projected_xi_with_captain": 74.852,
+        "gross_gain_vs_hold": 3.03,
+        "remaining_bank_proxy": 9
+      },
+      {
+        "transfers": [
+          {
+            "out": 87,
+            "out_name": "Ajer",
+            "in": 566,
+            "in_name": "Silva"
+          },
+          {
+            "out": 449,
+            "out_name": "Hall",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
@@ -175,23 +213,23 @@
             "in_name": "Elvedi"
           },
           {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
+            "out": 449,
+            "out_name": "Hall",
+            "in": 566,
+            "in_name": "Silva"
           }
         ],
-        "projected_xi_with_captain": 69.991,
-        "gross_gain_vs_hold": 4.01,
-        "remaining_bank_proxy": 26
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 16
       },
       {
         "transfers": [
           {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
+            "out": 449,
+            "out_name": "Hall",
+            "in": 566,
+            "in_name": "Silva"
           },
           {
             "out": 173,
@@ -200,17 +238,17 @@
             "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 69.991,
-        "gross_gain_vs_hold": 4.01,
-        "remaining_bank_proxy": 17
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 7
       },
       {
         "transfers": [
           {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
+            "out": 449,
+            "out_name": "Hall",
+            "in": 566,
+            "in_name": "Silva"
           },
           {
             "out": 277,
@@ -219,85 +257,9 @@
             "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 69.932,
-        "gross_gain_vs_hold": 3.951,
-        "remaining_bank_proxy": 17
-      },
-      {
-        "transfers": [
-          {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
-          },
-          {
-            "out": 111,
-            "out_name": "Steele",
-            "in": 109,
-            "in_name": "Verbruggen"
-          }
-        ],
-        "projected_xi_with_captain": 69.778,
-        "gross_gain_vs_hold": 3.797,
-        "remaining_bank_proxy": 11
-      },
-      {
-        "transfers": [
-          {
-            "out": 40,
-            "out_name": "Rogers",
-            "in": 53,
-            "in_name": "Manzambi"
-          },
-          {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
-          }
-        ],
-        "projected_xi_with_captain": 69.728,
-        "gross_gain_vs_hold": 3.747,
-        "remaining_bank_proxy": 41
-      },
-      {
-        "transfers": [
-          {
-            "out": 87,
-            "out_name": "Ajer",
-            "in": 598,
-            "in_name": "Elvedi"
-          },
-          {
-            "out": 111,
-            "out_name": "Steele",
-            "in": 109,
-            "in_name": "Verbruggen"
-          }
-        ],
-        "projected_xi_with_captain": 69.558,
-        "gross_gain_vs_hold": 3.577,
-        "remaining_bank_proxy": 4
-      },
-      {
-        "transfers": [
-          {
-            "out": 449,
-            "out_name": "Hall",
-            "in": 534,
-            "in_name": "Hume"
-          },
-          {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
-          }
-        ],
-        "projected_xi_with_captain": 69.546,
-        "gross_gain_vs_hold": 3.565,
-        "remaining_bank_proxy": 34
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 7
       },
       {
         "transfers": [
@@ -308,34 +270,72 @@
             "in_name": "Hume"
           },
           {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
+            "out": 111,
+            "out_name": "Steele",
+            "in": 109,
+            "in_name": "Verbruggen"
           }
         ],
-        "projected_xi_with_captain": 69.546,
-        "gross_gain_vs_hold": 3.565,
-        "remaining_bank_proxy": 29
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 7
       },
       {
         "transfers": [
           {
-            "out": 106,
-            "out_name": "Thiago",
-            "in": 166,
-            "in_name": "N.Jackson"
+            "out": 87,
+            "out_name": "Ajer",
+            "in": 566,
+            "in_name": "Silva"
           },
           {
             "out": 173,
             "out_name": "Thomas",
-            "in": 534,
-            "in_name": "Hume"
+            "in": 598,
+            "in_name": "Elvedi"
           }
         ],
-        "projected_xi_with_captain": 69.546,
-        "gross_gain_vs_hold": 3.565,
-        "remaining_bank_proxy": 20
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 2
+      },
+      {
+        "transfers": [
+          {
+            "out": 87,
+            "out_name": "Ajer",
+            "in": 566,
+            "in_name": "Silva"
+          },
+          {
+            "out": 277,
+            "out_name": "Egan",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 2
+      },
+      {
+        "transfers": [
+          {
+            "out": 87,
+            "out_name": "Ajer",
+            "in": 534,
+            "in_name": "Hume"
+          },
+          {
+            "out": 449,
+            "out_name": "Hall",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 74.581,
+        "gross_gain_vs_hold": 2.759,
+        "remaining_bank_proxy": 27
       }
     ]
   },

@@ -1,14 +1,14 @@
 {
   "target_gw": 19,
-  "forecast_captured_at_utc": "2026-12-30T10:59:37.901809+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-30.json",
+  "forecast_captured_at_utc": "2026-12-31T11:21:19.969900+00:00",
+  "forecast_source": "data/contextual_forecasts/2026-12-31.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 18,
-  "expected_xi_points_with_captain": 65.981,
+  "expected_xi_points_with_captain": 71.822,
   "formation": {
-    "defenders": 4,
+    "defenders": 3,
     "midfielders": 4,
-    "forwards": 2
+    "forwards": 3
   },
   "starting_xi": [
     {
@@ -16,7 +16,7 @@
       "name": "Trafford",
       "team_id": 13,
       "position_id": 1,
-      "price_tenths_million": 52,
+      "price_tenths_million": 53,
       "availability": 1.0,
       "fixtures": [
         {
@@ -68,6 +68,32 @@
       ]
     },
     {
+      "player_id": 449,
+      "name": "Hall",
+      "team_id": 17,
+      "position_id": 2,
+      "price_tenths_million": 53,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 6,
+          "home": false,
+          "difficulty": 4
+        }
+      ],
+      "expected_points": 4.03,
+      "baseline_expected_points": 4.03,
+      "context_factor": 1.0,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 5,
+          "matches": 5,
+          "factor": 1.0
+        }
+      ]
+    },
+    {
       "player_id": 277,
       "name": "Egan",
       "team_id": 11,
@@ -94,11 +120,11 @@
       ]
     },
     {
-      "player_id": 449,
-      "name": "Hall",
+      "player_id": 453,
+      "name": "Barnes",
       "team_id": 17,
-      "position_id": 2,
-      "price_tenths_million": 53,
+      "position_id": 3,
+      "price_tenths_million": 68,
       "availability": 1.0,
       "fixtures": [
         {
@@ -107,8 +133,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 3.777,
-      "baseline_expected_points": 3.777,
+      "expected_points": 7.305,
+      "baseline_expected_points": 7.305,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -120,28 +146,28 @@
       ]
     },
     {
-      "player_id": 87,
-      "name": "Ajer",
-      "team_id": 4,
-      "position_id": 2,
-      "price_tenths_million": 48,
+      "player_id": 426,
+      "name": "B.Fernandes",
+      "team_id": 16,
+      "position_id": 3,
+      "price_tenths_million": 118,
       "availability": 1.0,
       "fixtures": [
         {
-          "opponent": 8,
-          "home": true,
-          "difficulty": 2
+          "opponent": 5,
+          "home": false,
+          "difficulty": 4
         }
       ],
-      "expected_points": 3.483,
-      "baseline_expected_points": 3.591,
-      "context_factor": 0.97,
+      "expected_points": 6.592,
+      "baseline_expected_points": 6.592,
+      "context_factor": 1.0,
       "context_signals": [
         {
           "kind": "verified_espn_starts",
-          "starts": 4,
+          "starts": 5,
           "matches": 5,
-          "factor": 0.97
+          "factor": 1.0
         }
       ]
     },
@@ -172,58 +198,6 @@
       ]
     },
     {
-      "player_id": 426,
-      "name": "B.Fernandes",
-      "team_id": 16,
-      "position_id": 3,
-      "price_tenths_million": 118,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 5,
-          "home": false,
-          "difficulty": 4
-        }
-      ],
-      "expected_points": 5.842,
-      "baseline_expected_points": 5.842,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
-      "player_id": 453,
-      "name": "Barnes",
-      "team_id": 17,
-      "position_id": 3,
-      "price_tenths_million": 67,
-      "availability": 1.0,
-      "fixtures": [
-        {
-          "opponent": 6,
-          "home": false,
-          "difficulty": 4
-        }
-      ],
-      "expected_points": 5.833,
-      "baseline_expected_points": 5.833,
-      "context_factor": 1.0,
-      "context_signals": [
-        {
-          "kind": "verified_espn_starts",
-          "starts": 5,
-          "matches": 5,
-          "factor": 1.0
-        }
-      ]
-    },
-    {
       "player_id": 40,
       "name": "Rogers",
       "team_id": 6,
@@ -237,8 +211,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 4.195,
-      "baseline_expected_points": 4.195,
+      "expected_points": 5.895,
+      "baseline_expected_points": 5.895,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -300,6 +274,32 @@
           "factor": 1.0
         }
       ]
+    },
+    {
+      "player_id": 106,
+      "name": "Thiago",
+      "team_id": 4,
+      "position_id": 4,
+      "price_tenths_million": 80,
+      "availability": 1.0,
+      "fixtures": [
+        {
+          "opponent": 8,
+          "home": true,
+          "difficulty": 2
+        }
+      ],
+      "expected_points": 5.149,
+      "baseline_expected_points": 5.308,
+      "context_factor": 0.97,
+      "context_signals": [
+        {
+          "kind": "verified_espn_starts",
+          "starts": 4,
+          "matches": 5,
+          "factor": 0.97
+        }
+      ]
     }
   ],
   "captain": {
@@ -329,32 +329,28 @@
     ]
   },
   "vice_captain": {
-    "player_id": 115,
-    "name": "De Cuyper",
-    "team_id": 5,
-    "position_id": 2,
-    "price_tenths_million": 59,
+    "player_id": 453,
+    "name": "Barnes",
+    "team_id": 17,
+    "position_id": 3,
+    "price_tenths_million": 68,
     "availability": 1.0,
     "fixtures": [
       {
-        "opponent": 16,
-        "home": true,
-        "difficulty": 2
+        "opponent": 6,
+        "home": false,
+        "difficulty": 4
       }
     ],
-    "expected_points": 7.301,
-    "baseline_expected_points": 7.02,
-    "context_factor": 1.04,
+    "expected_points": 7.305,
+    "baseline_expected_points": 7.305,
+    "context_factor": 1.0,
     "context_signals": [
       {
         "kind": "verified_espn_starts",
         "starts": 5,
         "matches": 5,
         "factor": 1.0
-      },
-      {
-        "kind": "advanced_defender_slot_proxy",
-        "factor": 1.04
       }
     ]
   },
@@ -388,11 +384,11 @@
   ],
   "bench_outfield_order": [
     {
-      "player_id": 106,
-      "name": "Thiago",
+      "player_id": 87,
+      "name": "Ajer",
       "team_id": 4,
-      "position_id": 4,
-      "price_tenths_million": 80,
+      "position_id": 2,
+      "price_tenths_million": 48,
       "availability": 1.0,
       "fixtures": [
         {
@@ -401,8 +397,8 @@
           "difficulty": 2
         }
       ],
-      "expected_points": 3.331,
-      "baseline_expected_points": 3.434,
+      "expected_points": 3.562,
+      "baseline_expected_points": 3.672,
       "context_factor": 0.97,
       "context_signals": [
         {
@@ -427,8 +423,8 @@
           "difficulty": 3
         }
       ],
-      "expected_points": 3.062,
-      "baseline_expected_points": 3.062,
+      "expected_points": 3.302,
+      "baseline_expected_points": 3.302,
       "context_factor": 1.0,
       "context_signals": [
         {
@@ -453,8 +449,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 2.673,
-      "baseline_expected_points": 2.673,
+      "expected_points": 2.926,
+      "baseline_expected_points": 2.926,
       "context_factor": 1.0,
       "context_signals": [
         {
