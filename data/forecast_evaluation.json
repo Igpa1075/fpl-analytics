@@ -1,6 +1,6 @@
 {
   "method": "latest_predeadline_snapshot_per_completed_gw",
-  "completed_gws_evaluated": 7,
+  "completed_gws_evaluated": 8,
   "gameweeks": [
     {
       "gw": 11,
@@ -419,6 +419,67 @@
         "rmse": 2.7945,
         "bias": -1.3426,
         "actual_mean": 1.3426,
+        "predicted_mean": 0.0
+      },
+      "limitations": [
+        "Actual points use the FPL event live endpoint after data_checked.",
+        "This evaluates all listed players, not a selected fantasy XI.",
+        "Playing-time filter uses outcomes and is diagnostic only.",
+        "Multiple daily snapshots per GW are NOT independent tests.",
+        "PPG baseline uses frozen predeadline PPG multiplied by scheduled fixtures."
+      ]
+    },
+    {
+      "gw": 18,
+      "forecast_file": "data/forecasts/2026-12-29.json",
+      "captured_at_utc": "2026-12-29T11:24:25.857907+00:00",
+      "all_players": {
+        "n": 691,
+        "mae": 1.5596,
+        "rmse": 2.3881,
+        "bias": 0.4504,
+        "actual_mean": 1.3748,
+        "predicted_mean": 1.8253
+      },
+      "scheduled_players": {
+        "n": 691,
+        "mae": 1.5596,
+        "rmse": 2.3881,
+        "bias": 0.4504,
+        "actual_mean": 1.3748,
+        "predicted_mean": 1.8253
+      },
+      "players_with_minutes": {
+        "n": 307,
+        "mae": 2.2315,
+        "rmse": 3.19,
+        "bias": -0.265,
+        "actual_mean": 3.0945,
+        "predicted_mean": 2.8295
+      },
+      "frozen_ppg_baseline_scheduled": {
+        "n": 691,
+        "mae": 1.5143,
+        "rmse": 2.4704,
+        "bias": 0.4194,
+        "actual_mean": 1.3748,
+        "predicted_mean": 1.7942
+      },
+      "model_on_ppg_comparable_players": {
+        "n": 691,
+        "mae": 1.5596,
+        "rmse": 2.3881,
+        "bias": 0.4504,
+        "actual_mean": 1.3748,
+        "predicted_mean": 1.8253
+      },
+      "model_mae_improvement_vs_ppg": -0.0453,
+      "zero_prediction_baseline_scheduled": {
+        "n": 691,
+        "mae": 1.3951,
+        "rmse": 2.9959,
+        "bias": -1.3748,
+        "actual_mean": 1.3748,
         "predicted_mean": 0.0
       },
       "limitations": [

@@ -1,7 +1,7 @@
 {
   "target_gw": 19,
-  "forecast_captured_at_utc": "2026-12-31T11:21:19.969900+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-31.json",
+  "forecast_captured_at_utc": "2027-01-01T11:33:46.005714+00:00",
+  "forecast_source": "data/contextual_forecasts/2027-01-01.json",
   "squad_source": "data/picks.json (latest publicly published GW; may be stale)",
   "squad_event": 18,
   "expected_xi_points_with_captain": 71.822,
@@ -202,7 +202,7 @@
       "name": "Rogers",
       "team_id": 6,
       "position_id": 3,
-      "price_tenths_million": 81,
+      "price_tenths_million": 82,
       "availability": 1.0,
       "fixtures": [
         {
@@ -449,8 +449,8 @@
           "difficulty": 4
         }
       ],
-      "expected_points": 2.926,
-      "baseline_expected_points": 2.926,
+      "expected_points": 2.42,
+      "baseline_expected_points": 2.42,
       "context_factor": 1.0,
       "context_signals": [
         {

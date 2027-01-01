@@ -1,6 +1,6 @@
 {
   "target_gw": 19,
-  "forecast_source": "data/contextual_forecasts/2026-12-31.json",
+  "forecast_source": "data/contextual_forecasts/2027-01-01.json",
   "squad_source": "data/picks.json, latest publicly published GW",
   "squad_event": 18,
   "bank_tenths_million_proxy": 13,
@@ -26,7 +26,7 @@
         ],
         "projected_xi_with_captain": 73.511,
         "gross_gain_vs_hold": 1.689,
-        "remaining_bank_proxy": 16
+        "remaining_bank_proxy": 15
       },
       {
         "transfers": [
@@ -39,7 +39,7 @@
         ],
         "projected_xi_with_captain": 73.511,
         "gross_gain_vs_hold": 1.689,
-        "remaining_bank_proxy": 7
+        "remaining_bank_proxy": 6
       },
       {
         "transfers": [
@@ -52,7 +52,7 @@
         ],
         "projected_xi_with_captain": 73.511,
         "gross_gain_vs_hold": 1.689,
-        "remaining_bank_proxy": 7
+        "remaining_bank_proxy": 6
       },
       {
         "transfers": [
@@ -78,7 +78,7 @@
         ],
         "projected_xi_with_captain": 73.317,
         "gross_gain_vs_hold": 1.495,
-        "remaining_bank_proxy": 21
+        "remaining_bank_proxy": 20
       },
       {
         "transfers": [
@@ -164,7 +164,7 @@
         ],
         "projected_xi_with_captain": 75.046,
         "gross_gain_vs_hold": 3.224,
-        "remaining_bank_proxy": 4
+        "remaining_bank_proxy": 3
       },
       {
         "transfers": [
@@ -183,7 +183,7 @@
         ],
         "projected_xi_with_captain": 74.852,
         "gross_gain_vs_hold": 3.03,
-        "remaining_bank_proxy": 9
+        "remaining_bank_proxy": 8
       },
       {
         "transfers": [
@@ -202,7 +202,7 @@
         ],
         "projected_xi_with_captain": 74.621,
         "gross_gain_vs_hold": 2.799,
-        "remaining_bank_proxy": 16
+        "remaining_bank_proxy": 15
       },
       {
         "transfers": [
@@ -221,45 +221,7 @@
         ],
         "projected_xi_with_captain": 74.621,
         "gross_gain_vs_hold": 2.799,
-        "remaining_bank_proxy": 16
-      },
-      {
-        "transfers": [
-          {
-            "out": 449,
-            "out_name": "Hall",
-            "in": 566,
-            "in_name": "Silva"
-          },
-          {
-            "out": 173,
-            "out_name": "Thomas",
-            "in": 598,
-            "in_name": "Elvedi"
-          }
-        ],
-        "projected_xi_with_captain": 74.621,
-        "gross_gain_vs_hold": 2.799,
-        "remaining_bank_proxy": 7
-      },
-      {
-        "transfers": [
-          {
-            "out": 449,
-            "out_name": "Hall",
-            "in": 566,
-            "in_name": "Silva"
-          },
-          {
-            "out": 277,
-            "out_name": "Egan",
-            "in": 598,
-            "in_name": "Elvedi"
-          }
-        ],
-        "projected_xi_with_captain": 74.621,
-        "gross_gain_vs_hold": 2.799,
-        "remaining_bank_proxy": 7
+        "remaining_bank_proxy": 15
       },
       {
         "transfers": [
@@ -283,6 +245,44 @@
       {
         "transfers": [
           {
+            "out": 449,
+            "out_name": "Hall",
+            "in": 566,
+            "in_name": "Silva"
+          },
+          {
+            "out": 173,
+            "out_name": "Thomas",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 6
+      },
+      {
+        "transfers": [
+          {
+            "out": 449,
+            "out_name": "Hall",
+            "in": 566,
+            "in_name": "Silva"
+          },
+          {
+            "out": 277,
+            "out_name": "Egan",
+            "in": 598,
+            "in_name": "Elvedi"
+          }
+        ],
+        "projected_xi_with_captain": 74.621,
+        "gross_gain_vs_hold": 2.799,
+        "remaining_bank_proxy": 6
+      },
+      {
+        "transfers": [
+          {
             "out": 87,
             "out_name": "Ajer",
             "in": 566,
@@ -297,7 +297,7 @@
         ],
         "projected_xi_with_captain": 74.621,
         "gross_gain_vs_hold": 2.799,
-        "remaining_bank_proxy": 2
+        "remaining_bank_proxy": 1
       },
       {
         "transfers": [
@@ -316,7 +316,7 @@
         ],
         "projected_xi_with_captain": 74.621,
         "gross_gain_vs_hold": 2.799,
-        "remaining_bank_proxy": 2
+        "remaining_bank_proxy": 1
       },
       {
         "transfers": [
@@ -335,7 +335,7 @@
         ],
         "projected_xi_with_captain": 74.581,
         "gross_gain_vs_hold": 2.759,
-        "remaining_bank_proxy": 27
+        "remaining_bank_proxy": 26
       }
     ]
   },

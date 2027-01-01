@@ -1,9 +1,9 @@
 {
   "target_gw": 19,
   "last_gw": 23,
-  "captured_at_utc": "2026-12-31T11:21:19.446704+00:00",
-  "forecast_source": "data/contextual_forecasts/2026-12-31.json",
-  "snapshot_source": "data/snapshots/2026-12-31.json",
+  "captured_at_utc": "2027-01-01T11:33:45.523074+00:00",
+  "forecast_source": "data/contextual_forecasts/2027-01-01.json",
+  "snapshot_source": "data/snapshots/2027-01-01.json",
   "hold_five_gw_expected_points": 354.727,
   "verified_private_inputs_used": false,
   "user_confirmed_bank_and_free_transfers": false,
@@ -24,7 +24,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 2,
+      "remaining_bank_proxy": 1,
       "weekly": [
         {
           "gw": 19,
@@ -67,7 +67,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 2,
+      "remaining_bank_proxy": 1,
       "weekly": [
         {
           "gw": 19,
@@ -110,7 +110,7 @@
           "in_name": "Verbruggen"
         }
       ],
-      "remaining_bank_proxy": 4,
+      "remaining_bank_proxy": 3,
       "weekly": [
         {
           "gw": 19,
@@ -153,7 +153,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 16,
+      "remaining_bank_proxy": 15,
       "weekly": [
         {
           "gw": 19,
@@ -196,7 +196,7 @@
           "in_name": "Silva"
         }
       ],
-      "remaining_bank_proxy": 16,
+      "remaining_bank_proxy": 15,
       "weekly": [
         {
           "gw": 19,
@@ -239,7 +239,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 7,
+      "remaining_bank_proxy": 6,
       "weekly": [
         {
           "gw": 19,
@@ -282,7 +282,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 7,
+      "remaining_bank_proxy": 6,
       "weekly": [
         {
           "gw": 19,
@@ -325,7 +325,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 27,
+      "remaining_bank_proxy": 26,
       "weekly": [
         {
           "gw": 19,
@@ -368,7 +368,7 @@
           "in_name": "Verbruggen"
         }
       ],
-      "remaining_bank_proxy": 9,
+      "remaining_bank_proxy": 8,
       "weekly": [
         {
           "gw": 19,
@@ -448,7 +448,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 16,
+      "remaining_bank_proxy": 15,
       "weekly": [
         {
           "gw": 19,
@@ -485,7 +485,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 7,
+      "remaining_bank_proxy": 6,
       "weekly": [
         {
           "gw": 19,
@@ -522,7 +522,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 7,
+      "remaining_bank_proxy": 6,
       "weekly": [
         {
           "gw": 19,
@@ -596,7 +596,7 @@
           "in_name": "Elvedi"
         }
       ],
-      "remaining_bank_proxy": 21,
+      "remaining_bank_proxy": 20,
       "weekly": [
         {
           "gw": 19,
