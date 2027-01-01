@@ -55979,6 +55979,772 @@
       "overall_rank": 7913933,
       "started_event": 1,
       "current_event": 17
+    },
+    "17240275": {
+      "status": "404"
+    },
+    "12541113": {
+      "status": "404"
+    },
+    "11603474": {
+      "status": "404"
+    },
+    "15711996": {
+      "status": "404"
+    },
+    "16003397": {
+      "status": "404"
+    },
+    "17089854": {
+      "status": "404"
+    },
+    "1663207": {
+      "status": "ok",
+      "overall_points": 1088,
+      "overall_rank": 1536547,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "5344756": {
+      "status": "ok",
+      "overall_points": 966,
+      "overall_rank": 5402275,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3236224": {
+      "status": "ok",
+      "overall_points": 954,
+      "overall_rank": 5786592,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "16585662": {
+      "status": "404"
+    },
+    "3295667": {
+      "status": "ok",
+      "overall_points": 1007,
+      "overall_rank": 4020207,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "7775388": {
+      "status": "ok",
+      "overall_points": 917,
+      "overall_rank": 6897345,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3961665": {
+      "status": "ok",
+      "overall_points": 796,
+      "overall_rank": 9440388,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "21351873": {
+      "status": "404"
+    },
+    "4568416": {
+      "status": "ok",
+      "overall_points": 1033,
+      "overall_rank": 3159877,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "16298683": {
+      "status": "404"
+    },
+    "18369624": {
+      "status": "404"
+    },
+    "6803315": {
+      "status": "ok",
+      "overall_points": 1037,
+      "overall_rank": 3015436,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "2475430": {
+      "status": "ok",
+      "overall_points": 1086,
+      "overall_rank": 1573067,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "2178510": {
+      "status": "ok",
+      "overall_points": 1106,
+      "overall_rank": 1117852,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3235869": {
+      "status": "ok",
+      "overall_points": 1086,
+      "overall_rank": 1588627,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "14618351": {
+      "status": "404"
+    },
+    "12978426": {
+      "status": "404"
+    },
+    "2132293": {
+      "status": "ok",
+      "overall_points": 1077,
+      "overall_rank": 1801126,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "7828509": {
+      "status": "ok",
+      "overall_points": 931,
+      "overall_rank": 6495376,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "13235650": {
+      "status": "404"
+    },
+    "15251518": {
+      "status": "404"
+    },
+    "14788960": {
+      "status": "404"
+    },
+    "5174023": {
+      "status": "ok",
+      "overall_points": 937,
+      "overall_rank": 6326679,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "21672727": {
+      "status": "404"
+    },
+    "16132212": {
+      "status": "404"
+    },
+    "10145988": {
+      "status": "ok",
+      "overall_points": 848,
+      "overall_rank": 8533801,
+      "started_event": 3,
+      "current_event": 18
+    },
+    "22298175": {
+      "status": "404"
+    },
+    "15551885": {
+      "status": "404"
+    },
+    "14588009": {
+      "status": "404"
+    },
+    "20965896": {
+      "status": "404"
+    },
+    "20222980": {
+      "status": "404"
+    },
+    "15430143": {
+      "status": "404"
+    },
+    "18732107": {
+      "status": "404"
+    },
+    "7793562": {
+      "status": "ok",
+      "overall_points": 1237,
+      "overall_rank": 11587,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "7806526": {
+      "status": "ok",
+      "overall_points": 1103,
+      "overall_rank": 1189376,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "8750988": {
+      "status": "ok",
+      "overall_points": 942,
+      "overall_rank": 6161630,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "4174745": {
+      "status": "ok",
+      "overall_points": 1067,
+      "overall_rank": 2086688,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "5077345": {
+      "status": "ok",
+      "overall_points": 1029,
+      "overall_rank": 3292241,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "11422711": {
+      "status": "ok",
+      "overall_points": 158,
+      "overall_rank": 0,
+      "started_event": 16,
+      "current_event": 18
+    },
+    "5977943": {
+      "status": "ok",
+      "overall_points": 999,
+      "overall_rank": 4313247,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "1002107": {
+      "status": "ok",
+      "overall_points": 1149,
+      "overall_rank": 433553,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3367721": {
+      "status": "ok",
+      "overall_points": 992,
+      "overall_rank": 4550540,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "20939563": {
+      "status": "404"
+    },
+    "491141": {
+      "status": "ok",
+      "overall_points": 1145,
+      "overall_rank": 478352,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "14863535": {
+      "status": "404"
+    },
+    "8892360": {
+      "status": "ok",
+      "overall_points": 1035,
+      "overall_rank": 3069001,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "7907412": {
+      "status": "ok",
+      "overall_points": 794,
+      "overall_rank": 9475586,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "18967382": {
+      "status": "404"
+    },
+    "4806874": {
+      "status": "ok",
+      "overall_points": 1118,
+      "overall_rank": 879057,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "5703342": {
+      "status": "ok",
+      "overall_points": 1035,
+      "overall_rank": 3098113,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "11874530": {
+      "status": "404"
+    },
+    "17530848": {
+      "status": "404"
+    },
+    "8380738": {
+      "status": "ok",
+      "overall_points": 994,
+      "overall_rank": 4455638,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "10968521": {
+      "status": "ok",
+      "overall_points": 672,
+      "overall_rank": 10613166,
+      "started_event": 6,
+      "current_event": 18
+    },
+    "1366561": {
+      "status": "ok",
+      "overall_points": 869,
+      "overall_rank": 8096229,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "297276": {
+      "status": "ok",
+      "overall_points": 1031,
+      "overall_rank": 3213086,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "19582218": {
+      "status": "404"
+    },
+    "1808149": {
+      "status": "ok",
+      "overall_points": 747,
+      "overall_rank": 10045767,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "4979096": {
+      "status": "ok",
+      "overall_points": 1002,
+      "overall_rank": 4184782,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "18150928": {
+      "status": "404"
+    },
+    "12613855": {
+      "status": "404"
+    },
+    "4812706": {
+      "status": "ok",
+      "overall_points": 863,
+      "overall_rank": 8218107,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "12476842": {
+      "status": "404"
+    },
+    "8861044": {
+      "status": "ok",
+      "overall_points": 884,
+      "overall_rank": 7757744,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "21109534": {
+      "status": "404"
+    },
+    "16072334": {
+      "status": "404"
+    },
+    "13140376": {
+      "status": "404"
+    },
+    "11058775": {
+      "status": "ok",
+      "overall_points": 512,
+      "overall_rank": 11057184,
+      "started_event": 7,
+      "current_event": 18
+    },
+    "18702015": {
+      "status": "404"
+    },
+    "7297482": {
+      "status": "ok",
+      "overall_points": 968,
+      "overall_rank": 5362791,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "12407241": {
+      "status": "404"
+    },
+    "16342235": {
+      "status": "404"
+    },
+    "267339": {
+      "status": "ok",
+      "overall_points": 1040,
+      "overall_rank": 2918063,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3267102": {
+      "status": "ok",
+      "overall_points": 1136,
+      "overall_rank": 589660,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "18584104": {
+      "status": "404"
+    },
+    "3430963": {
+      "status": "ok",
+      "overall_points": 888,
+      "overall_rank": 7647494,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "2168265": {
+      "status": "ok",
+      "overall_points": 1046,
+      "overall_rank": 2713491,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3759227": {
+      "status": "ok",
+      "overall_points": 1044,
+      "overall_rank": 2798197,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "4210724": {
+      "status": "ok",
+      "overall_points": 1028,
+      "overall_rank": 3308511,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "1674194": {
+      "status": "ok",
+      "overall_points": 998,
+      "overall_rank": 4320684,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "1124904": {
+      "status": "ok",
+      "overall_points": 1003,
+      "overall_rank": 4147067,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "6878510": {
+      "status": "ok",
+      "overall_points": 1063,
+      "overall_rank": 2202824,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "558017": {
+      "status": "ok",
+      "overall_points": 909,
+      "overall_rank": 7115298,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "17326801": {
+      "status": "404"
+    },
+    "20961852": {
+      "status": "404"
+    },
+    "19904396": {
+      "status": "404"
+    },
+    "12438500": {
+      "status": "404"
+    },
+    "451615": {
+      "status": "ok",
+      "overall_points": 838,
+      "overall_rank": 8738445,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "2851669": {
+      "status": "ok",
+      "overall_points": 1039,
+      "overall_rank": 2961495,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "19509970": {
+      "status": "404"
+    },
+    "2230486": {
+      "status": "ok",
+      "overall_points": 1021,
+      "overall_rank": 3563817,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "18916040": {
+      "status": "404"
+    },
+    "19894734": {
+      "status": "404"
+    },
+    "17461817": {
+      "status": "404"
+    },
+    "2737094": {
+      "status": "ok",
+      "overall_points": 858,
+      "overall_rank": 8343724,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "7804432": {
+      "status": "ok",
+      "overall_points": 1063,
+      "overall_rank": 2205786,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "9894668": {
+      "status": "ok",
+      "overall_points": 937,
+      "overall_rank": 6306955,
+      "started_event": 2,
+      "current_event": 18
+    },
+    "4325401": {
+      "status": "ok",
+      "overall_points": 1002,
+      "overall_rank": 4214502,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "9095999": {
+      "status": "ok",
+      "overall_points": 844,
+      "overall_rank": 8613838,
+      "started_event": 2,
+      "current_event": 18
+    },
+    "14468232": {
+      "status": "404"
+    },
+    "21568774": {
+      "status": "404"
+    },
+    "15904771": {
+      "status": "404"
+    },
+    "21896968": {
+      "status": "404"
+    },
+    "17416202": {
+      "status": "404"
+    },
+    "18585869": {
+      "status": "404"
+    },
+    "9877979": {
+      "status": "ok",
+      "overall_points": 840,
+      "overall_rank": 8691906,
+      "started_event": 2,
+      "current_event": 18
+    },
+    "5034634": {
+      "status": "ok",
+      "overall_points": 1113,
+      "overall_rank": 973413,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "20107643": {
+      "status": "404"
+    },
+    "14092240": {
+      "status": "404"
+    },
+    "2182840": {
+      "status": "ok",
+      "overall_points": 931,
+      "overall_rank": 6510636,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "18554664": {
+      "status": "404"
+    },
+    "2630143": {
+      "status": "ok",
+      "overall_points": 1058,
+      "overall_rank": 2348344,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "5128764": {
+      "status": "ok",
+      "overall_points": 949,
+      "overall_rank": 5957666,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "993462": {
+      "status": "ok",
+      "overall_points": 860,
+      "overall_rank": 8303816,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3492357": {
+      "status": "ok",
+      "overall_points": 1076,
+      "overall_rank": 1849275,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "4448220": {
+      "status": "ok",
+      "overall_points": 1015,
+      "overall_rank": 3753471,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "8212638": {
+      "status": "ok",
+      "overall_points": 953,
+      "overall_rank": 5820630,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "6319699": {
+      "status": "ok",
+      "overall_points": 1060,
+      "overall_rank": 2294551,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "9183161": {
+      "status": "ok",
+      "overall_points": 1091,
+      "overall_rank": 1452045,
+      "started_event": 2,
+      "current_event": 18
+    },
+    "22188436": {
+      "status": "404"
+    },
+    "3701989": {
+      "status": "ok",
+      "overall_points": 1022,
+      "overall_rank": 3523759,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "4523613": {
+      "status": "ok",
+      "overall_points": 771,
+      "overall_rank": 9783779,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "17219819": {
+      "status": "404"
+    },
+    "6306631": {
+      "status": "ok",
+      "overall_points": 961,
+      "overall_rank": 5585159,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "14752371": {
+      "status": "404"
+    },
+    "1746641": {
+      "status": "ok",
+      "overall_points": 1036,
+      "overall_rank": 3048553,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "4771826": {
+      "status": "ok",
+      "overall_points": 1080,
+      "overall_rank": 1725378,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "3305308": {
+      "status": "ok",
+      "overall_points": 1030,
+      "overall_rank": 3232832,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "18900043": {
+      "status": "404"
+    },
+    "11354447": {
+      "status": "ok",
+      "overall_points": 371,
+      "overall_rank": 11220064,
+      "started_event": 13,
+      "current_event": 18
+    },
+    "18917735": {
+      "status": "404"
+    },
+    "10252741": {
+      "status": "ok",
+      "overall_points": 847,
+      "overall_rank": 8553820,
+      "started_event": 3,
+      "current_event": 18
+    },
+    "9821475": {
+      "status": "ok",
+      "overall_points": 931,
+      "overall_rank": 6491605,
+      "started_event": 2,
+      "current_event": 18
+    },
+    "20086060": {
+      "status": "404"
+    },
+    "14557836": {
+      "status": "404"
+    },
+    "21805748": {
+      "status": "404"
+    },
+    "13917572": {
+      "status": "404"
+    },
+    "13920661": {
+      "status": "404"
+    },
+    "12191810": {
+      "status": "404"
+    },
+    "17415666": {
+      "status": "404"
+    },
+    "3190222": {
+      "status": "ok",
+      "overall_points": 964,
+      "overall_rank": 5475657,
+      "started_event": 1,
+      "current_event": 18
+    },
+    "19063468": {
+      "status": "404"
+    },
+    "12366638": {
+      "status": "404"
+    },
+    "1530639": {
+      "status": "ok",
+      "overall_points": 1002,
+      "overall_rank": 4196154,
+      "started_event": 1,
+      "current_event": 18
     }
   },
   "notes": [
@@ -55987,8 +56753,8 @@
     "No rank or activity filters applied.",
     "Pilot is not for causal conclusions."
   ],
-  "last_checked_utc": "2026-12-29T12:31:02.045901+00:00",
-  "tested_count": 11100,
-  "valid_count": 5669,
-  "valid_fraction": 0.5107
+  "last_checked_utc": "2027-01-01T12:48:38.991657+00:00",
+  "tested_count": 11250,
+  "valid_count": 5748,
+  "valid_fraction": 0.5109
 }

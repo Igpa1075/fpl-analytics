@@ -1,25 +1,25 @@
-FPL shortlist | next GW: 18 | players: 374
+FPL shortlist | next GW: 19 | players: 380
 Score is a ranking heuristic, NOT a predicted points value.
 
 Player                   Team  Pos     £m   Form    PPG   FDR   Score
 ------------------------------------------------------------------------
-Haaland                  MCI   FWD   15.9    9.0    7.4   3.3    7.74
-Barnes                   NEW   MID    6.7    8.2    5.9   3.0    6.95
-B.Fernandes              MUN   MID   11.7    8.2    5.8   3.0    6.92
-De Cuyper                BHA   DEF    5.8    6.5    6.8   2.7    6.36
-N.Jackson                AVL   FWD    7.0    6.8    5.8   3.3    5.91
-Verbruggen               BHA   GKP    5.0    6.3    5.7   2.7    5.87
-Manzambi                 AVL   MID    6.3    6.6    5.9   3.3    5.83
-Gomez                    BHA   MID    5.1    6.2    5.4   2.7    5.70
-Vuskovic                 BHA   DEF    5.6    5.5    6.1   2.7    5.50
-Alysson                  AVL   MID    5.1    7.0    4.9   3.3    5.41
-Maddison                 TOT   MID    6.3    6.5    4.6   3.7    5.21
-Calvert-Lewin            LEE   FWD    6.5    6.0    5.0   3.3    5.18
-Havertz                  ARS   FWD    7.5    5.7    4.4   2.3    5.18
-Groß                     BHA   MID    6.4    4.8    6.1   2.7    5.06
-João Pedro               CHE   FWD    7.7    3.6    8.1   2.3    4.93
-O'Nien                   SUN   DEF    3.9    5.5    4.9   3.3    4.85
-Hume                     SUN   DEF    4.2    5.8    4.2   3.3    4.80
-F.Kadıoğlu               BHA   DEF    4.3    5.3    4.4   2.7    4.80
-Hall                     NEW   DEF    5.2    5.3    4.6   3.0    4.75
-Osorio                   CRY   MID    5.4    5.7    4.2   3.3    4.74
+Barnes                   NEW   MID    6.8    9.2    6.4   3.0    7.73
+Haaland                  MCI   FWD   15.9    7.8    7.1   3.0    7.10
+B.Fernandes              MUN   MID   11.8    8.2    5.9   3.3    6.78
+De Cuyper                BHA   DEF    5.9    6.5    6.5   3.0    6.11
+Wirtz                    LIV   MID    8.1    6.3    5.8   2.3    6.04
+Caicedo                  CHE   MID    5.3    7.0    4.4   2.3    6.01
+Rogers                   CHE   MID    8.2    6.3    5.4   2.3    5.91
+Manzambi                 AVL   MID    6.4    6.2    5.8   2.7    5.84
+Verbruggen               BHA   GKP    5.0    6.3    5.5   3.0    5.66
+N.Jackson                AVL   FWD    7.0    6.0    5.5   2.7    5.61
+Vuskovic                 BHA   DEF    5.7    6.0    5.9   3.0    5.61
+Gomez                    BHA   MID    5.1    6.3    5.2   3.0    5.56
+Alysson                  AVL   MID    5.1    6.0    4.6   2.7    5.31
+Groß                     BHA   MID    6.4    5.3    6.0   3.0    5.21
+Calvert-Lewin            LEE   FWD    6.6    6.0    5.1   3.3    5.21
+Elvedi                   LEE   DEF    4.6    6.2    4.7   3.3    5.20
+João Pedro               CHE   FWD    7.8    3.8    7.8   2.3    5.13
+Silva                    BOU   DEF    5.3    5.5    4.7   3.0    4.91
+Szoboszlai               LIV   MID    6.9    5.0    4.9   2.3    4.90
+Ødegaard                 ARS   MID    6.9    5.2    4.8   2.7    4.87
